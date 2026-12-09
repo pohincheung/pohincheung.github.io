@@ -1,5 +1,5 @@
 ---
-title: "从零构建最小 Alpha 研究闭环：一次 5 分钟超跌反弹策略的完整实验与复盘"
+title: "從零構建最小 Alpha 研究閉環：一次 5 分鐘超跌反彈策略的完整實驗與複盤"
 date: 2026-12-09
 updated: 2026-12-09
 category: quantitative
