@@ -1,0 +1,19 @@
+---
+const address = import.meta.env.PUBLIC_BSC_TIP_ADDRESS?.trim();
+if (address && !/^0x[0-9a-fA-F]{40}$/.test(address)) {
+  throw new Error('PUBLIC_BSC_TIP_ADDRESS must be a BSC wallet address.');
+}
+---
+{address && (
+  <details class="article-tip">
+    <summary>打赏作者</summary>
+    <p>BNB · BNB Smart Chain（BSC）</p>
+    <code>{address}</code>
+    <p><a href={`ethereum:${address}@56`}>用钱包打开</a></p>
+  </details>
+)}
+<style>
+  .article-tip { margin-top: 2rem; border-top: 1px solid #ddd; padding-top: 1rem; }
+  summary { cursor: pointer; width: fit-content; }
+  code { overflow-wrap: anywhere; }
+</style>
