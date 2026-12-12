@@ -1,5 +1,6 @@
 ---
 import Layout from '../layouts/Layout.astro';
+const bscAddress = '0x6dcb15ab6ef5435c976ae5ae2e014fadb3882e5a';
 ---
 <Layout title="About" description="Exploring AI systems, quantitative research, and DeFi. Open to research collaborations, open source, and exchanging ideas.">
   <div class="about-page">
@@ -48,12 +49,79 @@ import Layout from '../layouts/Layout.astro';
       </div>
     </section>
 
+    <section class="bsc-support" aria-labelledby="bsc-support-title">
+      <div class="bsc-header">
+        <div class="bsc-copy">
+          <p class="bsc-eyebrow">SUPPORT / BSC</p>
+          <h2 id="bsc-support-title" class="bsc-title">Tip jar</h2>
+          <p class="bsc-description">If any note or experiment here was helpful, you can send BNB on BNB Smart Chain.</p>
+        </div>
+        <span class="bsc-badge">BNB · BSC (BEP-20)</span>
+      </div>
+      <div class="bsc-bar">
+        <code class="bsc-address" title={bscAddress}>{bscAddress}</code>
+        <div class="bsc-actions">
+          <button type="button" class="bsc-btn bsc-copy-btn" data-copy-address={bscAddress}>Copy address</button>
+          <a class="bsc-btn bsc-wallet" href={`ethereum:${bscAddress}@56`}>Open in wallet</a>
+        </div>
+      </div>
+    </section>
+
     <div class="closing-note">
       <p>A notebook, <em>always in progress.</em></p>
       <span>What I read, what I try, and what I learn along the way.</span>
     </div>
   </div>
 </Layout>
+
+<script>
+  const copyButtons = document.querySelectorAll<HTMLButtonElement>('.bsc-copy-btn[data-copy-address]');
+
+  for (const button of copyButtons) {
+    let resetTimer: number | undefined;
+
+    button.addEventListener('click', async () => {
+      const addr = button.dataset.copyAddress;
+      if (!addr) return;
+
+      let copied = false;
+      if (navigator.clipboard?.writeText) {
+        try {
+          await navigator.clipboard.writeText(addr);
+          copied = true;
+        } catch {
+          copied = false;
+        }
+      }
+
+      if (!copied) {
+        const textarea = document.createElement('textarea');
+        textarea.value = addr;
+        textarea.setAttribute('readonly', '');
+        textarea.style.position = 'fixed';
+        textarea.style.opacity = '0';
+        document.body.appendChild(textarea);
+        textarea.select();
+        try {
+          copied = document.execCommand('copy');
+        } catch {
+          copied = false;
+        }
+        document.body.removeChild(textarea);
+      }
+
+      if (copied) {
+        button.textContent = 'Copied';
+        button.dataset.copied = 'true';
+        window.clearTimeout(resetTimer);
+        resetTimer = window.setTimeout(() => {
+          button.textContent = 'Copy address';
+          delete button.dataset.copied;
+        }, 2000);
+      }
+    });
+  }
+</script>
 
 <style>
   .about-page { padding: 12px 4px 0; }
@@ -78,6 +146,22 @@ import Layout from '../layouts/Layout.astro';
   .interest-label { margin: 0 0 14px; color: #a9afb9; font-size: 9px; letter-spacing: .14em; }
   :global(body.content-page .inner-board) .interest h2 { margin: 0; color: var(--page-ink, #eceef1); font-size: 19px; font-weight: 500; letter-spacing: -.02em; }
   .interest-description { margin: 12px 0 0; color: #a9afb9; font-size: 13px; line-height: 1.9; }
+  .bsc-support { margin-top: 52px; padding: 26px 28px; border-radius: 20px; border: 1px solid #ffffff12; background: #b7cfe708; }
+  .bsc-header { display: flex; align-items: flex-start; justify-content: space-between; gap: 12px 18px; flex-wrap: wrap; margin-bottom: 18px; }
+  .bsc-copy { min-width: 0; }
+  .bsc-eyebrow { margin: 0 0 10px; color: #a9afb9; font-size: 9px; letter-spacing: .14em; }
+  :global(body.content-page .inner-board) .bsc-title { margin: 0; color: var(--page-ink, #eceef1); font-size: 19px; font-weight: 500; letter-spacing: -.02em; }
+  .bsc-description { margin: 8px 0 0; color: #a9afb9; font-size: 13px; line-height: 1.8; }
+  .bsc-badge { display: inline-flex; align-items: center; flex-shrink: 0; padding: 4px 11px; border-radius: 999px; font-size: 11px; font-weight: 500; letter-spacing: .02em; color: #f3ba2f; background: rgba(243, 186, 47, 0.12); border: 1px solid rgba(243, 186, 47, 0.25); }
+  .bsc-bar { display: flex; align-items: center; justify-content: space-between; gap: 12px; flex-wrap: wrap; }
+  .bsc-address { flex: 1 1 260px; min-width: 0; padding: 9px 13px; border-radius: 10px; border: 1px solid #ffffff12; background: rgba(0, 0, 0, 0.24); font-family: ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace; font-size: 13px; line-height: 1.5; color: #d4d8df; word-break: break-all; }
+  .bsc-actions { display: flex; align-items: center; gap: 8px; flex-shrink: 0; }
+  .bsc-btn { display: inline-flex; align-items: center; justify-content: center; padding: 8px 14px; border-radius: 10px; border: 1px solid #ffffff1c; background: #ffffff0a; color: #eceef1; font-family: inherit; font-size: 12px; font-weight: 500; line-height: 1.3; text-decoration: none; cursor: pointer; transition: background .15s ease, border-color .15s ease, color .15s ease; }
+  .bsc-btn:hover { background: #ffffff16; border-color: #ffffff30; text-decoration: none; }
+  .bsc-btn:focus-visible { outline: 2px solid var(--page-accent, #d4d8df); outline-offset: 2px; }
+  .bsc-copy-btn[data-copied='true'] { color: #9be0b5; border-color: rgba(155, 224, 181, 0.35); background: rgba(155, 224, 181, 0.12); }
+  :global(html[data-theme='dark'] body.site-shell .inner-board) .bsc-wallet { color: #9bc1e5; border-color: rgba(155, 193, 229, 0.24); background: rgba(155, 193, 229, 0.08); }
+  :global(html[data-theme='dark'] body.site-shell .inner-board) .bsc-wallet:hover { color: #c8def2; background: rgba(155, 193, 229, 0.16); border-color: rgba(155, 193, 229, 0.38); }
   .closing-note { position: relative; isolation: isolate; margin-top: 42px; padding: 30px 24px; border-radius: 20px; text-align: center; background: linear-gradient(110deg, #b7cfe703, #b7cfe70a 50%, #b7cfe703); }
   .closing-note p { margin: 0 0 8px; color: #d4d8df; font-size: 21px; line-height: 1.5; letter-spacing: -.025em; font-weight: 400; }
   .closing-note em { font-family: Georgia, 'Times New Roman', serif; }
@@ -98,6 +182,9 @@ import Layout from '../layouts/Layout.astro';
     .interest-grid { grid-template-columns: minmax(0, 1fr); gap: 30px; margin-top: 46px; }
     .interest-label { margin-bottom: 8px; }
     .interest-description { max-width: 48ch; margin-top: 8px; }
+    .bsc-support { margin-top: 38px; padding: 20px 18px; }
+    .bsc-actions { width: 100%; }
+    .bsc-btn { flex: 1 1 0; }
     .closing-note { margin-top: 32px; padding: 24px 16px; }
     .closing-note p { font-size: 20px; }
   }
@@ -106,7 +193,7 @@ import Layout from '../layouts/Layout.astro';
     .connect-row { flex-direction: column; }
   }
   @media (prefers-reduced-motion: reduce) {
-    .social-links a { transition: none; }
+    .social-links a, .bsc-btn { transition: none; }
     .social-links a:hover { transform: none; }
   }
 </style>
