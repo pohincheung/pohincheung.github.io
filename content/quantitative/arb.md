@@ -2,7 +2,8 @@
 title: "關於套利的一點個人經驗"
 date: 2026-11-24
 category: quantitative
-tags: [Arbitrage, CEX, DEX]
+ongoing: true
+tags: [Quantitative, Arbitrage, CEX, DEX]
 description: "关于套利的个人认识与实践经验，涵盖 CEX 跨交易所套利和 DEX 交换池套利。"
 ---
 

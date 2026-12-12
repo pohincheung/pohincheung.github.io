@@ -7,6 +7,7 @@ tags:
 - ICPC
 - Algorithms
 - Travel
+- Life
 description: "2026 年 ICPC 深圳邀請賽遊記，記錄深圳與香港的見聞。"
 example: false
 ---

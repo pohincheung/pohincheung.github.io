@@ -6,6 +6,7 @@ category: quantitative
 tags:
 - Stochastic Processes
 - Markov Chains
+- Probability
 - Mathematics
 description: "馬爾科夫鏈筆記：轉移概率與離散時間隨機過程。"
 example: false

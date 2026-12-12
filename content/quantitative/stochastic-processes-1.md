@@ -7,6 +7,7 @@ tags:
 - Stochastic Processes
 - Probability
 - Mathematics
+- Quantitative
 description: "隨機過程基礎筆記：事件與概率、隨機變量、分佈及卷積。"
 example: false
 ---

@@ -3,7 +3,7 @@ title: "從零構建最小 Alpha 研究閉環：一次 5 分鐘超跌反彈策�
 date: 2026-12-09
 updated: 2026-12-09
 category: quantitative
-tags: [Quantitative, Alpha, Backtest, Crypto, IC, Risk]
+tags: [Quantitative, Alpha, Backtest, Crypto]
 description: "记录在加密货币 5 分钟数据上从零搭建最小 Alpha 研究闭环的全过程：市场假设与信号定义、因果对齐与停机缺口处理、时序切分与盲测封存、IC/RankIC/分位评估、真实成本与滑点撮合回测，以及 V1/V2 策略的完整图表与诚实否决复盘。"
 ---
 

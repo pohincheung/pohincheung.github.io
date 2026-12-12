@@ -3,7 +3,7 @@ title: "去中心化交易所中的套利機會"
 date: 2026-11-15
 updated: 2026-11-16
 category: quantitative
-tags: [DeFi, DEX, Arbitrage, Uniswap, Graph Theory]
+tags: [DeFi, DEX, Arbitrage, Uniswap]
 description: "《Arbitrage Opportunities on Decentralized Exchanges》五章完整中文翻译与注释，按原文件顺序全文收录。"
 authors: [PohinCheung, ChatGPT]
 example: false
@@ -788,5 +788,3 @@ V2/V3 Swap 模拟
 ---
 
 > 版权说明：本文为个人学习与研究笔记，所引用的论文、代码及相关资料，其版权归原作者或相应权利人所有。如有侵权或引用不当，请通过本站联系方式告知，我会及时核实并修改或删除。
-
-> 免责声明：本文仅供学习与研究交流，不构成任何投资建议或交易推荐。文中历史数据、模拟结果及案例不代表未来收益。投资有风险，请独立判断并自行承担投资决策及交易风险。
