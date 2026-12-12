@@ -11,6 +11,8 @@ description: "记录在加密货币 5 分钟数据上从零搭建最小 Alpha �
 
 整个实验严格遵守一条底线：**只使用开发集做探索与诊断，盲测区间 100% 封存不触碰，实盘 0 成交。** 最终 V1 与 V2 在扣完真实交易成本后均在开发集阶段诚实否决——在量化研究里，用干净的实验代码尽早证伪一条走不通的路，与跑出赚钱曲线同等重要。
 
+> **完整实验代码与图表仓库**：[pohincheung/quant-lab](https://github.com/pohincheung/quant-lab)（包含本篇所有数据对齐、信号评估、V1 诊断与 V2 撮合回测脚本）
+
 ## 研究闭环总览
 
 一套最小但不自欺的 Alpha 研究流水线，由六个前后依赖的环节组成：
@@ -129,7 +131,7 @@ timestamp                  open     high     low      close    volume
 
 ### 2.3 黑盒防前视自动化测试（`02_prepare_data.py` 核心代码）
 
-不靠人眼看代码，直接从黑盒外部机械验证因果性：把 `split_pos` 之后的全部收盘价做**乘 `10` 再加 `114514` 的仿射扰动**（防止全零输入下纯乘法失效），再断言 `[0..split_pos]` 的信号输出必须逐位相等。
+不靠人眼看代码，直接从黑盒外部机械验证因果性：把 `split_pos` 之后的全部收盘价做**乘 `10` 再加 `114514` 的仿射扰动**（防止全零输入下纯乘法失效），再断言 `[0..split_pos]` 的信号输出必须逐位相等。完整实现见 [`02_prepare_data.py`](https://github.com/pohincheung/quant-lab/blob/main/02_prepare_data.py)。
 
 ```python
 import pandas as pd
@@ -204,6 +206,8 @@ $$
 
 ### 4.2 仅开发集纯信号评估（`03_signal_eval.py` 核心代码）
 
+完整信号评估脚本见 [`03_signal_eval.py`](https://github.com/pohincheung/quant-lab/blob/main/03_signal_eval.py)：
+
 ```python
 def eval_dev_signal(name: str, path: str, dev_end: str) -> None:
     _, full_df = _prep.prepare_5m(path)
@@ -246,7 +250,7 @@ def eval_dev_signal(name: str, path: str, dev_end: str) -> None:
 
 最初未去重计数时，`PEPEUSDT-5m` 上 `S > 3.0` 的 803 笔表面算术均值达到 `+18.28 bps`，看似刚好跨过 `15.00 bps` 成本线；但把其中最大的 5 笔（最大一笔 25 分钟反弹 `+98.4%`）剔除后，均值瞬间跌到 **`+0.73 bps`**。
 
-进一步写好不重叠持仓模拟器（`04_visualize_v1.py`：触发 `S > 3.0` 后固定持有 5 根 5m K 线才允许下次开仓，`100 USDT` 固定本金非复利），剔除连续 K 线对同一根极端插针的重复计数后，真实结局立刻水落石出：
+进一步写好不重叠持仓模拟器（[`04_visualize_v1.py`](https://github.com/pohincheung/quant-lab/blob/main/04_visualize_v1.py)：触发 `S > 3.0` 后固定持有 5 根 5m K 线才允许下次开仓，`100 USDT` 固定本金非复利），剔除连续 K 线对同一根极端插针的重复计数后，真实结局立刻水落石出：
 
 | 数据集（仅开发集，100U 固定本金） | 非重叠笔数 | 毛均值 / 中位数 / 去 Top5 (`bps`) | `0 bps` 终值 | `去 Top5` 终值 | `15 bps` 扣费终值 (`MDD`) | `30 bps` 严苛终值 |
 |---|---:|---|---:|---:|---|---:|
@@ -272,7 +276,7 @@ def eval_dev_signal(name: str, path: str, dev_end: str) -> None:
 
 ### 5.1 写入回测器的四条撮合底线
 
-吸取 V1 教训，着手搭建带止盈、硬止损与滑点的 `05_backtest.py` 前，先明确四条真实交易所约束：
+吸取 V1 教训，着手搭建带止盈、硬止损与滑点的 [`05_backtest.py`](https://github.com/pohincheung/quant-lab/blob/main/05_backtest.py) 前，先明确四条真实交易所约束：
 
 1. **同柱双触必须先止损、且禁止同柱止盈**：手里只有 5m OHLC（`open, high, low, close`），没有逐笔成交。如果持仓期间某根剧烈插针同时满足 `low <= 止损价` 和 `high >= 止盈价`，必须按最保守原则先结算止损；并且入场那一根 K 线不允许直接按同柱 `high` 止盈（`allow_same_bar_tp=False`）。
 2. **保命止损绝对不能用原价限价单（Stop-Limit）**：假如在 `1.000` 买入、设 `-3%`（`0.970`）止损，闪崩瞬间价格跳到 `0.850`。若下的是“低于 `0.970` 不卖”的限价单，只会挂在盘口变成无法成交的 **Maker 挂单**，价格继续砸到 `0.600` 只能硬扛。保命必须用**市价止损**，回测里要按跳空低开价与额外止损滑点结算。
@@ -281,7 +285,7 @@ def eval_dev_signal(name: str, path: str, dev_end: str) -> None:
 
 ### 5.2 V2 策略规则与核心撮合引擎（`05_backtest.py`）
 
-针对 V1 三处死穴，我为 V2 选了更极端的入场门槛（`V2-A: S > 5.0`、`V2-B: 5m ret <= -5%`、`V2-C: S > 5.0 & ret <= -5%`），搭配 **`TP +3%`、`SL -3%`、超时 `1h（12 根）`、单持仓排队跳过新触发**。
+针对 V1 三处死穴，我为 V2 选了更极端的入场门槛（`V2-A: S > 5.0`、`V2-B: 5m ret <= -5%`、`V2-C: S > 5.0 & ret <= -5%`），搭配 **`TP +3%`、`SL -3%`、超时 `1h（12 根）`、单持仓排队跳过新触发**（完整撮合回测与出图代码见 [`05_backtest.py`](https://github.com/pohincheung/quant-lab/blob/main/05_backtest.py)）。
 
 ```python
 def run_backtest(
@@ -387,3 +391,17 @@ def run_backtest(
 3. **参数高原与非对称风险**：候选参数邻域小幅微调形成宽阔高原，不是孤立尖峰；同时报告固定本金非复利与复利结果，绝不为了刷高盲测数字而在事后删币调参。
 
 **下一步方向**：保持 `2025+ / 2026+` 盲测区间继续封存，后续将“低频深跌反弹 + 硬止损”从单币扩展到多币永续合约开发集，先解决样本量不足的问题，通过上述全套前置检查后再冻结参数做一次真正的样本外盲测。
+
+---
+
+## 实验代码仓库
+
+本实验全部可复现脚本、报告与图表已开源至 [pohincheung/quant-lab](https://github.com/pohincheung/quant-lab)：
+
+- 仓库地址：[https://github.com/pohincheung/quant-lab](https://github.com/pohincheung/quant-lab)
+- [`01_hypothesis.md`](https://github.com/pohincheung/quant-lab/blob/main/01_hypothesis.md) — 市场假设与事前否决标准
+- [`02_prepare_data.py`](https://github.com/pohincheung/quant-lab/blob/main/02_prepare_data.py) — 5 分钟网格对齐、停机缺口处理与黑盒防前视自检
+- [`03_signal_eval.py`](https://github.com/pohincheung/quant-lab/blob/main/03_signal_eval.py) — 仅开发集 `IC` / `RankIC` / 分位与去极值评估
+- [`04_visualize_v1.py`](https://github.com/pohincheung/quant-lab/blob/main/04_visualize_v1.py) — V1 非重叠持仓模拟与诊断面板出图
+- [`05_backtest.py`](https://github.com/pohincheung/quant-lab/blob/main/05_backtest.py) — V2 真实撮合回测引擎与成本压力测试
+- [`06_research_report.md`](https://github.com/pohincheung/quant-lab/blob/main/06_research_report.md) — 完整实验记录与复盘报告
