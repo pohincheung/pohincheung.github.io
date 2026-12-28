@@ -1,0 +1,42 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="680" height="434" viewBox="0 0 680 434" role="img" aria-labelledby="title desc">
+<title id="title">半导体与许继电气的局部高点</title>
+<desc id="desc">2026 年 6 月 30 日至 12 月 25 日，123 个交易日。上方蓝线为搜索指数，下方棕线为收盘价。4 次重合，实心点为匹配峰，空心点为未匹配峰。</desc>
+<rect width="680" height="434" rx="11" fill="#fafbfc"/>
+<g font-family="system-ui, PingFang SC, Microsoft YaHei, sans-serif" font-variant-numeric="tabular-nums">
+<text x="26" y="37" fill="#155eaa" font-size="25" font-weight="650">半导体 · 搜索指数</text>
+<text x="654" y="37" text-anchor="end" font-size="22" fill="#4a5d71">162,515 – 974,010</text>
+<rect x="92" y="53" width="25" height="132" fill="#d4eae5"/>
+<rect x="256" y="53" width="25" height="132" fill="#d4eae5"/>
+<rect x="461" y="53" width="24" height="132" fill="#d4eae5"/>
+<rect x="584" y="53" width="24" height="132" fill="#d4eae5"/>
+<path d="M33 54v130M151 54v130M258 54v130M366 54v130M453 54v130M560 54v130M28 119h624" stroke="#d5e0e8" stroke-dasharray="5 5" fill="none"/>
+<path d="M28 185H652" stroke="#c6d1db" stroke-width="1.5"/>
+<polyline points="28,64 33,60 38,73 43,99 48,141 54,146 59,142 64,121 69,117 74,134 79,135 84,130 89,118 94,124 100,142 105,105 110,123 115,145 120,142 125,149 130,140 135,141 141,129 146,140 151,126 156,138 161,130 166,138 171,148 176,156 181,153 187,157 192,158 197,165 202,156 207,156 212,146 217,152 222,154 227,159 233,156 238,153 243,155 248,162 253,162 258,164 263,164 268,138 274,156 279,170 284,166 289,166 294,169 299,171 304,164 309,158 314,154 320,157 325,158 330,166 335,162 340,170 345,173 350,166 355,172 360,177 366,169 371,170 376,168 381,163 386,160 391,163 396,169 401,166 406,166 412,171 417,171 422,172 427,173 432,170 437,172 442,171 447,174 453,176 458,171 463,146 468,141 473,141 478,174 483,173 488,172 493,169 499,170 504,175 509,169 514,171 519,170 524,142 529,164 534,172 539,161 545,167 550,164 555,164 560,165 565,170 570,172 575,173 580,177 586,173 591,174 596,153 601,173 606,178 611,175 616,172 621,174 626,178 632,178 637,168 642,148 647,160 652,158" stroke="#155eaa" fill="none" stroke-linejoin="round" stroke-linecap="round" stroke-width="3.6"/>
+<circle cx="105" cy="105" r="7.7" fill="#155eaa" stroke="#fff" stroke-width="2.2"/>
+<circle cx="268" cy="138" r="7.7" fill="#155eaa" stroke="#fff" stroke-width="2.2"/>
+<circle cx="314" cy="154" r="6.1" fill="#fff" stroke="#155eaa" stroke-width="3.6"/>
+<circle cx="473" cy="141" r="7.7" fill="#155eaa" stroke="#fff" stroke-width="2.2"/>
+<circle cx="524" cy="142" r="6.1" fill="#fff" stroke="#155eaa" stroke-width="3.6"/>
+<circle cx="596" cy="153" r="7.7" fill="#155eaa" stroke="#fff" stroke-width="2.2"/>
+<text x="26" y="237" fill="#b45025" font-size="25" font-weight="650">许继电气 · 收盘价</text>
+<text x="654" y="237" text-anchor="end" font-size="22" fill="#4a5d71">19.68 – 27.20 元</text>
+<rect x="92" y="253" width="25" height="132" fill="#d4eae5"/>
+<rect x="256" y="253" width="25" height="132" fill="#d4eae5"/>
+<rect x="461" y="253" width="24" height="132" fill="#d4eae5"/>
+<rect x="584" y="253" width="24" height="132" fill="#d4eae5"/>
+<path d="M33 254v130M151 254v130M258 254v130M366 254v130M453 254v130M560 254v130M28 319h624" stroke="#d5e0e8" stroke-dasharray="5 5" fill="none"/>
+<path d="M28 385H652" stroke="#c6d1db" stroke-width="1.5"/>
+<polyline points="28,346 33,353 38,358 43,355 48,356 54,364 59,370 64,372 69,368 74,378 79,375 84,373 89,374 94,360 100,342 105,343 110,346 115,325 120,339 125,337 130,345 135,332 141,327 146,329 151,316 156,313 161,318 166,328 171,330 176,328 181,334 187,332 192,338 197,341 202,337 207,338 212,336 217,344 222,347 227,344 233,337 238,335 243,341 248,344 253,348 258,350 263,356 268,357 274,343 279,343 284,348 289,348 294,355 299,363 304,364 309,367 314,367 320,368 325,367 330,367 335,366 340,368 345,370 350,364 355,357 360,348 366,346 371,350 376,348 381,351 386,353 391,343 396,338 401,329 406,338 412,339 417,329 422,328 427,324 432,330 437,332 442,338 447,342 453,312 458,298 463,300 468,300 473,291 478,302 483,302 488,301 493,310 499,303 504,276 509,277 514,283 519,282 524,283 529,283 534,275 539,285 545,280 550,277 555,265 560,268 565,278 570,273 575,281 580,279 586,276 591,275 596,271 601,266 606,260 611,261 616,273 621,281 626,276 632,284 637,278 642,285 647,285 652,287" stroke="#b45025" fill="none" stroke-linejoin="round" stroke-linecap="round" stroke-width="3.6"/>
+<circle cx="115" cy="325" r="7.7" fill="#b45025" stroke="#fff" stroke-width="2.2"/>
+<circle cx="156" cy="313" r="6.1" fill="#fff" stroke="#b45025" stroke-width="3.6"/>
+<circle cx="279" cy="343" r="7.7" fill="#b45025" stroke="#fff" stroke-width="2.2"/>
+<circle cx="427" cy="324" r="6.1" fill="#fff" stroke="#b45025" stroke-width="3.6"/>
+<circle cx="473" cy="291" r="7.7" fill="#b45025" stroke="#fff" stroke-width="2.2"/>
+<circle cx="606" cy="260" r="7.7" fill="#b45025" stroke="#fff" stroke-width="2.2"/>
+<text x="33" y="419" text-anchor="middle" font-size="23" fill="#445972">7月</text>
+<text x="151" y="419" text-anchor="middle" font-size="23" fill="#445972">8月</text>
+<text x="258" y="419" text-anchor="middle" font-size="23" fill="#445972">9月</text>
+<text x="366" y="419" text-anchor="middle" font-size="23" fill="#445972">10月</text>
+<text x="453" y="419" text-anchor="middle" font-size="23" fill="#445972">11月</text>
+<text x="560" y="419" text-anchor="middle" font-size="23" fill="#445972">12月</text>
+</g></svg>

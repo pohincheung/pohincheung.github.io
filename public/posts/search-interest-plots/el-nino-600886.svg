@@ -1,0 +1,36 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="680" height="434" viewBox="0 0 680 434" role="img" aria-labelledby="title desc">
+<title id="title">厄尔尼诺与国投电力的局部高点</title>
+<desc id="desc">2026 年 6 月 30 日至 12 月 25 日，123 个交易日。上方蓝线为搜索指数，下方棕线为收盘价。1 次重合，实心点为匹配峰，空心点为未匹配峰。</desc>
+<rect width="680" height="434" rx="11" fill="#fafbfc"/>
+<g font-family="system-ui, PingFang SC, Microsoft YaHei, sans-serif" font-variant-numeric="tabular-nums">
+<text x="26" y="37" fill="#155eaa" font-size="25" font-weight="650">厄尔尼诺 · 搜索指数</text>
+<text x="654" y="37" text-anchor="end" font-size="22" fill="#4a5d71">15,422 – 1,722,898</text>
+<rect x="195" y="53" width="24" height="132" fill="#d4eae5"/>
+<path d="M33 54v130M151 54v130M258 54v130M366 54v130M453 54v130M560 54v130M28 119h624" stroke="#d5e0e8" stroke-dasharray="5 5" fill="none"/>
+<path d="M28 185H652" stroke="#c6d1db" stroke-width="1.5"/>
+<polyline points="28,177 33,177 38,176 43,171 48,175 54,163 59,174 64,175 69,176 74,165 79,104 84,131 89,168 94,172 100,172 105,174 110,176 115,177 120,178 125,172 130,175 135,176 141,177 146,178 151,167 156,168 161,161 166,171 171,176 176,176 181,177 187,177 192,175 197,177 202,171 207,91 212,110 217,154 222,166 227,167 233,172 238,176 243,174 248,174 253,171 258,172 263,168 268,101 274,60 279,110 284,64 289,111 294,138 299,149 304,160 309,167 314,170 320,169 325,174 330,171 335,173 340,175 345,178 350,176 355,175 360,169 366,166 371,95 376,99 381,161 386,170 391,174 396,175 401,174 406,176 412,174 417,173 422,176 427,176 432,177 437,177 442,176 447,175 453,173 458,172 463,163 468,171 473,173 478,173 483,172 488,173 493,176 499,176 504,177 509,178 514,178 519,178 524,178 529,176 534,174 539,175 545,175 550,176 555,150 560,161 565,170 570,164 575,157 580,161 586,171 591,174 596,174 601,168 606,172 611,174 616,175 621,175 626,176 632,176 637,177 642,177 647,177 652,178" stroke="#155eaa" fill="none" stroke-linejoin="round" stroke-linecap="round" stroke-width="3.6"/>
+<circle cx="79" cy="104" r="6.1" fill="#fff" stroke="#155eaa" stroke-width="3.6"/>
+<circle cx="161" cy="161" r="6.1" fill="#fff" stroke="#155eaa" stroke-width="3.6"/>
+<circle cx="207" cy="91" r="7.7" fill="#155eaa" stroke="#fff" stroke-width="2.2"/>
+<circle cx="274" cy="60" r="6.1" fill="#fff" stroke="#155eaa" stroke-width="3.6"/>
+<circle cx="371" cy="95" r="6.1" fill="#fff" stroke="#155eaa" stroke-width="3.6"/>
+<circle cx="463" cy="163" r="6.1" fill="#fff" stroke="#155eaa" stroke-width="3.6"/>
+<text x="26" y="237" fill="#b45025" font-size="25" font-weight="650">国投电力 · 收盘价</text>
+<text x="654" y="237" text-anchor="end" font-size="22" fill="#4a5d71">13.31 – 16.82 元</text>
+<rect x="195" y="253" width="24" height="132" fill="#d4eae5"/>
+<path d="M33 254v130M151 254v130M258 254v130M366 254v130M453 254v130M560 254v130M28 319h624" stroke="#d5e0e8" stroke-dasharray="5 5" fill="none"/>
+<path d="M28 385H652" stroke="#c6d1db" stroke-width="1.5"/>
+<polyline points="28,378 33,375 38,370 43,374 48,372 54,373 59,373 64,364 69,364 74,355 79,347 84,337 89,338 94,329 100,323 105,320 110,311 115,317 120,327 125,331 130,318 135,314 141,307 146,313 151,314 156,320 161,328 166,325 171,347 176,346 181,345 187,355 192,356 197,362 202,360 207,364 212,353 217,357 222,363 227,357 233,358 238,353 243,358 248,367 253,365 258,357 263,349 268,347 274,346 279,346 284,350 289,342 294,339 299,339 304,338 309,337 314,338 320,341 325,345 330,346 335,345 340,336 345,326 350,310 355,316 360,313 366,300 371,295 376,289 381,292 386,279 391,282 396,288 401,293 406,285 412,290 417,291 422,298 427,292 432,291 437,292 442,279 447,283 453,291 458,294 463,301 468,306 473,294 478,297 483,303 488,305 493,301 499,299 504,292 509,290 514,282 519,282 524,260 529,283 534,276 539,270 545,273 550,276 555,284 560,277 565,281 570,278 575,279 580,273 586,279 591,284 596,288 601,289 606,292 611,287 616,290 621,292 626,294 632,305 637,299 642,297 647,296 652,299" stroke="#b45025" fill="none" stroke-linejoin="round" stroke-linecap="round" stroke-width="3.6"/>
+<circle cx="141" cy="307" r="6.1" fill="#fff" stroke="#b45025" stroke-width="3.6"/>
+<circle cx="212" cy="353" r="7.7" fill="#b45025" stroke="#fff" stroke-width="2.2"/>
+<circle cx="386" cy="279" r="6.1" fill="#fff" stroke="#b45025" stroke-width="3.6"/>
+<circle cx="442" cy="279" r="6.1" fill="#fff" stroke="#b45025" stroke-width="3.6"/>
+<circle cx="524" cy="260" r="6.1" fill="#fff" stroke="#b45025" stroke-width="3.6"/>
+<circle cx="580" cy="273" r="6.1" fill="#fff" stroke="#b45025" stroke-width="3.6"/>
+<text x="33" y="419" text-anchor="middle" font-size="23" fill="#445972">7月</text>
+<text x="151" y="419" text-anchor="middle" font-size="23" fill="#445972">8月</text>
+<text x="258" y="419" text-anchor="middle" font-size="23" fill="#445972">9月</text>
+<text x="366" y="419" text-anchor="middle" font-size="23" fill="#445972">10月</text>
+<text x="453" y="419" text-anchor="middle" font-size="23" fill="#445972">11月</text>
+<text x="560" y="419" text-anchor="middle" font-size="23" fill="#445972">12月</text>
+</g></svg>

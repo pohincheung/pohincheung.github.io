@@ -1,0 +1,40 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="680" height="434" viewBox="0 0 680 434" role="img" aria-labelledby="title desc">
+<title id="title">海南橡胶与藏格矿业的局部高点</title>
+<desc id="desc">2026 年 6 月 30 日至 12 月 25 日，123 个交易日。上方蓝线为搜索指数，下方棕线为收盘价。3 次重合，实心点为匹配峰，空心点为未匹配峰。</desc>
+<rect width="680" height="434" rx="11" fill="#fafbfc"/>
+<g font-family="system-ui, PingFang SC, Microsoft YaHei, sans-serif" font-variant-numeric="tabular-nums">
+<text x="26" y="37" fill="#155eaa" font-size="25" font-weight="650">海南橡胶 · 搜索指数</text>
+<text x="654" y="37" text-anchor="end" font-size="22" fill="#4a5d71">846 – 91,731</text>
+<rect x="36" y="53" width="25" height="132" fill="#d4eae5"/>
+<rect x="159" y="53" width="24" height="132" fill="#d4eae5"/>
+<rect x="272" y="53" width="24" height="132" fill="#d4eae5"/>
+<path d="M33 54v130M151 54v130M258 54v130M366 54v130M453 54v130M560 54v130M28 119h624" stroke="#d5e0e8" stroke-dasharray="5 5" fill="none"/>
+<path d="M28 185H652" stroke="#c6d1db" stroke-width="1.5"/>
+<polyline points="28,177 33,177 38,177 43,177 48,171 54,177 59,178 64,178 69,177 74,178 79,177 84,177 89,177 94,177 100,178 105,178 110,178 115,176 120,157 125,167 130,177 135,177 141,178 146,178 151,172 156,169 161,174 166,174 171,167 176,167 181,176 187,176 192,177 197,177 202,177 207,175 212,174 217,170 222,157 227,160 233,161 238,169 243,171 248,170 253,160 258,163 263,164 268,164 274,154 279,138 284,60 289,80 294,109 299,159 304,165 309,171 314,173 320,171 325,174 330,175 335,174 340,172 345,175 350,172 355,174 360,160 366,170 371,129 376,144 381,161 386,161 391,160 396,166 401,172 406,174 412,175 417,174 422,175 427,174 432,174 437,174 442,174 447,174 453,175 458,176 463,176 468,176 473,175 478,177 483,177 488,176 493,176 499,176 504,177 509,177 514,177 519,177 524,177 529,177 534,177 539,177 545,177 550,175 555,177 560,177 565,177 570,177 575,177 580,176 586,174 591,177 596,169 601,170 606,175 611,176 616,177 621,175 626,174 632,176 637,177 642,177 647,178 652,178" stroke="#155eaa" fill="none" stroke-linejoin="round" stroke-linecap="round" stroke-width="3.6"/>
+<circle cx="48" cy="171" r="7.7" fill="#155eaa" stroke="#fff" stroke-width="2.2"/>
+<circle cx="120" cy="157" r="6.1" fill="#fff" stroke="#155eaa" stroke-width="3.6"/>
+<circle cx="171" cy="167" r="7.7" fill="#155eaa" stroke="#fff" stroke-width="2.2"/>
+<circle cx="284" cy="60" r="7.7" fill="#155eaa" stroke="#fff" stroke-width="2.2"/>
+<circle cx="371" cy="129" r="6.1" fill="#fff" stroke="#155eaa" stroke-width="3.6"/>
+<circle cx="596" cy="169" r="6.1" fill="#fff" stroke="#155eaa" stroke-width="3.6"/>
+<text x="26" y="237" fill="#b45025" font-size="25" font-weight="650">藏格矿业 · 收盘价</text>
+<text x="654" y="237" text-anchor="end" font-size="22" fill="#4a5d71">58.80 – 90.00 元</text>
+<rect x="36" y="253" width="25" height="132" fill="#d4eae5"/>
+<rect x="159" y="253" width="24" height="132" fill="#d4eae5"/>
+<rect x="272" y="253" width="24" height="132" fill="#d4eae5"/>
+<path d="M33 254v130M151 254v130M258 254v130M366 254v130M453 254v130M560 254v130M28 319h624" stroke="#d5e0e8" stroke-dasharray="5 5" fill="none"/>
+<path d="M28 385H652" stroke="#c6d1db" stroke-width="1.5"/>
+<polyline points="28,338 33,342 38,336 43,323 48,318 54,324 59,334 64,340 69,338 74,346 79,332 84,330 89,333 94,341 100,336 105,327 110,311 115,300 120,308 125,299 130,300 135,299 141,299 146,295 151,298 156,294 161,273 166,272 171,260 176,263 181,289 187,293 192,305 197,307 202,300 207,303 212,315 217,309 222,305 227,308 233,314 238,301 243,302 248,302 253,304 258,302 263,312 268,310 274,314 279,320 284,312 289,303 294,310 299,326 304,327 309,333 314,327 320,332 325,327 330,327 335,322 340,321 345,330 350,336 355,336 360,333 366,329 371,323 376,331 381,328 386,330 391,338 396,335 401,321 406,331 412,333 417,346 422,339 427,341 432,339 437,338 442,341 447,343 453,347 458,350 463,337 468,339 473,349 478,349 483,351 488,353 493,356 499,359 504,360 509,357 514,362 519,362 524,370 529,365 534,371 539,378 545,374 550,362 555,362 560,365 565,363 570,364 575,372 580,367 586,363 591,365 596,364 601,364 606,365 611,368 616,366 621,365 626,365 632,365 637,364 642,362 647,356 652,353" stroke="#b45025" fill="none" stroke-linejoin="round" stroke-linecap="round" stroke-width="3.6"/>
+<circle cx="48" cy="318" r="7.7" fill="#b45025" stroke="#fff" stroke-width="2.2"/>
+<circle cx="171" cy="260" r="7.7" fill="#b45025" stroke="#fff" stroke-width="2.2"/>
+<circle cx="238" cy="301" r="6.1" fill="#fff" stroke="#b45025" stroke-width="3.6"/>
+<circle cx="289" cy="303" r="7.7" fill="#b45025" stroke="#fff" stroke-width="2.2"/>
+<circle cx="401" cy="321" r="6.1" fill="#fff" stroke="#b45025" stroke-width="3.6"/>
+<circle cx="463" cy="337" r="6.1" fill="#fff" stroke="#b45025" stroke-width="3.6"/>
+<text x="33" y="419" text-anchor="middle" font-size="23" fill="#445972">7月</text>
+<text x="151" y="419" text-anchor="middle" font-size="23" fill="#445972">8月</text>
+<text x="258" y="419" text-anchor="middle" font-size="23" fill="#445972">9月</text>
+<text x="366" y="419" text-anchor="middle" font-size="23" fill="#445972">10月</text>
+<text x="453" y="419" text-anchor="middle" font-size="23" fill="#445972">11月</text>
+<text x="560" y="419" text-anchor="middle" font-size="23" fill="#445972">12月</text>
+</g></svg>

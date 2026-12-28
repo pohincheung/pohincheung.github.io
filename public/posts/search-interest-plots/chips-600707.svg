@@ -1,0 +1,38 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="680" height="434" viewBox="0 0 680 434" role="img" aria-labelledby="title desc">
+<title id="title">半导体与彩虹股份的局部高点</title>
+<desc id="desc">2026 年 6 月 30 日至 12 月 25 日，123 个交易日。上方蓝线为搜索指数，下方棕线为收盘价。2 次重合，实心点为匹配峰，空心点为未匹配峰。</desc>
+<rect width="680" height="434" rx="11" fill="#fafbfc"/>
+<g font-family="system-ui, PingFang SC, Microsoft YaHei, sans-serif" font-variant-numeric="tabular-nums">
+<text x="26" y="37" fill="#155eaa" font-size="25" font-weight="650">半导体 · 搜索指数</text>
+<text x="654" y="37" text-anchor="end" font-size="22" fill="#4a5d71">162,515 – 974,010</text>
+<rect x="461" y="53" width="24" height="132" fill="#d4eae5"/>
+<rect x="584" y="53" width="24" height="132" fill="#d4eae5"/>
+<path d="M33 54v130M151 54v130M258 54v130M366 54v130M453 54v130M560 54v130M28 119h624" stroke="#d5e0e8" stroke-dasharray="5 5" fill="none"/>
+<path d="M28 185H652" stroke="#c6d1db" stroke-width="1.5"/>
+<polyline points="28,64 33,60 38,73 43,99 48,141 54,146 59,142 64,121 69,117 74,134 79,135 84,130 89,118 94,124 100,142 105,105 110,123 115,145 120,142 125,149 130,140 135,141 141,129 146,140 151,126 156,138 161,130 166,138 171,148 176,156 181,153 187,157 192,158 197,165 202,156 207,156 212,146 217,152 222,154 227,159 233,156 238,153 243,155 248,162 253,162 258,164 263,164 268,138 274,156 279,170 284,166 289,166 294,169 299,171 304,164 309,158 314,154 320,157 325,158 330,166 335,162 340,170 345,173 350,166 355,172 360,177 366,169 371,170 376,168 381,163 386,160 391,163 396,169 401,166 406,166 412,171 417,171 422,172 427,173 432,170 437,172 442,171 447,174 453,176 458,171 463,146 468,141 473,141 478,174 483,173 488,172 493,169 499,170 504,175 509,169 514,171 519,170 524,142 529,164 534,172 539,161 545,167 550,164 555,164 560,165 565,170 570,172 575,173 580,177 586,173 591,174 596,153 601,173 606,178 611,175 616,172 621,174 626,178 632,178 637,168 642,148 647,160 652,158" stroke="#155eaa" fill="none" stroke-linejoin="round" stroke-linecap="round" stroke-width="3.6"/>
+<circle cx="105" cy="105" r="6.1" fill="#fff" stroke="#155eaa" stroke-width="3.6"/>
+<circle cx="268" cy="138" r="6.1" fill="#fff" stroke="#155eaa" stroke-width="3.6"/>
+<circle cx="314" cy="154" r="6.1" fill="#fff" stroke="#155eaa" stroke-width="3.6"/>
+<circle cx="473" cy="141" r="7.7" fill="#155eaa" stroke="#fff" stroke-width="2.2"/>
+<circle cx="524" cy="142" r="6.1" fill="#fff" stroke="#155eaa" stroke-width="3.6"/>
+<circle cx="596" cy="153" r="7.7" fill="#155eaa" stroke="#fff" stroke-width="2.2"/>
+<text x="26" y="237" fill="#b45025" font-size="25" font-weight="650">彩虹股份 · 收盘价</text>
+<text x="654" y="237" text-anchor="end" font-size="22" fill="#4a5d71">5.85 – 17.66 元</text>
+<rect x="461" y="253" width="24" height="132" fill="#d4eae5"/>
+<rect x="584" y="253" width="24" height="132" fill="#d4eae5"/>
+<path d="M33 254v130M151 254v130M258 254v130M366 254v130M453 254v130M560 254v130M28 319h624" stroke="#d5e0e8" stroke-dasharray="5 5" fill="none"/>
+<path d="M28 385H652" stroke="#c6d1db" stroke-width="1.5"/>
+<polyline points="28,268 33,260 38,270 43,286 48,301 54,307 59,314 64,312 69,317 74,329 79,324 84,330 89,337 94,342 100,351 105,344 110,346 115,346 120,350 125,345 130,351 135,354 141,359 146,359 151,359 156,353 161,347 166,345 171,342 176,343 181,344 187,343 192,345 197,343 202,338 207,329 212,333 217,339 222,339 227,344 233,344 238,345 243,341 248,344 253,343 258,347 263,348 268,349 274,352 279,349 284,350 289,350 294,351 299,351 304,350 309,347 314,345 320,344 325,344 330,338 335,341 340,339 345,342 350,333 355,341 360,336 366,345 371,349 376,355 381,353 386,357 391,360 396,361 401,361 406,360 412,360 417,363 422,362 427,365 432,367 437,365 442,368 447,371 453,369 458,370 463,366 468,366 473,368 478,368 483,366 488,366 493,367 499,369 504,373 509,371 514,371 519,371 524,374 529,373 534,374 539,377 545,377 550,372 555,368 560,371 565,369 570,369 575,373 580,374 586,371 591,373 596,372 601,372 606,371 611,371 616,372 621,372 626,373 632,372 637,374 642,376 647,376 652,378" stroke="#b45025" fill="none" stroke-linejoin="round" stroke-linecap="round" stroke-width="3.6"/>
+<circle cx="125" cy="345" r="6.1" fill="#fff" stroke="#b45025" stroke-width="3.6"/>
+<circle cx="207" cy="329" r="6.1" fill="#fff" stroke="#b45025" stroke-width="3.6"/>
+<circle cx="350" cy="333" r="6.1" fill="#fff" stroke="#b45025" stroke-width="3.6"/>
+<circle cx="468" cy="366" r="7.7" fill="#b45025" stroke="#fff" stroke-width="2.2"/>
+<circle cx="555" cy="368" r="6.1" fill="#fff" stroke="#b45025" stroke-width="3.6"/>
+<circle cx="606" cy="371" r="7.7" fill="#b45025" stroke="#fff" stroke-width="2.2"/>
+<text x="33" y="419" text-anchor="middle" font-size="23" fill="#445972">7月</text>
+<text x="151" y="419" text-anchor="middle" font-size="23" fill="#445972">8月</text>
+<text x="258" y="419" text-anchor="middle" font-size="23" fill="#445972">9月</text>
+<text x="366" y="419" text-anchor="middle" font-size="23" fill="#445972">10月</text>
+<text x="453" y="419" text-anchor="middle" font-size="23" fill="#445972">11月</text>
+<text x="560" y="419" text-anchor="middle" font-size="23" fill="#445972">12月</text>
+</g></svg>

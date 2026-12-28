@@ -1,0 +1,42 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="680" height="434" viewBox="0 0 680 434" role="img" aria-labelledby="title desc">
+<title id="title">厄尔尼诺与金风科技的局部高点</title>
+<desc id="desc">2026 年 6 月 30 日至 12 月 25 日，123 个交易日。上方蓝线为搜索指数，下方棕线为收盘价。4 次重合，实心点为匹配峰，空心点为未匹配峰。</desc>
+<rect width="680" height="434" rx="11" fill="#fafbfc"/>
+<g font-family="system-ui, PingFang SC, Microsoft YaHei, sans-serif" font-variant-numeric="tabular-nums">
+<text x="26" y="37" fill="#155eaa" font-size="25" font-weight="650">厄尔尼诺 · 搜索指数</text>
+<text x="654" y="37" text-anchor="end" font-size="22" fill="#4a5d71">15,422 – 1,722,898</text>
+<rect x="67" y="53" width="24" height="132" fill="#d4eae5"/>
+<rect x="149" y="53" width="24" height="132" fill="#d4eae5"/>
+<rect x="195" y="53" width="24" height="132" fill="#d4eae5"/>
+<rect x="451" y="53" width="24" height="132" fill="#d4eae5"/>
+<path d="M33 54v130M151 54v130M258 54v130M366 54v130M453 54v130M560 54v130M28 119h624" stroke="#d5e0e8" stroke-dasharray="5 5" fill="none"/>
+<path d="M28 185H652" stroke="#c6d1db" stroke-width="1.5"/>
+<polyline points="28,177 33,177 38,176 43,171 48,175 54,163 59,174 64,175 69,176 74,165 79,104 84,131 89,168 94,172 100,172 105,174 110,176 115,177 120,178 125,172 130,175 135,176 141,177 146,178 151,167 156,168 161,161 166,171 171,176 176,176 181,177 187,177 192,175 197,177 202,171 207,91 212,110 217,154 222,166 227,167 233,172 238,176 243,174 248,174 253,171 258,172 263,168 268,101 274,60 279,110 284,64 289,111 294,138 299,149 304,160 309,167 314,170 320,169 325,174 330,171 335,173 340,175 345,178 350,176 355,175 360,169 366,166 371,95 376,99 381,161 386,170 391,174 396,175 401,174 406,176 412,174 417,173 422,176 427,176 432,177 437,177 442,176 447,175 453,173 458,172 463,163 468,171 473,173 478,173 483,172 488,173 493,176 499,176 504,177 509,178 514,178 519,178 524,178 529,176 534,174 539,175 545,175 550,176 555,150 560,161 565,170 570,164 575,157 580,161 586,171 591,174 596,174 601,168 606,172 611,174 616,175 621,175 626,176 632,176 637,177 642,177 647,177 652,178" stroke="#155eaa" fill="none" stroke-linejoin="round" stroke-linecap="round" stroke-width="3.6"/>
+<circle cx="79" cy="104" r="7.7" fill="#155eaa" stroke="#fff" stroke-width="2.2"/>
+<circle cx="161" cy="161" r="7.7" fill="#155eaa" stroke="#fff" stroke-width="2.2"/>
+<circle cx="207" cy="91" r="7.7" fill="#155eaa" stroke="#fff" stroke-width="2.2"/>
+<circle cx="274" cy="60" r="6.1" fill="#fff" stroke="#155eaa" stroke-width="3.6"/>
+<circle cx="371" cy="95" r="6.1" fill="#fff" stroke="#155eaa" stroke-width="3.6"/>
+<circle cx="463" cy="163" r="7.7" fill="#155eaa" stroke="#fff" stroke-width="2.2"/>
+<text x="26" y="237" fill="#b45025" font-size="25" font-weight="650">金风科技 · 收盘价</text>
+<text x="654" y="237" text-anchor="end" font-size="22" fill="#4a5d71">12.55 – 24.66 元</text>
+<rect x="67" y="253" width="24" height="132" fill="#d4eae5"/>
+<rect x="149" y="253" width="24" height="132" fill="#d4eae5"/>
+<rect x="195" y="253" width="24" height="132" fill="#d4eae5"/>
+<rect x="451" y="253" width="24" height="132" fill="#d4eae5"/>
+<path d="M33 254v130M151 254v130M258 254v130M366 254v130M453 254v130M560 254v130M28 319h624" stroke="#d5e0e8" stroke-dasharray="5 5" fill="none"/>
+<path d="M28 385H652" stroke="#c6d1db" stroke-width="1.5"/>
+<polyline points="28,267 33,260 38,271 43,261 48,267 54,284 59,295 64,302 69,282 74,303 79,313 84,316 89,319 94,335 100,334 105,329 110,330 115,321 120,329 125,323 130,325 135,324 141,325 146,321 151,313 156,310 161,304 166,298 171,288 176,289 181,306 187,301 192,296 197,296 202,288 207,286 212,286 217,307 222,313 227,322 233,320 238,319 243,318 248,321 253,322 258,323 263,327 268,328 274,330 279,328 284,327 289,326 294,324 299,319 304,312 309,317 314,323 320,323 325,323 330,324 335,325 340,327 345,326 350,332 355,334 360,332 366,338 371,341 376,344 381,346 386,352 391,356 396,353 401,352 406,353 412,352 417,357 422,355 427,359 432,363 437,360 442,355 447,360 453,359 458,360 463,354 468,350 473,353 478,352 483,352 488,354 493,357 499,361 504,367 509,368 514,367 519,369 524,375 529,371 534,372 539,378 545,378 550,371 555,366 560,368 565,367 570,368 575,373 580,375 586,369 591,370 596,369 601,368 606,368 611,369 616,370 621,371 626,372 632,369 637,371 642,374 647,374 652,377" stroke="#b45025" fill="none" stroke-linejoin="round" stroke-linecap="round" stroke-width="3.6"/>
+<circle cx="69" cy="282" r="7.7" fill="#b45025" stroke="#fff" stroke-width="2.2"/>
+<circle cx="171" cy="288" r="7.7" fill="#b45025" stroke="#fff" stroke-width="2.2"/>
+<circle cx="212" cy="286" r="7.7" fill="#b45025" stroke="#fff" stroke-width="2.2"/>
+<circle cx="304" cy="312" r="6.1" fill="#fff" stroke="#b45025" stroke-width="3.6"/>
+<circle cx="468" cy="350" r="7.7" fill="#b45025" stroke="#fff" stroke-width="2.2"/>
+<circle cx="555" cy="366" r="6.1" fill="#fff" stroke="#b45025" stroke-width="3.6"/>
+<text x="33" y="419" text-anchor="middle" font-size="23" fill="#445972">7月</text>
+<text x="151" y="419" text-anchor="middle" font-size="23" fill="#445972">8月</text>
+<text x="258" y="419" text-anchor="middle" font-size="23" fill="#445972">9月</text>
+<text x="366" y="419" text-anchor="middle" font-size="23" fill="#445972">10月</text>
+<text x="453" y="419" text-anchor="middle" font-size="23" fill="#445972">11月</text>
+<text x="560" y="419" text-anchor="middle" font-size="23" fill="#445972">12月</text>
+</g></svg>

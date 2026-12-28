@@ -1,0 +1,42 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="680" height="434" viewBox="0 0 680 434" role="img" aria-labelledby="title desc">
+<title id="title">半导体与华能水电的局部高点</title>
+<desc id="desc">2026 年 6 月 30 日至 12 月 25 日，123 个交易日。上方蓝线为搜索指数，下方棕线为收盘价。4 次重合，实心点为匹配峰，空心点为未匹配峰。</desc>
+<rect width="680" height="434" rx="11" fill="#fafbfc"/>
+<g font-family="system-ui, PingFang SC, Microsoft YaHei, sans-serif" font-variant-numeric="tabular-nums">
+<text x="26" y="37" fill="#155eaa" font-size="25" font-weight="650">半导体 · 搜索指数</text>
+<text x="654" y="37" text-anchor="end" font-size="22" fill="#4a5d71">162,515 – 974,010</text>
+<rect x="92" y="53" width="25" height="132" fill="#d4eae5"/>
+<rect x="256" y="53" width="25" height="132" fill="#d4eae5"/>
+<rect x="302" y="53" width="25" height="132" fill="#d4eae5"/>
+<rect x="512" y="53" width="24" height="132" fill="#d4eae5"/>
+<path d="M33 54v130M151 54v130M258 54v130M366 54v130M453 54v130M560 54v130M28 119h624" stroke="#d5e0e8" stroke-dasharray="5 5" fill="none"/>
+<path d="M28 185H652" stroke="#c6d1db" stroke-width="1.5"/>
+<polyline points="28,64 33,60 38,73 43,99 48,141 54,146 59,142 64,121 69,117 74,134 79,135 84,130 89,118 94,124 100,142 105,105 110,123 115,145 120,142 125,149 130,140 135,141 141,129 146,140 151,126 156,138 161,130 166,138 171,148 176,156 181,153 187,157 192,158 197,165 202,156 207,156 212,146 217,152 222,154 227,159 233,156 238,153 243,155 248,162 253,162 258,164 263,164 268,138 274,156 279,170 284,166 289,166 294,169 299,171 304,164 309,158 314,154 320,157 325,158 330,166 335,162 340,170 345,173 350,166 355,172 360,177 366,169 371,170 376,168 381,163 386,160 391,163 396,169 401,166 406,166 412,171 417,171 422,172 427,173 432,170 437,172 442,171 447,174 453,176 458,171 463,146 468,141 473,141 478,174 483,173 488,172 493,169 499,170 504,175 509,169 514,171 519,170 524,142 529,164 534,172 539,161 545,167 550,164 555,164 560,165 565,170 570,172 575,173 580,177 586,173 591,174 596,153 601,173 606,178 611,175 616,172 621,174 626,178 632,178 637,168 642,148 647,160 652,158" stroke="#155eaa" fill="none" stroke-linejoin="round" stroke-linecap="round" stroke-width="3.6"/>
+<circle cx="105" cy="105" r="7.7" fill="#155eaa" stroke="#fff" stroke-width="2.2"/>
+<circle cx="268" cy="138" r="7.7" fill="#155eaa" stroke="#fff" stroke-width="2.2"/>
+<circle cx="314" cy="154" r="7.7" fill="#155eaa" stroke="#fff" stroke-width="2.2"/>
+<circle cx="473" cy="141" r="6.1" fill="#fff" stroke="#155eaa" stroke-width="3.6"/>
+<circle cx="524" cy="142" r="7.7" fill="#155eaa" stroke="#fff" stroke-width="2.2"/>
+<circle cx="596" cy="153" r="6.1" fill="#fff" stroke="#155eaa" stroke-width="3.6"/>
+<text x="26" y="237" fill="#b45025" font-size="25" font-weight="650">华能水电 · 收盘价</text>
+<text x="654" y="237" text-anchor="end" font-size="22" fill="#4a5d71">8.89 – 11.80 元</text>
+<rect x="92" y="253" width="25" height="132" fill="#d4eae5"/>
+<rect x="256" y="253" width="25" height="132" fill="#d4eae5"/>
+<rect x="302" y="253" width="25" height="132" fill="#d4eae5"/>
+<rect x="512" y="253" width="24" height="132" fill="#d4eae5"/>
+<path d="M33 254v130M151 254v130M258 254v130M366 254v130M453 254v130M560 254v130M28 319h624" stroke="#d5e0e8" stroke-dasharray="5 5" fill="none"/>
+<path d="M28 385H652" stroke="#c6d1db" stroke-width="1.5"/>
+<polyline points="28,378 33,374 38,368 43,366 48,364 54,363 59,354 64,349 69,348 74,341 79,341 84,341 89,346 94,339 100,327 105,325 110,324 115,326 120,331 125,337 130,334 135,333 141,327 146,328 151,328 156,335 161,343 166,343 171,346 176,344 181,342 187,346 192,345 197,349 202,351 207,347 212,343 217,347 222,350 227,346 233,342 238,343 243,348 248,351 253,351 258,345 263,337 268,340 274,343 279,350 284,349 289,343 294,344 299,340 304,337 309,342 314,341 320,344 325,346 330,347 335,348 340,349 345,343 350,338 355,342 360,337 366,329 371,329 376,326 381,328 386,311 391,318 396,321 401,322 406,314 412,318 417,322 422,327 427,320 432,315 437,312 442,304 447,305 453,305 458,305 463,305 468,311 473,294 478,293 483,296 488,300 493,299 499,295 504,291 509,291 514,281 519,275 524,269 529,269 534,266 539,269 545,268 550,274 555,278 560,270 565,268 570,269 575,266 580,260 586,267 591,267 596,271 601,271 606,269 611,262 616,264 621,269 626,269 632,280 637,269 642,270 647,266 652,271" stroke="#b45025" fill="none" stroke-linejoin="round" stroke-linecap="round" stroke-width="3.6"/>
+<circle cx="110" cy="324" r="7.7" fill="#b45025" stroke="#fff" stroke-width="2.2"/>
+<circle cx="263" cy="337" r="7.7" fill="#b45025" stroke="#fff" stroke-width="2.2"/>
+<circle cx="304" cy="337" r="7.7" fill="#b45025" stroke="#fff" stroke-width="2.2"/>
+<circle cx="386" cy="311" r="6.1" fill="#fff" stroke="#b45025" stroke-width="3.6"/>
+<circle cx="534" cy="266" r="7.7" fill="#b45025" stroke="#fff" stroke-width="2.2"/>
+<circle cx="580" cy="260" r="6.1" fill="#fff" stroke="#b45025" stroke-width="3.6"/>
+<text x="33" y="419" text-anchor="middle" font-size="23" fill="#445972">7月</text>
+<text x="151" y="419" text-anchor="middle" font-size="23" fill="#445972">8月</text>
+<text x="258" y="419" text-anchor="middle" font-size="23" fill="#445972">9月</text>
+<text x="366" y="419" text-anchor="middle" font-size="23" fill="#445972">10月</text>
+<text x="453" y="419" text-anchor="middle" font-size="23" fill="#445972">11月</text>
+<text x="560" y="419" text-anchor="middle" font-size="23" fill="#445972">12月</text>
+</g></svg>

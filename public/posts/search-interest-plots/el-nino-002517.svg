@@ -1,0 +1,44 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="680" height="434" viewBox="0 0 680 434" role="img" aria-labelledby="title desc">
+<title id="title">厄尔尼诺与恺英网络的局部高点</title>
+<desc id="desc">2026 年 6 月 30 日至 12 月 25 日，123 个交易日。上方蓝线为搜索指数，下方棕线为收盘价。5 次重合，实心点为匹配峰，空心点为未匹配峰。</desc>
+<rect width="680" height="434" rx="11" fill="#fafbfc"/>
+<g font-family="system-ui, PingFang SC, Microsoft YaHei, sans-serif" font-variant-numeric="tabular-nums">
+<text x="26" y="37" fill="#155eaa" font-size="25" font-weight="650">厄尔尼诺 · 搜索指数</text>
+<text x="654" y="37" text-anchor="end" font-size="22" fill="#4a5d71">15,422 – 1,722,898</text>
+<rect x="67" y="53" width="24" height="132" fill="#d4eae5"/>
+<rect x="149" y="53" width="24" height="132" fill="#d4eae5"/>
+<rect x="195" y="53" width="24" height="132" fill="#d4eae5"/>
+<rect x="261" y="53" width="25" height="132" fill="#d4eae5"/>
+<rect x="451" y="53" width="24" height="132" fill="#d4eae5"/>
+<path d="M33 54v130M151 54v130M258 54v130M366 54v130M453 54v130M560 54v130M28 119h624" stroke="#d5e0e8" stroke-dasharray="5 5" fill="none"/>
+<path d="M28 185H652" stroke="#c6d1db" stroke-width="1.5"/>
+<polyline points="28,177 33,177 38,176 43,171 48,175 54,163 59,174 64,175 69,176 74,165 79,104 84,131 89,168 94,172 100,172 105,174 110,176 115,177 120,178 125,172 130,175 135,176 141,177 146,178 151,167 156,168 161,161 166,171 171,176 176,176 181,177 187,177 192,175 197,177 202,171 207,91 212,110 217,154 222,166 227,167 233,172 238,176 243,174 248,174 253,171 258,172 263,168 268,101 274,60 279,110 284,64 289,111 294,138 299,149 304,160 309,167 314,170 320,169 325,174 330,171 335,173 340,175 345,178 350,176 355,175 360,169 366,166 371,95 376,99 381,161 386,170 391,174 396,175 401,174 406,176 412,174 417,173 422,176 427,176 432,177 437,177 442,176 447,175 453,173 458,172 463,163 468,171 473,173 478,173 483,172 488,173 493,176 499,176 504,177 509,178 514,178 519,178 524,178 529,176 534,174 539,175 545,175 550,176 555,150 560,161 565,170 570,164 575,157 580,161 586,171 591,174 596,174 601,168 606,172 611,174 616,175 621,175 626,176 632,176 637,177 642,177 647,177 652,178" stroke="#155eaa" fill="none" stroke-linejoin="round" stroke-linecap="round" stroke-width="3.6"/>
+<circle cx="79" cy="104" r="7.7" fill="#155eaa" stroke="#fff" stroke-width="2.2"/>
+<circle cx="161" cy="161" r="7.7" fill="#155eaa" stroke="#fff" stroke-width="2.2"/>
+<circle cx="207" cy="91" r="7.7" fill="#155eaa" stroke="#fff" stroke-width="2.2"/>
+<circle cx="274" cy="60" r="7.7" fill="#155eaa" stroke="#fff" stroke-width="2.2"/>
+<circle cx="371" cy="95" r="6.1" fill="#fff" stroke="#155eaa" stroke-width="3.6"/>
+<circle cx="463" cy="163" r="7.7" fill="#155eaa" stroke="#fff" stroke-width="2.2"/>
+<text x="26" y="237" fill="#b45025" font-size="25" font-weight="650">恺英网络 · 收盘价</text>
+<text x="654" y="237" text-anchor="end" font-size="22" fill="#4a5d71">13.05 – 18.58 元</text>
+<rect x="67" y="253" width="24" height="132" fill="#d4eae5"/>
+<rect x="149" y="253" width="24" height="132" fill="#d4eae5"/>
+<rect x="195" y="253" width="24" height="132" fill="#d4eae5"/>
+<rect x="261" y="253" width="25" height="132" fill="#d4eae5"/>
+<rect x="451" y="253" width="24" height="132" fill="#d4eae5"/>
+<path d="M33 254v130M151 254v130M258 254v130M366 254v130M453 254v130M560 254v130M28 319h624" stroke="#d5e0e8" stroke-dasharray="5 5" fill="none"/>
+<path d="M28 385H652" stroke="#c6d1db" stroke-width="1.5"/>
+<polyline points="28,310 33,317 38,305 43,295 48,288 54,296 59,308 64,308 69,295 74,315 79,323 84,290 89,294 94,311 100,300 105,298 110,314 115,325 120,339 125,328 130,333 135,300 141,304 146,290 151,272 156,260 161,264 166,275 171,274 176,266 181,273 187,276 192,286 197,266 202,282 207,289 212,299 217,301 222,302 227,303 233,304 238,305 243,301 248,302 253,290 258,294 263,299 268,293 274,285 279,280 284,278 289,292 294,279 299,279 304,294 309,287 314,298 320,304 325,302 330,298 335,296 340,307 345,311 350,322 355,318 360,315 366,322 371,311 376,307 381,314 386,318 391,327 396,334 401,331 406,329 412,336 417,345 422,335 427,324 432,333 437,333 442,327 447,336 453,314 458,301 463,295 468,286 473,290 478,301 483,297 488,294 493,308 499,315 504,324 509,325 514,334 519,340 524,372 529,365 534,369 539,377 545,378 550,357 555,346 560,354 565,347 570,347 575,355 580,347 586,345 591,345 596,334 601,328 606,329 611,333 616,336 621,340 626,339 632,332 637,320 642,313 647,317 652,320" stroke="#b45025" fill="none" stroke-linejoin="round" stroke-linecap="round" stroke-width="3.6"/>
+<circle cx="48" cy="288" r="6.1" fill="#fff" stroke="#b45025" stroke-width="3.6"/>
+<circle cx="84" cy="290" r="7.7" fill="#b45025" stroke="#fff" stroke-width="2.2"/>
+<circle cx="156" cy="260" r="7.7" fill="#b45025" stroke="#fff" stroke-width="2.2"/>
+<circle cx="197" cy="266" r="7.7" fill="#b45025" stroke="#fff" stroke-width="2.2"/>
+<circle cx="284" cy="278" r="7.7" fill="#b45025" stroke="#fff" stroke-width="2.2"/>
+<circle cx="468" cy="286" r="7.7" fill="#b45025" stroke="#fff" stroke-width="2.2"/>
+<text x="33" y="419" text-anchor="middle" font-size="23" fill="#445972">7月</text>
+<text x="151" y="419" text-anchor="middle" font-size="23" fill="#445972">8月</text>
+<text x="258" y="419" text-anchor="middle" font-size="23" fill="#445972">9月</text>
+<text x="366" y="419" text-anchor="middle" font-size="23" fill="#445972">10月</text>
+<text x="453" y="419" text-anchor="middle" font-size="23" fill="#445972">11月</text>
+<text x="560" y="419" text-anchor="middle" font-size="23" fill="#445972">12月</text>
+</g></svg>

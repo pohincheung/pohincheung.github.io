@@ -1,0 +1,42 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="680" height="434" viewBox="0 0 680 434" role="img" aria-labelledby="title desc">
+<title id="title">有色与中国船舶的局部高点</title>
+<desc id="desc">2026 年 6 月 30 日至 12 月 25 日，123 个交易日。上方蓝线为搜索指数，下方棕线为收盘价。4 次重合，实心点为匹配峰，空心点为未匹配峰。</desc>
+<rect width="680" height="434" rx="11" fill="#fafbfc"/>
+<g font-family="system-ui, PingFang SC, Microsoft YaHei, sans-serif" font-variant-numeric="tabular-nums">
+<text x="26" y="37" fill="#155eaa" font-size="25" font-weight="650">有色 · 搜索指数</text>
+<text x="654" y="37" text-anchor="end" font-size="22" fill="#4a5d71">49,591 – 181,647</text>
+<rect x="36" y="53" width="25" height="132" fill="#d4eae5"/>
+<rect x="159" y="53" width="24" height="132" fill="#d4eae5"/>
+<rect x="272" y="53" width="24" height="132" fill="#d4eae5"/>
+<rect x="364" y="53" width="24" height="132" fill="#d4eae5"/>
+<path d="M33 54v130M151 54v130M258 54v130M366 54v130M453 54v130M560 54v130M28 119h624" stroke="#d5e0e8" stroke-dasharray="5 5" fill="none"/>
+<path d="M28 185H652" stroke="#c6d1db" stroke-width="1.5"/>
+<polyline points="28,116 33,127 38,123 43,131 48,83 54,137 59,141 64,120 69,149 74,134 79,139 84,145 89,151 94,145 100,142 105,147 110,91 115,81 120,130 125,143 130,134 135,132 141,110 146,133 151,131 156,141 161,111 166,81 171,60 176,87 181,70 187,98 192,95 197,117 202,125 207,129 212,136 217,124 222,125 227,119 233,130 238,108 243,116 248,131 253,119 258,131 263,146 268,138 274,145 279,143 284,90 289,129 294,149 299,143 304,156 309,160 314,159 320,150 325,157 330,156 335,157 340,165 345,152 350,158 355,163 360,171 366,158 371,160 376,144 381,147 386,163 391,146 396,160 401,164 406,152 412,165 417,161 422,160 427,158 432,146 437,160 442,157 447,153 453,159 458,163 463,164 468,155 473,164 478,167 483,166 488,163 493,165 499,162 504,166 509,166 514,162 519,164 524,161 529,165 534,165 539,164 545,165 550,168 555,156 560,161 565,164 570,170 575,171 580,174 586,175 591,178 596,175 601,174 606,177 611,170 616,162 621,159 626,167 632,163 637,173 642,172 647,173 652,172" stroke="#155eaa" fill="none" stroke-linejoin="round" stroke-linecap="round" stroke-width="3.6"/>
+<circle cx="48" cy="83" r="7.7" fill="#155eaa" stroke="#fff" stroke-width="2.2"/>
+<circle cx="115" cy="81" r="6.1" fill="#fff" stroke="#155eaa" stroke-width="3.6"/>
+<circle cx="171" cy="60" r="7.7" fill="#155eaa" stroke="#fff" stroke-width="2.2"/>
+<circle cx="284" cy="90" r="7.7" fill="#155eaa" stroke="#fff" stroke-width="2.2"/>
+<circle cx="376" cy="144" r="7.7" fill="#155eaa" stroke="#fff" stroke-width="2.2"/>
+<circle cx="432" cy="146" r="6.1" fill="#fff" stroke="#155eaa" stroke-width="3.6"/>
+<text x="26" y="237" fill="#b45025" font-size="25" font-weight="650">中国船舶 · 收盘价</text>
+<text x="654" y="237" text-anchor="end" font-size="22" fill="#4a5d71">32.34 – 41.02 元</text>
+<rect x="36" y="253" width="25" height="132" fill="#d4eae5"/>
+<rect x="159" y="253" width="24" height="132" fill="#d4eae5"/>
+<rect x="272" y="253" width="24" height="132" fill="#d4eae5"/>
+<rect x="364" y="253" width="24" height="132" fill="#d4eae5"/>
+<path d="M33 254v130M151 254v130M258 254v130M366 254v130M453 254v130M560 254v130M28 319h624" stroke="#d5e0e8" stroke-dasharray="5 5" fill="none"/>
+<path d="M28 385H652" stroke="#c6d1db" stroke-width="1.5"/>
+<polyline points="28,358 33,339 38,351 43,313 48,306 54,310 59,329 64,327 69,314 74,353 79,359 84,351 89,369 94,378 100,369 105,370 110,369 115,359 120,368 125,362 130,362 135,346 141,347 146,339 151,340 156,349 161,339 166,343 171,344 176,344 181,356 187,357 192,358 197,363 202,360 207,362 212,367 217,369 222,360 227,358 233,358 238,354 243,348 248,345 253,354 258,350 263,356 268,351 274,308 279,296 284,286 289,280 294,263 299,277 304,288 309,299 314,304 320,288 325,281 330,260 335,272 340,293 345,300 350,300 355,288 360,286 366,276 371,294 376,301 381,285 386,300 391,336 396,331 401,327 406,339 412,344 417,348 422,340 427,340 432,347 437,359 442,357 447,364 453,354 458,338 463,335 468,337 473,340 478,342 483,352 488,355 493,353 499,354 504,354 509,356 514,346 519,346 524,349 529,351 534,337 539,343 545,347 550,338 555,330 560,335 565,340 570,340 575,336 580,333 586,329 591,319 596,322 601,332 606,316 611,326 616,331 621,330 626,327 632,325 637,319 642,320 647,324 652,328" stroke="#b45025" fill="none" stroke-linejoin="round" stroke-linecap="round" stroke-width="3.6"/>
+<circle cx="48" cy="306" r="7.7" fill="#b45025" stroke="#fff" stroke-width="2.2"/>
+<circle cx="161" cy="339" r="7.7" fill="#b45025" stroke="#fff" stroke-width="2.2"/>
+<circle cx="294" cy="263" r="7.7" fill="#b45025" stroke="#fff" stroke-width="2.2"/>
+<circle cx="330" cy="260" r="6.1" fill="#fff" stroke="#b45025" stroke-width="3.6"/>
+<circle cx="366" cy="276" r="7.7" fill="#b45025" stroke="#fff" stroke-width="2.2"/>
+<circle cx="463" cy="335" r="6.1" fill="#fff" stroke="#b45025" stroke-width="3.6"/>
+<text x="33" y="419" text-anchor="middle" font-size="23" fill="#445972">7月</text>
+<text x="151" y="419" text-anchor="middle" font-size="23" fill="#445972">8月</text>
+<text x="258" y="419" text-anchor="middle" font-size="23" fill="#445972">9月</text>
+<text x="366" y="419" text-anchor="middle" font-size="23" fill="#445972">10月</text>
+<text x="453" y="419" text-anchor="middle" font-size="23" fill="#445972">11月</text>
+<text x="560" y="419" text-anchor="middle" font-size="23" fill="#445972">12月</text>
+</g></svg>

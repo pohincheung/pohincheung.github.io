@@ -1,0 +1,38 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="680" height="434" viewBox="0 0 680 434" role="img" aria-labelledby="title desc">
+<title id="title">半导体与和辉光电的局部高点</title>
+<desc id="desc">2026 年 6 月 30 日至 12 月 25 日，123 个交易日。上方蓝线为搜索指数，下方棕线为收盘价。2 次重合，实心点为匹配峰，空心点为未匹配峰。</desc>
+<rect width="680" height="434" rx="11" fill="#fafbfc"/>
+<g font-family="system-ui, PingFang SC, Microsoft YaHei, sans-serif" font-variant-numeric="tabular-nums">
+<text x="26" y="37" fill="#155eaa" font-size="25" font-weight="650">半导体 · 搜索指数</text>
+<text x="654" y="37" text-anchor="end" font-size="22" fill="#4a5d71">162,515 – 974,010</text>
+<rect x="92" y="53" width="25" height="132" fill="#d4eae5"/>
+<rect x="461" y="53" width="24" height="132" fill="#d4eae5"/>
+<path d="M33 54v130M151 54v130M258 54v130M366 54v130M453 54v130M560 54v130M28 119h624" stroke="#d5e0e8" stroke-dasharray="5 5" fill="none"/>
+<path d="M28 185H652" stroke="#c6d1db" stroke-width="1.5"/>
+<polyline points="28,64 33,60 38,73 43,99 48,141 54,146 59,142 64,121 69,117 74,134 79,135 84,130 89,118 94,124 100,142 105,105 110,123 115,145 120,142 125,149 130,140 135,141 141,129 146,140 151,126 156,138 161,130 166,138 171,148 176,156 181,153 187,157 192,158 197,165 202,156 207,156 212,146 217,152 222,154 227,159 233,156 238,153 243,155 248,162 253,162 258,164 263,164 268,138 274,156 279,170 284,166 289,166 294,169 299,171 304,164 309,158 314,154 320,157 325,158 330,166 335,162 340,170 345,173 350,166 355,172 360,177 366,169 371,170 376,168 381,163 386,160 391,163 396,169 401,166 406,166 412,171 417,171 422,172 427,173 432,170 437,172 442,171 447,174 453,176 458,171 463,146 468,141 473,141 478,174 483,173 488,172 493,169 499,170 504,175 509,169 514,171 519,170 524,142 529,164 534,172 539,161 545,167 550,164 555,164 560,165 565,170 570,172 575,173 580,177 586,173 591,174 596,153 601,173 606,178 611,175 616,172 621,174 626,178 632,178 637,168 642,148 647,160 652,158" stroke="#155eaa" fill="none" stroke-linejoin="round" stroke-linecap="round" stroke-width="3.6"/>
+<circle cx="105" cy="105" r="7.7" fill="#155eaa" stroke="#fff" stroke-width="2.2"/>
+<circle cx="268" cy="138" r="6.1" fill="#fff" stroke="#155eaa" stroke-width="3.6"/>
+<circle cx="314" cy="154" r="6.1" fill="#fff" stroke="#155eaa" stroke-width="3.6"/>
+<circle cx="473" cy="141" r="7.7" fill="#155eaa" stroke="#fff" stroke-width="2.2"/>
+<circle cx="524" cy="142" r="6.1" fill="#fff" stroke="#155eaa" stroke-width="3.6"/>
+<circle cx="596" cy="153" r="6.1" fill="#fff" stroke="#155eaa" stroke-width="3.6"/>
+<text x="26" y="237" fill="#b45025" font-size="25" font-weight="650">和辉光电 · 收盘价</text>
+<text x="654" y="237" text-anchor="end" font-size="22" fill="#4a5d71">1.63 – 2.61 元</text>
+<rect x="92" y="253" width="25" height="132" fill="#d4eae5"/>
+<rect x="461" y="253" width="24" height="132" fill="#d4eae5"/>
+<path d="M33 254v130M151 254v130M258 254v130M366 254v130M453 254v130M560 254v130M28 319h624" stroke="#d5e0e8" stroke-dasharray="5 5" fill="none"/>
+<path d="M28 385H652" stroke="#c6d1db" stroke-width="1.5"/>
+<polyline points="28,261 33,260 38,266 43,279 48,291 54,290 59,296 64,288 69,272 74,295 79,286 84,290 89,293 94,296 100,289 105,285 110,291 115,290 120,294 125,289 130,289 135,284 141,280 146,283 151,279 156,280 161,282 166,285 171,285 176,286 181,289 187,288 192,291 197,290 202,290 207,294 212,296 217,296 222,296 227,299 233,296 238,296 243,297 248,299 253,303 258,303 263,307 268,306 274,306 279,309 284,311 289,312 294,313 299,309 304,319 309,326 314,324 320,327 325,326 330,321 335,323 340,325 345,327 350,329 355,327 360,325 366,326 371,321 376,324 381,323 386,324 391,327 396,325 401,326 406,325 412,324 417,326 422,324 427,324 432,332 437,331 442,333 447,336 453,333 458,331 463,325 468,325 473,327 478,329 483,329 488,330 493,333 499,336 504,337 509,337 514,338 519,336 524,337 529,339 534,343 539,343 545,352 550,338 555,337 560,343 565,347 570,345 575,350 580,353 586,348 591,350 596,350 601,350 606,350 611,350 616,353 621,355 626,358 632,356 637,361 642,373 647,371 652,378" stroke="#b45025" fill="none" stroke-linejoin="round" stroke-linecap="round" stroke-width="3.6"/>
+<circle cx="69" cy="272" r="6.1" fill="#fff" stroke="#b45025" stroke-width="3.6"/>
+<circle cx="105" cy="285" r="7.7" fill="#b45025" stroke="#fff" stroke-width="2.2"/>
+<circle cx="151" cy="279" r="6.1" fill="#fff" stroke="#b45025" stroke-width="3.6"/>
+<circle cx="330" cy="321" r="6.1" fill="#fff" stroke="#b45025" stroke-width="3.6"/>
+<circle cx="463" cy="325" r="7.7" fill="#b45025" stroke="#fff" stroke-width="2.2"/>
+<circle cx="555" cy="337" r="6.1" fill="#fff" stroke="#b45025" stroke-width="3.6"/>
+<text x="33" y="419" text-anchor="middle" font-size="23" fill="#445972">7月</text>
+<text x="151" y="419" text-anchor="middle" font-size="23" fill="#445972">8月</text>
+<text x="258" y="419" text-anchor="middle" font-size="23" fill="#445972">9月</text>
+<text x="366" y="419" text-anchor="middle" font-size="23" fill="#445972">10月</text>
+<text x="453" y="419" text-anchor="middle" font-size="23" fill="#445972">11月</text>
+<text x="560" y="419" text-anchor="middle" font-size="23" fill="#445972">12月</text>
+</g></svg>

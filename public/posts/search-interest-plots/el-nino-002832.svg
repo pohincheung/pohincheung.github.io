@@ -1,0 +1,42 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="680" height="434" viewBox="0 0 680 434" role="img" aria-labelledby="title desc">
+<title id="title">厄尔尼诺与比音勒芬的局部高点</title>
+<desc id="desc">2026 年 6 月 30 日至 12 月 25 日，123 个交易日。上方蓝线为搜索指数，下方棕线为收盘价。4 次重合，实心点为匹配峰，空心点为未匹配峰。</desc>
+<rect width="680" height="434" rx="11" fill="#fafbfc"/>
+<g font-family="system-ui, PingFang SC, Microsoft YaHei, sans-serif" font-variant-numeric="tabular-nums">
+<text x="26" y="37" fill="#155eaa" font-size="25" font-weight="650">厄尔尼诺 · 搜索指数</text>
+<text x="654" y="37" text-anchor="end" font-size="22" fill="#4a5d71">15,422 – 1,722,898</text>
+<rect x="67" y="53" width="24" height="132" fill="#d4eae5"/>
+<rect x="195" y="53" width="24" height="132" fill="#d4eae5"/>
+<rect x="261" y="53" width="25" height="132" fill="#d4eae5"/>
+<rect x="358" y="53" width="25" height="132" fill="#d4eae5"/>
+<path d="M33 54v130M151 54v130M258 54v130M366 54v130M453 54v130M560 54v130M28 119h624" stroke="#d5e0e8" stroke-dasharray="5 5" fill="none"/>
+<path d="M28 185H652" stroke="#c6d1db" stroke-width="1.5"/>
+<polyline points="28,177 33,177 38,176 43,171 48,175 54,163 59,174 64,175 69,176 74,165 79,104 84,131 89,168 94,172 100,172 105,174 110,176 115,177 120,178 125,172 130,175 135,176 141,177 146,178 151,167 156,168 161,161 166,171 171,176 176,176 181,177 187,177 192,175 197,177 202,171 207,91 212,110 217,154 222,166 227,167 233,172 238,176 243,174 248,174 253,171 258,172 263,168 268,101 274,60 279,110 284,64 289,111 294,138 299,149 304,160 309,167 314,170 320,169 325,174 330,171 335,173 340,175 345,178 350,176 355,175 360,169 366,166 371,95 376,99 381,161 386,170 391,174 396,175 401,174 406,176 412,174 417,173 422,176 427,176 432,177 437,177 442,176 447,175 453,173 458,172 463,163 468,171 473,173 478,173 483,172 488,173 493,176 499,176 504,177 509,178 514,178 519,178 524,178 529,176 534,174 539,175 545,175 550,176 555,150 560,161 565,170 570,164 575,157 580,161 586,171 591,174 596,174 601,168 606,172 611,174 616,175 621,175 626,176 632,176 637,177 642,177 647,177 652,178" stroke="#155eaa" fill="none" stroke-linejoin="round" stroke-linecap="round" stroke-width="3.6"/>
+<circle cx="79" cy="104" r="7.7" fill="#155eaa" stroke="#fff" stroke-width="2.2"/>
+<circle cx="161" cy="161" r="6.1" fill="#fff" stroke="#155eaa" stroke-width="3.6"/>
+<circle cx="207" cy="91" r="7.7" fill="#155eaa" stroke="#fff" stroke-width="2.2"/>
+<circle cx="274" cy="60" r="7.7" fill="#155eaa" stroke="#fff" stroke-width="2.2"/>
+<circle cx="371" cy="95" r="7.7" fill="#155eaa" stroke="#fff" stroke-width="2.2"/>
+<circle cx="463" cy="163" r="6.1" fill="#fff" stroke="#155eaa" stroke-width="3.6"/>
+<text x="26" y="237" fill="#b45025" font-size="25" font-weight="650">比音勒芬 · 收盘价</text>
+<text x="654" y="237" text-anchor="end" font-size="22" fill="#4a5d71">20.08 – 32.55 元</text>
+<rect x="67" y="253" width="24" height="132" fill="#d4eae5"/>
+<rect x="195" y="253" width="24" height="132" fill="#d4eae5"/>
+<rect x="261" y="253" width="25" height="132" fill="#d4eae5"/>
+<rect x="358" y="253" width="25" height="132" fill="#d4eae5"/>
+<path d="M33 254v130M151 254v130M258 254v130M366 254v130M453 254v130M560 254v130M28 319h624" stroke="#d5e0e8" stroke-dasharray="5 5" fill="none"/>
+<path d="M28 385H652" stroke="#c6d1db" stroke-width="1.5"/>
+<polyline points="28,373 33,366 38,366 43,370 48,370 54,373 59,378 64,376 69,372 74,371 79,368 84,359 89,363 94,369 100,359 105,364 110,363 115,354 120,352 125,341 130,328 135,338 141,324 146,322 151,326 156,329 161,323 166,326 171,335 176,323 181,320 187,320 192,321 197,321 202,318 207,318 212,330 217,332 222,338 227,339 233,341 238,340 243,341 248,336 253,328 258,330 263,329 268,323 274,316 279,320 284,317 289,321 294,325 299,331 304,328 309,326 314,331 320,328 325,325 330,324 335,325 340,327 345,330 350,332 355,329 360,323 366,316 371,306 376,315 381,318 386,316 391,317 396,319 401,310 406,309 412,316 417,314 422,318 427,310 432,314 437,313 442,313 447,313 453,304 458,298 463,298 468,295 473,296 478,301 483,302 488,302 493,305 499,298 504,295 509,292 514,293 519,293 524,297 529,295 534,295 539,298 545,300 550,302 555,298 560,293 565,298 570,292 575,292 580,283 586,283 591,282 596,275 601,272 606,270 611,260 616,273 621,268 626,267 632,264 637,267 642,267 647,268 652,264" stroke="#b45025" fill="none" stroke-linejoin="round" stroke-linecap="round" stroke-width="3.6"/>
+<circle cx="84" cy="359" r="7.7" fill="#b45025" stroke="#fff" stroke-width="2.2"/>
+<circle cx="146" cy="322" r="6.1" fill="#fff" stroke="#b45025" stroke-width="3.6"/>
+<circle cx="202" cy="318" r="7.7" fill="#b45025" stroke="#fff" stroke-width="2.2"/>
+<circle cx="274" cy="316" r="7.7" fill="#b45025" stroke="#fff" stroke-width="2.2"/>
+<circle cx="371" cy="306" r="7.7" fill="#b45025" stroke="#fff" stroke-width="2.2"/>
+<circle cx="611" cy="260" r="6.1" fill="#fff" stroke="#b45025" stroke-width="3.6"/>
+<text x="33" y="419" text-anchor="middle" font-size="23" fill="#445972">7月</text>
+<text x="151" y="419" text-anchor="middle" font-size="23" fill="#445972">8月</text>
+<text x="258" y="419" text-anchor="middle" font-size="23" fill="#445972">9月</text>
+<text x="366" y="419" text-anchor="middle" font-size="23" fill="#445972">10月</text>
+<text x="453" y="419" text-anchor="middle" font-size="23" fill="#445972">11月</text>
+<text x="560" y="419" text-anchor="middle" font-size="23" fill="#445972">12月</text>
+</g></svg>

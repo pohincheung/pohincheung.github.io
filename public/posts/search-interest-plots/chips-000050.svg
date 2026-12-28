@@ -1,0 +1,38 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="680" height="434" viewBox="0 0 680 434" role="img" aria-labelledby="title desc">
+<title id="title">半导体与深天马A的局部高点</title>
+<desc id="desc">2026 年 6 月 30 日至 12 月 25 日，123 个交易日。上方蓝线为搜索指数，下方棕线为收盘价。2 次重合，实心点为匹配峰，空心点为未匹配峰。</desc>
+<rect width="680" height="434" rx="11" fill="#fafbfc"/>
+<g font-family="system-ui, PingFang SC, Microsoft YaHei, sans-serif" font-variant-numeric="tabular-nums">
+<text x="26" y="37" fill="#155eaa" font-size="25" font-weight="650">半导体 · 搜索指数</text>
+<text x="654" y="37" text-anchor="end" font-size="22" fill="#4a5d71">162,515 – 974,010</text>
+<rect x="256" y="53" width="25" height="132" fill="#d4eae5"/>
+<rect x="461" y="53" width="24" height="132" fill="#d4eae5"/>
+<path d="M33 54v130M151 54v130M258 54v130M366 54v130M453 54v130M560 54v130M28 119h624" stroke="#d5e0e8" stroke-dasharray="5 5" fill="none"/>
+<path d="M28 185H652" stroke="#c6d1db" stroke-width="1.5"/>
+<polyline points="28,64 33,60 38,73 43,99 48,141 54,146 59,142 64,121 69,117 74,134 79,135 84,130 89,118 94,124 100,142 105,105 110,123 115,145 120,142 125,149 130,140 135,141 141,129 146,140 151,126 156,138 161,130 166,138 171,148 176,156 181,153 187,157 192,158 197,165 202,156 207,156 212,146 217,152 222,154 227,159 233,156 238,153 243,155 248,162 253,162 258,164 263,164 268,138 274,156 279,170 284,166 289,166 294,169 299,171 304,164 309,158 314,154 320,157 325,158 330,166 335,162 340,170 345,173 350,166 355,172 360,177 366,169 371,170 376,168 381,163 386,160 391,163 396,169 401,166 406,166 412,171 417,171 422,172 427,173 432,170 437,172 442,171 447,174 453,176 458,171 463,146 468,141 473,141 478,174 483,173 488,172 493,169 499,170 504,175 509,169 514,171 519,170 524,142 529,164 534,172 539,161 545,167 550,164 555,164 560,165 565,170 570,172 575,173 580,177 586,173 591,174 596,153 601,173 606,178 611,175 616,172 621,174 626,178 632,178 637,168 642,148 647,160 652,158" stroke="#155eaa" fill="none" stroke-linejoin="round" stroke-linecap="round" stroke-width="3.6"/>
+<circle cx="105" cy="105" r="6.1" fill="#fff" stroke="#155eaa" stroke-width="3.6"/>
+<circle cx="268" cy="138" r="7.7" fill="#155eaa" stroke="#fff" stroke-width="2.2"/>
+<circle cx="314" cy="154" r="6.1" fill="#fff" stroke="#155eaa" stroke-width="3.6"/>
+<circle cx="473" cy="141" r="7.7" fill="#155eaa" stroke="#fff" stroke-width="2.2"/>
+<circle cx="524" cy="142" r="6.1" fill="#fff" stroke="#155eaa" stroke-width="3.6"/>
+<circle cx="596" cy="153" r="6.1" fill="#fff" stroke="#155eaa" stroke-width="3.6"/>
+<text x="26" y="237" fill="#b45025" font-size="25" font-weight="650">深天马A · 收盘价</text>
+<text x="654" y="237" text-anchor="end" font-size="22" fill="#4a5d71">5.01 – 9.91 元</text>
+<rect x="256" y="253" width="25" height="132" fill="#d4eae5"/>
+<rect x="461" y="253" width="24" height="132" fill="#d4eae5"/>
+<path d="M33 254v130M151 254v130M258 254v130M366 254v130M453 254v130M560 254v130M28 319h624" stroke="#d5e0e8" stroke-dasharray="5 5" fill="none"/>
+<path d="M28 385H652" stroke="#c6d1db" stroke-width="1.5"/>
+<polyline points="28,260 33,267 38,265 43,281 48,291 54,298 59,309 64,305 69,312 74,326 79,328 84,337 89,339 94,350 100,351 105,346 110,347 115,345 120,351 125,348 130,346 135,340 141,343 146,343 151,341 156,340 161,337 166,337 171,336 176,336 181,338 187,337 192,339 197,339 202,338 207,337 212,344 217,341 222,341 227,344 233,341 238,340 243,338 248,337 253,336 258,336 263,339 268,341 274,340 279,340 284,340 289,342 294,343 299,343 304,341 309,344 314,342 320,341 325,339 330,337 335,339 340,340 345,345 350,348 355,347 360,347 366,350 371,349 376,352 381,352 386,354 391,359 396,358 401,358 406,358 412,359 417,360 422,355 427,356 432,360 437,360 442,363 447,370 453,367 458,364 463,362 468,361 473,364 478,365 483,363 488,363 493,367 499,369 504,371 509,369 514,368 519,369 524,373 529,373 534,372 539,371 545,371 550,364 555,361 560,365 565,365 570,365 575,369 580,372 586,366 591,369 596,368 601,367 606,367 611,369 616,369 621,371 626,372 632,369 637,372 642,376 647,376 652,378" stroke="#b45025" fill="none" stroke-linejoin="round" stroke-linecap="round" stroke-width="3.6"/>
+<circle cx="171" cy="336" r="6.1" fill="#fff" stroke="#b45025" stroke-width="3.6"/>
+<circle cx="258" cy="336" r="7.7" fill="#b45025" stroke="#fff" stroke-width="2.2"/>
+<circle cx="330" cy="337" r="6.1" fill="#fff" stroke="#b45025" stroke-width="3.6"/>
+<circle cx="422" cy="355" r="6.1" fill="#fff" stroke="#b45025" stroke-width="3.6"/>
+<circle cx="468" cy="361" r="7.7" fill="#b45025" stroke="#fff" stroke-width="2.2"/>
+<circle cx="555" cy="361" r="6.1" fill="#fff" stroke="#b45025" stroke-width="3.6"/>
+<text x="33" y="419" text-anchor="middle" font-size="23" fill="#445972">7月</text>
+<text x="151" y="419" text-anchor="middle" font-size="23" fill="#445972">8月</text>
+<text x="258" y="419" text-anchor="middle" font-size="23" fill="#445972">9月</text>
+<text x="366" y="419" text-anchor="middle" font-size="23" fill="#445972">10月</text>
+<text x="453" y="419" text-anchor="middle" font-size="23" fill="#445972">11月</text>
+<text x="560" y="419" text-anchor="middle" font-size="23" fill="#445972">12月</text>
+</g></svg>

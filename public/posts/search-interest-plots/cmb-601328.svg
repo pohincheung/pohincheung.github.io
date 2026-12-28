@@ -1,0 +1,40 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="680" height="434" viewBox="0 0 680 434" role="img" aria-labelledby="title desc">
+<title id="title">招商银行与交通银行的局部高点</title>
+<desc id="desc">2026 年 6 月 30 日至 12 月 25 日，123 个交易日。上方蓝线为搜索指数，下方棕线为收盘价。3 次重合，实心点为匹配峰，空心点为未匹配峰。</desc>
+<rect width="680" height="434" rx="11" fill="#fafbfc"/>
+<g font-family="system-ui, PingFang SC, Microsoft YaHei, sans-serif" font-variant-numeric="tabular-nums">
+<text x="26" y="37" fill="#155eaa" font-size="25" font-weight="650">招商银行 · 搜索指数</text>
+<text x="654" y="37" text-anchor="end" font-size="22" fill="#4a5d71">55,454 – 160,940</text>
+<rect x="57" y="53" width="24" height="132" fill="#d4eae5"/>
+<rect x="389" y="53" width="25" height="132" fill="#d4eae5"/>
+<rect x="527" y="53" width="25" height="132" fill="#d4eae5"/>
+<path d="M33 54v130M151 54v130M258 54v130M366 54v130M453 54v130M560 54v130M28 119h624" stroke="#d5e0e8" stroke-dasharray="5 5" fill="none"/>
+<path d="M28 185H652" stroke="#c6d1db" stroke-width="1.5"/>
+<polyline points="28,161 33,165 38,153 43,169 48,172 54,169 59,168 64,168 69,152 74,167 79,165 84,157 89,168 94,162 100,155 105,154 110,163 115,166 120,172 125,167 130,168 135,169 141,165 146,163 151,167 156,164 161,163 166,160 171,163 176,160 181,158 187,157 192,163 197,160 202,161 207,162 212,169 217,164 222,165 227,166 233,165 238,168 243,164 248,157 253,157 258,161 263,153 268,158 274,162 279,172 284,169 289,172 294,168 299,172 304,177 309,160 314,161 320,167 325,173 330,170 335,176 340,176 345,171 350,170 355,169 360,175 366,60 371,164 376,118 381,146 386,141 391,130 396,144 401,87 406,140 412,160 417,165 422,166 427,158 432,165 437,167 442,170 447,168 453,159 458,158 463,162 468,167 473,167 478,171 483,176 488,178 493,175 499,167 504,171 509,174 514,167 519,160 524,160 529,152 534,158 539,142 545,165 550,170 555,169 560,166 565,147 570,168 575,164 580,166 586,165 591,153 596,121 601,153 606,145 611,134 616,146 621,135 626,149 632,144 637,138 642,143 647,134 652,146" stroke="#155eaa" fill="none" stroke-linejoin="round" stroke-linecap="round" stroke-width="3.6"/>
+<circle cx="69" cy="152" r="7.7" fill="#155eaa" stroke="#fff" stroke-width="2.2"/>
+<circle cx="309" cy="160" r="6.1" fill="#fff" stroke="#155eaa" stroke-width="3.6"/>
+<circle cx="366" cy="60" r="6.1" fill="#fff" stroke="#155eaa" stroke-width="3.6"/>
+<circle cx="401" cy="87" r="7.7" fill="#155eaa" stroke="#fff" stroke-width="2.2"/>
+<circle cx="539" cy="142" r="7.7" fill="#155eaa" stroke="#fff" stroke-width="2.2"/>
+<circle cx="596" cy="121" r="6.1" fill="#fff" stroke="#155eaa" stroke-width="3.6"/>
+<text x="26" y="237" fill="#b45025" font-size="25" font-weight="650">交通银行 · 收盘价</text>
+<text x="654" y="237" text-anchor="end" font-size="22" fill="#4a5d71">6.43 – 9.27 元</text>
+<rect x="57" y="253" width="24" height="132" fill="#d4eae5"/>
+<rect x="389" y="253" width="25" height="132" fill="#d4eae5"/>
+<rect x="527" y="253" width="25" height="132" fill="#d4eae5"/>
+<path d="M33 254v130M151 254v130M258 254v130M366 254v130M453 254v130M560 254v130M28 319h624" stroke="#d5e0e8" stroke-dasharray="5 5" fill="none"/>
+<path d="M28 385H652" stroke="#c6d1db" stroke-width="1.5"/>
+<polyline points="28,378 33,378 38,375 43,375 48,369 54,367 59,364 64,368 69,371 74,364 79,363 84,361 89,364 94,361 100,353 105,362 110,356 115,356 120,353 125,354 130,350 135,351 141,341 146,347 151,344 156,353 161,357 166,357 171,358 176,358 181,358 187,358 192,357 197,359 202,358 207,354 212,348 217,350 222,349 227,346 233,348 238,347 243,351 248,350 253,344 258,339 263,336 268,341 274,337 279,341 284,343 289,342 294,336 299,334 304,329 309,331 314,330 320,330 325,335 330,331 335,331 340,333 345,331 350,330 355,329 360,323 366,320 371,322 376,317 381,314 386,313 391,307 396,309 401,303 406,303 412,302 417,304 422,311 427,302 432,299 437,302 442,289 447,287 453,289 458,297 463,302 468,304 473,300 478,294 483,296 488,295 493,294 499,289 504,283 509,282 514,282 519,282 524,272 529,274 534,272 539,265 545,260 550,270 555,281 560,275 565,277 570,275 575,273 580,272 586,281 591,284 596,282 601,286 606,292 611,297 616,291 621,294 626,287 632,291 637,285 642,280 647,282 652,277" stroke="#b45025" fill="none" stroke-linejoin="round" stroke-linecap="round" stroke-width="3.6"/>
+<circle cx="59" cy="364" r="7.7" fill="#b45025" stroke="#fff" stroke-width="2.2"/>
+<circle cx="100" cy="353" r="6.1" fill="#fff" stroke="#b45025" stroke-width="3.6"/>
+<circle cx="141" cy="341" r="6.1" fill="#fff" stroke="#b45025" stroke-width="3.6"/>
+<circle cx="412" cy="302" r="7.7" fill="#b45025" stroke="#fff" stroke-width="2.2"/>
+<circle cx="447" cy="287" r="6.1" fill="#fff" stroke="#b45025" stroke-width="3.6"/>
+<circle cx="545" cy="260" r="7.7" fill="#b45025" stroke="#fff" stroke-width="2.2"/>
+<text x="33" y="419" text-anchor="middle" font-size="23" fill="#445972">7月</text>
+<text x="151" y="419" text-anchor="middle" font-size="23" fill="#445972">8月</text>
+<text x="258" y="419" text-anchor="middle" font-size="23" fill="#445972">9月</text>
+<text x="366" y="419" text-anchor="middle" font-size="23" fill="#445972">10月</text>
+<text x="453" y="419" text-anchor="middle" font-size="23" fill="#445972">11月</text>
+<text x="560" y="419" text-anchor="middle" font-size="23" fill="#445972">12月</text>
+</g></svg>

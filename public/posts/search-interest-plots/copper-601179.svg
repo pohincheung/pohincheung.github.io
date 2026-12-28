@@ -1,0 +1,38 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="680" height="434" viewBox="0 0 680 434" role="img" aria-labelledby="title desc">
+<title id="title">铜价与中国西电的局部高点</title>
+<desc id="desc">2026 年 6 月 30 日至 12 月 25 日，123 个交易日。上方蓝线为搜索指数，下方棕线为收盘价。2 次重合，实心点为匹配峰，空心点为未匹配峰。</desc>
+<rect width="680" height="434" rx="11" fill="#fafbfc"/>
+<g font-family="system-ui, PingFang SC, Microsoft YaHei, sans-serif" font-variant-numeric="tabular-nums">
+<text x="26" y="37" fill="#155eaa" font-size="25" font-weight="650">铜价 · 搜索指数</text>
+<text x="654" y="37" text-anchor="end" font-size="22" fill="#4a5d71">58,408 – 434,615</text>
+<rect x="154" y="53" width="24" height="132" fill="#d4eae5"/>
+<rect x="466" y="53" width="24" height="132" fill="#d4eae5"/>
+<path d="M33 54v130M151 54v130M258 54v130M366 54v130M453 54v130M560 54v130M28 119h624" stroke="#d5e0e8" stroke-dasharray="5 5" fill="none"/>
+<path d="M28 185H652" stroke="#c6d1db" stroke-width="1.5"/>
+<polyline points="28,160 33,160 38,164 43,167 48,168 54,172 59,173 64,171 69,166 74,173 79,171 84,168 89,133 94,165 100,173 105,171 110,147 115,168 120,170 125,174 130,172 135,175 141,176 146,177 151,176 156,173 161,166 166,159 171,162 176,164 181,164 187,168 192,171 197,175 202,156 207,162 212,168 217,171 222,171 227,173 233,174 238,166 243,171 248,176 253,165 258,164 263,170 268,173 274,172 279,173 284,157 289,148 294,138 299,84 304,152 309,147 314,159 320,162 325,166 330,167 335,165 340,165 345,173 350,170 355,166 360,171 366,169 371,173 376,170 381,171 386,174 391,169 396,169 401,177 406,177 412,178 417,176 422,171 427,175 432,177 437,162 442,174 447,171 453,170 458,169 463,166 468,161 473,150 478,146 483,169 488,171 493,171 499,170 504,156 509,157 514,135 519,78 524,79 529,88 534,94 539,60 545,74 550,84 555,121 560,134 565,129 570,132 575,131 580,122 586,142 591,156 596,151 601,154 606,144 611,143 616,136 621,145 626,150 632,152 637,155 642,162 647,164 652,162" stroke="#155eaa" fill="none" stroke-linejoin="round" stroke-linecap="round" stroke-width="3.6"/>
+<circle cx="89" cy="133" r="6.1" fill="#fff" stroke="#155eaa" stroke-width="3.6"/>
+<circle cx="166" cy="159" r="7.7" fill="#155eaa" stroke="#fff" stroke-width="2.2"/>
+<circle cx="202" cy="156" r="6.1" fill="#fff" stroke="#155eaa" stroke-width="3.6"/>
+<circle cx="299" cy="84" r="6.1" fill="#fff" stroke="#155eaa" stroke-width="3.6"/>
+<circle cx="478" cy="146" r="7.7" fill="#155eaa" stroke="#fff" stroke-width="2.2"/>
+<circle cx="539" cy="60" r="6.1" fill="#fff" stroke="#155eaa" stroke-width="3.6"/>
+<text x="26" y="237" fill="#b45025" font-size="25" font-weight="650">中国西电 · 收盘价</text>
+<text x="654" y="237" text-anchor="end" font-size="22" fill="#4a5d71">9.71 – 14.92 元</text>
+<rect x="154" y="253" width="24" height="132" fill="#d4eae5"/>
+<rect x="466" y="253" width="24" height="132" fill="#d4eae5"/>
+<path d="M33 254v130M151 254v130M258 254v130M366 254v130M453 254v130M560 254v130M28 319h624" stroke="#d5e0e8" stroke-dasharray="5 5" fill="none"/>
+<path d="M28 385H652" stroke="#c6d1db" stroke-width="1.5"/>
+<polyline points="28,260 33,270 38,279 43,274 48,280 54,290 59,297 64,296 69,294 74,317 79,316 84,324 89,333 94,334 100,319 105,318 110,317 115,289 120,291 125,279 130,294 135,288 141,301 146,296 151,283 156,272 161,272 166,280 171,279 176,279 181,285 187,286 192,284 197,292 202,282 207,289 212,303 217,308 222,306 227,310 233,308 238,304 243,304 248,309 253,311 258,310 263,315 268,315 274,313 279,315 284,317 289,313 294,315 299,319 304,321 309,324 314,322 320,325 325,321 330,318 335,321 340,326 345,332 350,338 355,339 360,335 366,331 371,334 376,330 381,336 386,344 391,353 396,350 401,345 406,347 412,344 417,344 422,339 427,347 432,354 437,352 442,358 447,364 453,357 458,356 463,347 468,344 473,347 478,350 483,351 488,350 493,354 499,360 504,356 509,357 514,357 519,359 524,368 529,364 534,365 539,377 545,378 550,367 555,357 560,359 565,358 570,358 575,365 580,369 586,365 591,365 596,361 601,360 606,353 611,357 616,363 621,362 626,363 632,363 637,368 642,372 647,373 652,376" stroke="#b45025" fill="none" stroke-linejoin="round" stroke-linecap="round" stroke-width="3.6"/>
+<circle cx="125" cy="279" r="6.1" fill="#fff" stroke="#b45025" stroke-width="3.6"/>
+<circle cx="161" cy="272" r="7.7" fill="#b45025" stroke="#fff" stroke-width="2.2"/>
+<circle cx="422" cy="339" r="6.1" fill="#fff" stroke="#b45025" stroke-width="3.6"/>
+<circle cx="468" cy="344" r="7.7" fill="#b45025" stroke="#fff" stroke-width="2.2"/>
+<circle cx="555" cy="357" r="6.1" fill="#fff" stroke="#b45025" stroke-width="3.6"/>
+<circle cx="606" cy="353" r="6.1" fill="#fff" stroke="#b45025" stroke-width="3.6"/>
+<text x="33" y="419" text-anchor="middle" font-size="23" fill="#445972">7月</text>
+<text x="151" y="419" text-anchor="middle" font-size="23" fill="#445972">8月</text>
+<text x="258" y="419" text-anchor="middle" font-size="23" fill="#445972">9月</text>
+<text x="366" y="419" text-anchor="middle" font-size="23" fill="#445972">10月</text>
+<text x="453" y="419" text-anchor="middle" font-size="23" fill="#445972">11月</text>
+<text x="560" y="419" text-anchor="middle" font-size="23" fill="#445972">12月</text>
+</g></svg>

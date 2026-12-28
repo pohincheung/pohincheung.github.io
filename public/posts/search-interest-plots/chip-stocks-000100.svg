@@ -1,0 +1,36 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="680" height="434" viewBox="0 0 680 434" role="img" aria-labelledby="title desc">
+<title id="title">芯片股与TCL科技的局部高点</title>
+<desc id="desc">2026 年 6 月 30 日至 12 月 25 日，123 个交易日。上方蓝线为搜索指数，下方棕线为收盘价。1 次重合，实心点为匹配峰，空心点为未匹配峰。</desc>
+<rect width="680" height="434" rx="11" fill="#fafbfc"/>
+<g font-family="system-ui, PingFang SC, Microsoft YaHei, sans-serif" font-variant-numeric="tabular-nums">
+<text x="26" y="37" fill="#155eaa" font-size="25" font-weight="650">芯片股 · 搜索指数</text>
+<text x="654" y="37" text-anchor="end" font-size="22" fill="#4a5d71">291 – 17,218</text>
+<rect x="537" y="53" width="25" height="132" fill="#d4eae5"/>
+<path d="M33 54v130M151 54v130M258 54v130M366 54v130M453 54v130M560 54v130M28 119h624" stroke="#d5e0e8" stroke-dasharray="5 5" fill="none"/>
+<path d="M28 185H652" stroke="#c6d1db" stroke-width="1.5"/>
+<polyline points="28,162 33,144 38,128 43,148 48,162 54,151 59,161 64,160 69,166 74,171 79,135 84,156 89,166 94,142 100,132 105,146 110,169 115,168 120,167 125,171 130,150 135,119 141,124 146,106 151,169 156,152 161,170 166,171 171,173 176,174 181,156 187,157 192,175 197,176 202,176 207,175 212,170 217,168 222,175 227,150 233,160 238,172 243,175 248,175 253,175 258,175 263,176 268,175 274,175 279,143 284,169 289,167 294,177 299,177 304,157 309,169 314,172 320,173 325,174 330,176 335,175 340,176 345,177 350,178 355,177 360,174 366,157 371,174 376,178 381,177 386,176 391,149 396,170 401,171 406,169 412,176 417,177 422,165 427,176 432,169 437,168 442,172 447,161 453,152 458,135 463,98 468,153 473,94 478,60 483,168 488,169 493,153 499,146 504,119 509,161 514,170 519,174 524,167 529,175 534,165 539,153 545,157 550,138 555,154 560,171 565,147 570,160 575,169 580,173 586,168 591,171 596,170 601,177 606,175 611,175 616,167 621,165 626,168 632,170 637,171 642,169 647,171 652,172" stroke="#155eaa" fill="none" stroke-linejoin="round" stroke-linecap="round" stroke-width="3.6"/>
+<circle cx="146" cy="106" r="6.1" fill="#fff" stroke="#155eaa" stroke-width="3.6"/>
+<circle cx="227" cy="150" r="6.1" fill="#fff" stroke="#155eaa" stroke-width="3.6"/>
+<circle cx="279" cy="143" r="6.1" fill="#fff" stroke="#155eaa" stroke-width="3.6"/>
+<circle cx="366" cy="157" r="6.1" fill="#fff" stroke="#155eaa" stroke-width="3.6"/>
+<circle cx="478" cy="60" r="6.1" fill="#fff" stroke="#155eaa" stroke-width="3.6"/>
+<circle cx="550" cy="138" r="7.7" fill="#155eaa" stroke="#fff" stroke-width="2.2"/>
+<text x="26" y="237" fill="#b45025" font-size="25" font-weight="650">TCL科技 · 收盘价</text>
+<text x="654" y="237" text-anchor="end" font-size="22" fill="#4a5d71">4.37 – 6.12 元</text>
+<rect x="537" y="253" width="25" height="132" fill="#d4eae5"/>
+<path d="M33 254v130M151 254v130M258 254v130M366 254v130M453 254v130M560 254v130M28 319h624" stroke="#d5e0e8" stroke-dasharray="5 5" fill="none"/>
+<path d="M28 385H652" stroke="#c6d1db" stroke-width="1.5"/>
+<polyline points="28,280 33,260 38,273 43,292 48,323 54,318 59,333 64,311 69,327 74,348 79,327 84,334 89,337 94,336 100,338 105,312 110,325 115,325 120,333 125,329 130,342 135,340 141,354 146,354 151,356 156,351 161,344 166,348 171,345 176,344 181,336 187,329 192,324 197,326 202,323 207,319 212,332 217,333 222,333 227,341 233,342 238,342 243,338 248,338 253,329 258,336 263,343 268,344 274,349 279,348 284,352 289,353 294,356 299,360 304,358 309,354 314,352 320,347 325,336 330,330 335,333 340,340 345,344 350,349 355,351 360,350 366,360 371,360 376,368 381,369 386,372 391,373 396,367 401,370 406,376 412,374 417,378 422,371 427,371 432,374 437,369 442,372 447,369 453,377 458,366 463,357 468,360 473,365 478,364 483,362 488,365 493,372 499,365 504,363 509,352 514,351 519,348 524,342 529,343 534,344 539,341 545,338 550,333 555,341 560,348 565,348 570,344 575,352 580,346 586,339 591,343 596,344 601,341 606,342 611,347 616,348 621,354 626,354 632,356 637,361 642,358 647,361 652,366" stroke="#b45025" fill="none" stroke-linejoin="round" stroke-linecap="round" stroke-width="3.6"/>
+<circle cx="64" cy="311" r="6.1" fill="#fff" stroke="#b45025" stroke-width="3.6"/>
+<circle cx="105" cy="312" r="6.1" fill="#fff" stroke="#b45025" stroke-width="3.6"/>
+<circle cx="207" cy="319" r="6.1" fill="#fff" stroke="#b45025" stroke-width="3.6"/>
+<circle cx="330" cy="330" r="6.1" fill="#fff" stroke="#b45025" stroke-width="3.6"/>
+<circle cx="463" cy="357" r="6.1" fill="#fff" stroke="#b45025" stroke-width="3.6"/>
+<circle cx="550" cy="333" r="7.7" fill="#b45025" stroke="#fff" stroke-width="2.2"/>
+<text x="33" y="419" text-anchor="middle" font-size="23" fill="#445972">7月</text>
+<text x="151" y="419" text-anchor="middle" font-size="23" fill="#445972">8月</text>
+<text x="258" y="419" text-anchor="middle" font-size="23" fill="#445972">9月</text>
+<text x="366" y="419" text-anchor="middle" font-size="23" fill="#445972">10月</text>
+<text x="453" y="419" text-anchor="middle" font-size="23" fill="#445972">11月</text>
+<text x="560" y="419" text-anchor="middle" font-size="23" fill="#445972">12月</text>
+</g></svg>

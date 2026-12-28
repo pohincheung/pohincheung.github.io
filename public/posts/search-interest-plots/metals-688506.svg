@@ -1,0 +1,42 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="680" height="434" viewBox="0 0 680 434" role="img" aria-labelledby="title desc">
+<title id="title">有色与百利天恒的局部高点</title>
+<desc id="desc">2026 年 6 月 30 日至 12 月 25 日，123 个交易日。上方蓝线为搜索指数，下方棕线为收盘价。4 次重合，实心点为匹配峰，空心点为未匹配峰。</desc>
+<rect width="680" height="434" rx="11" fill="#fafbfc"/>
+<g font-family="system-ui, PingFang SC, Microsoft YaHei, sans-serif" font-variant-numeric="tabular-nums">
+<text x="26" y="37" fill="#155eaa" font-size="25" font-weight="650">有色 · 搜索指数</text>
+<text x="654" y="37" text-anchor="end" font-size="22" fill="#4a5d71">49,591 – 181,647</text>
+<rect x="36" y="53" width="25" height="132" fill="#d4eae5"/>
+<rect x="103" y="53" width="24" height="132" fill="#d4eae5"/>
+<rect x="159" y="53" width="24" height="132" fill="#d4eae5"/>
+<rect x="420" y="53" width="24" height="132" fill="#d4eae5"/>
+<path d="M33 54v130M151 54v130M258 54v130M366 54v130M453 54v130M560 54v130M28 119h624" stroke="#d5e0e8" stroke-dasharray="5 5" fill="none"/>
+<path d="M28 185H652" stroke="#c6d1db" stroke-width="1.5"/>
+<polyline points="28,116 33,127 38,123 43,131 48,83 54,137 59,141 64,120 69,149 74,134 79,139 84,145 89,151 94,145 100,142 105,147 110,91 115,81 120,130 125,143 130,134 135,132 141,110 146,133 151,131 156,141 161,111 166,81 171,60 176,87 181,70 187,98 192,95 197,117 202,125 207,129 212,136 217,124 222,125 227,119 233,130 238,108 243,116 248,131 253,119 258,131 263,146 268,138 274,145 279,143 284,90 289,129 294,149 299,143 304,156 309,160 314,159 320,150 325,157 330,156 335,157 340,165 345,152 350,158 355,163 360,171 366,158 371,160 376,144 381,147 386,163 391,146 396,160 401,164 406,152 412,165 417,161 422,160 427,158 432,146 437,160 442,157 447,153 453,159 458,163 463,164 468,155 473,164 478,167 483,166 488,163 493,165 499,162 504,166 509,166 514,162 519,164 524,161 529,165 534,165 539,164 545,165 550,168 555,156 560,161 565,164 570,170 575,171 580,174 586,175 591,178 596,175 601,174 606,177 611,170 616,162 621,159 626,167 632,163 637,173 642,172 647,173 652,172" stroke="#155eaa" fill="none" stroke-linejoin="round" stroke-linecap="round" stroke-width="3.6"/>
+<circle cx="48" cy="83" r="7.7" fill="#155eaa" stroke="#fff" stroke-width="2.2"/>
+<circle cx="115" cy="81" r="7.7" fill="#155eaa" stroke="#fff" stroke-width="2.2"/>
+<circle cx="171" cy="60" r="7.7" fill="#155eaa" stroke="#fff" stroke-width="2.2"/>
+<circle cx="284" cy="90" r="6.1" fill="#fff" stroke="#155eaa" stroke-width="3.6"/>
+<circle cx="376" cy="144" r="6.1" fill="#fff" stroke="#155eaa" stroke-width="3.6"/>
+<circle cx="432" cy="146" r="7.7" fill="#155eaa" stroke="#fff" stroke-width="2.2"/>
+<text x="26" y="237" fill="#b45025" font-size="25" font-weight="650">百利天恒 · 收盘价</text>
+<text x="654" y="237" text-anchor="end" font-size="22" fill="#4a5d71">226.49 – 341.70 元</text>
+<rect x="36" y="253" width="25" height="132" fill="#d4eae5"/>
+<rect x="103" y="253" width="24" height="132" fill="#d4eae5"/>
+<rect x="159" y="253" width="24" height="132" fill="#d4eae5"/>
+<rect x="420" y="253" width="24" height="132" fill="#d4eae5"/>
+<path d="M33 254v130M151 254v130M258 254v130M366 254v130M453 254v130M560 254v130M28 319h624" stroke="#d5e0e8" stroke-dasharray="5 5" fill="none"/>
+<path d="M28 385H652" stroke="#c6d1db" stroke-width="1.5"/>
+<polyline points="28,309 33,282 38,266 43,262 48,272 54,296 59,299 64,296 69,292 74,303 79,299 84,268 89,269 94,289 100,266 105,260 110,271 115,270 120,291 125,289 130,296 135,280 141,296 146,305 151,318 156,316 161,313 166,301 171,295 176,283 181,291 187,296 192,293 197,301 202,303 207,301 212,313 217,307 222,320 227,339 233,340 238,334 243,331 248,333 253,337 258,344 263,350 268,338 274,342 279,351 284,359 289,364 294,358 299,366 304,352 309,357 314,362 320,359 325,355 330,339 335,353 340,356 345,365 350,365 355,368 360,362 366,377 371,375 376,376 381,378 386,378 391,373 396,370 401,366 406,351 412,352 417,351 422,336 427,350 432,357 437,366 442,363 447,360 453,351 458,347 463,343 468,341 473,339 478,337 483,345 488,348 493,351 499,354 504,363 509,373 514,366 519,352 524,355 529,355 534,354 539,341 545,347 550,346 555,338 560,338 565,347 570,338 575,339 580,346 586,340 591,338 596,343 601,341 606,352 611,361 616,361 621,364 626,363 632,364 637,367 642,369 647,368 652,375" stroke="#b45025" fill="none" stroke-linejoin="round" stroke-linecap="round" stroke-width="3.6"/>
+<circle cx="43" cy="262" r="7.7" fill="#b45025" stroke="#fff" stroke-width="2.2"/>
+<circle cx="105" cy="260" r="7.7" fill="#b45025" stroke="#fff" stroke-width="2.2"/>
+<circle cx="176" cy="283" r="7.7" fill="#b45025" stroke="#fff" stroke-width="2.2"/>
+<circle cx="330" cy="339" r="6.1" fill="#fff" stroke="#b45025" stroke-width="3.6"/>
+<circle cx="422" cy="336" r="7.7" fill="#b45025" stroke="#fff" stroke-width="2.2"/>
+<circle cx="478" cy="337" r="6.1" fill="#fff" stroke="#b45025" stroke-width="3.6"/>
+<text x="33" y="419" text-anchor="middle" font-size="23" fill="#445972">7月</text>
+<text x="151" y="419" text-anchor="middle" font-size="23" fill="#445972">8月</text>
+<text x="258" y="419" text-anchor="middle" font-size="23" fill="#445972">9月</text>
+<text x="366" y="419" text-anchor="middle" font-size="23" fill="#445972">10月</text>
+<text x="453" y="419" text-anchor="middle" font-size="23" fill="#445972">11月</text>
+<text x="560" y="419" text-anchor="middle" font-size="23" fill="#445972">12月</text>
+</g></svg>

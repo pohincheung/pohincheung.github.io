@@ -1,0 +1,44 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="680" height="434" viewBox="0 0 680 434" role="img" aria-labelledby="title desc">
+<title id="title">厄尔尼诺与正泰电器的局部高点</title>
+<desc id="desc">2026 年 6 月 30 日至 12 月 25 日，123 个交易日。上方蓝线为搜索指数，下方棕线为收盘价。5 次重合，实心点为匹配峰，空心点为未匹配峰。</desc>
+<rect width="680" height="434" rx="11" fill="#fafbfc"/>
+<g font-family="system-ui, PingFang SC, Microsoft YaHei, sans-serif" font-variant-numeric="tabular-nums">
+<text x="26" y="37" fill="#155eaa" font-size="25" font-weight="650">厄尔尼诺 · 搜索指数</text>
+<text x="654" y="37" text-anchor="end" font-size="22" fill="#4a5d71">15,422 – 1,722,898</text>
+<rect x="149" y="53" width="24" height="132" fill="#d4eae5"/>
+<rect x="195" y="53" width="24" height="132" fill="#d4eae5"/>
+<rect x="261" y="53" width="25" height="132" fill="#d4eae5"/>
+<rect x="358" y="53" width="25" height="132" fill="#d4eae5"/>
+<rect x="451" y="53" width="24" height="132" fill="#d4eae5"/>
+<path d="M33 54v130M151 54v130M258 54v130M366 54v130M453 54v130M560 54v130M28 119h624" stroke="#d5e0e8" stroke-dasharray="5 5" fill="none"/>
+<path d="M28 185H652" stroke="#c6d1db" stroke-width="1.5"/>
+<polyline points="28,177 33,177 38,176 43,171 48,175 54,163 59,174 64,175 69,176 74,165 79,104 84,131 89,168 94,172 100,172 105,174 110,176 115,177 120,178 125,172 130,175 135,176 141,177 146,178 151,167 156,168 161,161 166,171 171,176 176,176 181,177 187,177 192,175 197,177 202,171 207,91 212,110 217,154 222,166 227,167 233,172 238,176 243,174 248,174 253,171 258,172 263,168 268,101 274,60 279,110 284,64 289,111 294,138 299,149 304,160 309,167 314,170 320,169 325,174 330,171 335,173 340,175 345,178 350,176 355,175 360,169 366,166 371,95 376,99 381,161 386,170 391,174 396,175 401,174 406,176 412,174 417,173 422,176 427,176 432,177 437,177 442,176 447,175 453,173 458,172 463,163 468,171 473,173 478,173 483,172 488,173 493,176 499,176 504,177 509,178 514,178 519,178 524,178 529,176 534,174 539,175 545,175 550,176 555,150 560,161 565,170 570,164 575,157 580,161 586,171 591,174 596,174 601,168 606,172 611,174 616,175 621,175 626,176 632,176 637,177 642,177 647,177 652,178" stroke="#155eaa" fill="none" stroke-linejoin="round" stroke-linecap="round" stroke-width="3.6"/>
+<circle cx="79" cy="104" r="6.1" fill="#fff" stroke="#155eaa" stroke-width="3.6"/>
+<circle cx="161" cy="161" r="7.7" fill="#155eaa" stroke="#fff" stroke-width="2.2"/>
+<circle cx="207" cy="91" r="7.7" fill="#155eaa" stroke="#fff" stroke-width="2.2"/>
+<circle cx="274" cy="60" r="7.7" fill="#155eaa" stroke="#fff" stroke-width="2.2"/>
+<circle cx="371" cy="95" r="7.7" fill="#155eaa" stroke="#fff" stroke-width="2.2"/>
+<circle cx="463" cy="163" r="7.7" fill="#155eaa" stroke="#fff" stroke-width="2.2"/>
+<text x="26" y="237" fill="#b45025" font-size="25" font-weight="650">正泰电器 · 收盘价</text>
+<text x="654" y="237" text-anchor="end" font-size="22" fill="#4a5d71">22.30 – 26.28 元</text>
+<rect x="149" y="253" width="24" height="132" fill="#d4eae5"/>
+<rect x="195" y="253" width="24" height="132" fill="#d4eae5"/>
+<rect x="261" y="253" width="25" height="132" fill="#d4eae5"/>
+<rect x="358" y="253" width="25" height="132" fill="#d4eae5"/>
+<rect x="451" y="253" width="24" height="132" fill="#d4eae5"/>
+<path d="M33 254v130M151 254v130M258 254v130M366 254v130M453 254v130M560 254v130M28 319h624" stroke="#d5e0e8" stroke-dasharray="5 5" fill="none"/>
+<path d="M28 385H652" stroke="#c6d1db" stroke-width="1.5"/>
+<polyline points="28,296 33,303 38,306 43,293 48,295 54,313 59,324 64,326 69,319 74,338 79,329 84,326 89,333 94,342 100,328 105,318 110,310 115,284 120,314 125,311 130,321 135,303 141,294 146,291 151,272 156,272 161,272 166,286 171,288 176,282 181,289 187,284 192,290 197,298 202,301 207,305 212,331 217,260 222,274 227,262 233,270 238,269 243,276 248,276 253,278 258,283 263,301 268,295 274,272 279,275 284,282 289,276 294,288 299,304 304,302 309,302 314,306 320,308 325,290 330,289 335,286 340,293 345,301 350,314 355,315 360,299 366,277 371,280 376,274 381,285 386,294 391,310 396,298 401,292 406,293 412,318 417,324 422,305 427,303 432,304 437,312 442,318 447,331 453,356 458,332 463,319 468,297 473,306 478,320 483,320 488,323 493,334 499,342 504,329 509,332 514,334 519,339 524,354 529,355 534,361 539,378 545,376 550,354 555,359 560,360 565,360 570,358 575,371 580,364 586,358 591,351 596,349 601,351 606,344 611,350 616,354 621,360 626,363 632,357 637,363 642,358 647,356 652,366" stroke="#b45025" fill="none" stroke-linejoin="round" stroke-linecap="round" stroke-width="3.6"/>
+<circle cx="115" cy="284" r="6.1" fill="#fff" stroke="#b45025" stroke-width="3.6"/>
+<circle cx="151" cy="272" r="7.7" fill="#b45025" stroke="#fff" stroke-width="2.2"/>
+<circle cx="217" cy="260" r="7.7" fill="#b45025" stroke="#fff" stroke-width="2.2"/>
+<circle cx="274" cy="272" r="7.7" fill="#b45025" stroke="#fff" stroke-width="2.2"/>
+<circle cx="376" cy="274" r="7.7" fill="#b45025" stroke="#fff" stroke-width="2.2"/>
+<circle cx="468" cy="297" r="7.7" fill="#b45025" stroke="#fff" stroke-width="2.2"/>
+<text x="33" y="419" text-anchor="middle" font-size="23" fill="#445972">7月</text>
+<text x="151" y="419" text-anchor="middle" font-size="23" fill="#445972">8月</text>
+<text x="258" y="419" text-anchor="middle" font-size="23" fill="#445972">9月</text>
+<text x="366" y="419" text-anchor="middle" font-size="23" fill="#445972">10月</text>
+<text x="453" y="419" text-anchor="middle" font-size="23" fill="#445972">11月</text>
+<text x="560" y="419" text-anchor="middle" font-size="23" fill="#445972">12月</text>
+</g></svg>

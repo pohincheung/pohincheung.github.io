@@ -1,0 +1,34 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="680" height="434" viewBox="0 0 680 434" role="img" aria-labelledby="title desc">
+<title id="title">铜价与国电南瑞的局部高点</title>
+<desc id="desc">2026 年 6 月 30 日至 12 月 25 日，123 个交易日。上方蓝线为搜索指数，下方棕线为收盘价。0 次重合，实心点为匹配峰，空心点为未匹配峰。</desc>
+<rect width="680" height="434" rx="11" fill="#fafbfc"/>
+<g font-family="system-ui, PingFang SC, Microsoft YaHei, sans-serif" font-variant-numeric="tabular-nums">
+<text x="26" y="37" fill="#155eaa" font-size="25" font-weight="650">铜价 · 搜索指数</text>
+<text x="654" y="37" text-anchor="end" font-size="22" fill="#4a5d71">58,408 – 434,615</text>
+<path d="M33 54v130M151 54v130M258 54v130M366 54v130M453 54v130M560 54v130M28 119h624" stroke="#d5e0e8" stroke-dasharray="5 5" fill="none"/>
+<path d="M28 185H652" stroke="#c6d1db" stroke-width="1.5"/>
+<polyline points="28,160 33,160 38,164 43,167 48,168 54,172 59,173 64,171 69,166 74,173 79,171 84,168 89,133 94,165 100,173 105,171 110,147 115,168 120,170 125,174 130,172 135,175 141,176 146,177 151,176 156,173 161,166 166,159 171,162 176,164 181,164 187,168 192,171 197,175 202,156 207,162 212,168 217,171 222,171 227,173 233,174 238,166 243,171 248,176 253,165 258,164 263,170 268,173 274,172 279,173 284,157 289,148 294,138 299,84 304,152 309,147 314,159 320,162 325,166 330,167 335,165 340,165 345,173 350,170 355,166 360,171 366,169 371,173 376,170 381,171 386,174 391,169 396,169 401,177 406,177 412,178 417,176 422,171 427,175 432,177 437,162 442,174 447,171 453,170 458,169 463,166 468,161 473,150 478,146 483,169 488,171 493,171 499,170 504,156 509,157 514,135 519,78 524,79 529,88 534,94 539,60 545,74 550,84 555,121 560,134 565,129 570,132 575,131 580,122 586,142 591,156 596,151 601,154 606,144 611,143 616,136 621,145 626,150 632,152 637,155 642,162 647,164 652,162" stroke="#155eaa" fill="none" stroke-linejoin="round" stroke-linecap="round" stroke-width="3.6"/>
+<circle cx="89" cy="133" r="6.1" fill="#fff" stroke="#155eaa" stroke-width="3.6"/>
+<circle cx="166" cy="159" r="6.1" fill="#fff" stroke="#155eaa" stroke-width="3.6"/>
+<circle cx="202" cy="156" r="6.1" fill="#fff" stroke="#155eaa" stroke-width="3.6"/>
+<circle cx="299" cy="84" r="6.1" fill="#fff" stroke="#155eaa" stroke-width="3.6"/>
+<circle cx="478" cy="146" r="6.1" fill="#fff" stroke="#155eaa" stroke-width="3.6"/>
+<circle cx="539" cy="60" r="6.1" fill="#fff" stroke="#155eaa" stroke-width="3.6"/>
+<text x="26" y="237" fill="#b45025" font-size="25" font-weight="650">国电南瑞 · 收盘价</text>
+<text x="654" y="237" text-anchor="end" font-size="22" fill="#4a5d71">21.68 – 25.24 元</text>
+<path d="M33 254v130M151 254v130M258 254v130M366 254v130M453 254v130M560 254v130M28 319h624" stroke="#d5e0e8" stroke-dasharray="5 5" fill="none"/>
+<path d="M28 385H652" stroke="#c6d1db" stroke-width="1.5"/>
+<polyline points="28,339 33,345 38,345 43,338 48,329 54,341 59,350 64,378 69,366 74,377 79,368 84,362 89,364 94,361 100,316 105,308 110,309 115,289 120,315 125,304 130,316 135,303 141,290 146,289 151,266 156,269 161,283 166,295 171,297 176,296 181,301 187,299 192,311 197,327 202,316 207,316 212,317 217,332 222,329 227,325 233,329 238,320 243,332 248,334 253,335 258,337 263,348 268,348 274,344 279,345 284,354 289,352 294,351 299,358 304,360 309,368 314,367 320,369 325,366 330,364 335,360 340,355 345,358 350,346 355,360 360,350 366,339 371,354 376,341 381,352 386,361 391,351 396,343 401,335 406,334 412,343 417,325 422,320 427,302 432,318 437,323 442,324 447,329 453,316 458,305 463,311 468,317 473,306 478,312 483,321 488,331 493,328 499,326 504,295 509,285 514,281 519,273 524,270 529,271 534,277 539,281 545,282 550,274 555,286 560,288 565,292 570,286 575,281 580,272 586,282 591,274 596,274 601,271 606,261 611,260 616,261 621,266 626,265 632,282 637,268 642,273 647,278 652,284" stroke="#b45025" fill="none" stroke-linejoin="round" stroke-linecap="round" stroke-width="3.6"/>
+<circle cx="115" cy="289" r="6.1" fill="#fff" stroke="#b45025" stroke-width="3.6"/>
+<circle cx="151" cy="266" r="6.1" fill="#fff" stroke="#b45025" stroke-width="3.6"/>
+<circle cx="366" cy="339" r="6.1" fill="#fff" stroke="#b45025" stroke-width="3.6"/>
+<circle cx="427" cy="302" r="6.1" fill="#fff" stroke="#b45025" stroke-width="3.6"/>
+<circle cx="524" cy="270" r="6.1" fill="#fff" stroke="#b45025" stroke-width="3.6"/>
+<circle cx="611" cy="260" r="6.1" fill="#fff" stroke="#b45025" stroke-width="3.6"/>
+<text x="33" y="419" text-anchor="middle" font-size="23" fill="#445972">7月</text>
+<text x="151" y="419" text-anchor="middle" font-size="23" fill="#445972">8月</text>
+<text x="258" y="419" text-anchor="middle" font-size="23" fill="#445972">9月</text>
+<text x="366" y="419" text-anchor="middle" font-size="23" fill="#445972">10月</text>
+<text x="453" y="419" text-anchor="middle" font-size="23" fill="#445972">11月</text>
+<text x="560" y="419" text-anchor="middle" font-size="23" fill="#445972">12月</text>
+</g></svg>

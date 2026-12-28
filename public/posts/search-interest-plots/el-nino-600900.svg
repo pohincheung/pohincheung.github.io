@@ -1,0 +1,38 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="680" height="434" viewBox="0 0 680 434" role="img" aria-labelledby="title desc">
+<title id="title">厄尔尼诺与长江电力的局部高点</title>
+<desc id="desc">2026 年 6 月 30 日至 12 月 25 日，123 个交易日。上方蓝线为搜索指数，下方棕线为收盘价。2 次重合，实心点为匹配峰，空心点为未匹配峰。</desc>
+<rect width="680" height="434" rx="11" fill="#fafbfc"/>
+<g font-family="system-ui, PingFang SC, Microsoft YaHei, sans-serif" font-variant-numeric="tabular-nums">
+<text x="26" y="37" fill="#155eaa" font-size="25" font-weight="650">厄尔尼诺 · 搜索指数</text>
+<text x="654" y="37" text-anchor="end" font-size="22" fill="#4a5d71">15,422 – 1,722,898</text>
+<rect x="195" y="53" width="24" height="132" fill="#d4eae5"/>
+<rect x="261" y="53" width="25" height="132" fill="#d4eae5"/>
+<path d="M33 54v130M151 54v130M258 54v130M366 54v130M453 54v130M560 54v130M28 119h624" stroke="#d5e0e8" stroke-dasharray="5 5" fill="none"/>
+<path d="M28 185H652" stroke="#c6d1db" stroke-width="1.5"/>
+<polyline points="28,177 33,177 38,176 43,171 48,175 54,163 59,174 64,175 69,176 74,165 79,104 84,131 89,168 94,172 100,172 105,174 110,176 115,177 120,178 125,172 130,175 135,176 141,177 146,178 151,167 156,168 161,161 166,171 171,176 176,176 181,177 187,177 192,175 197,177 202,171 207,91 212,110 217,154 222,166 227,167 233,172 238,176 243,174 248,174 253,171 258,172 263,168 268,101 274,60 279,110 284,64 289,111 294,138 299,149 304,160 309,167 314,170 320,169 325,174 330,171 335,173 340,175 345,178 350,176 355,175 360,169 366,166 371,95 376,99 381,161 386,170 391,174 396,175 401,174 406,176 412,174 417,173 422,176 427,176 432,177 437,177 442,176 447,175 453,173 458,172 463,163 468,171 473,173 478,173 483,172 488,173 493,176 499,176 504,177 509,178 514,178 519,178 524,178 529,176 534,174 539,175 545,175 550,176 555,150 560,161 565,170 570,164 575,157 580,161 586,171 591,174 596,174 601,168 606,172 611,174 616,175 621,175 626,176 632,176 637,177 642,177 647,177 652,178" stroke="#155eaa" fill="none" stroke-linejoin="round" stroke-linecap="round" stroke-width="3.6"/>
+<circle cx="79" cy="104" r="6.1" fill="#fff" stroke="#155eaa" stroke-width="3.6"/>
+<circle cx="161" cy="161" r="6.1" fill="#fff" stroke="#155eaa" stroke-width="3.6"/>
+<circle cx="207" cy="91" r="7.7" fill="#155eaa" stroke="#fff" stroke-width="2.2"/>
+<circle cx="274" cy="60" r="7.7" fill="#155eaa" stroke="#fff" stroke-width="2.2"/>
+<circle cx="371" cy="95" r="6.1" fill="#fff" stroke="#155eaa" stroke-width="3.6"/>
+<circle cx="463" cy="163" r="6.1" fill="#fff" stroke="#155eaa" stroke-width="3.6"/>
+<text x="26" y="237" fill="#b45025" font-size="25" font-weight="650">长江电力 · 收盘价</text>
+<text x="654" y="237" text-anchor="end" font-size="22" fill="#4a5d71">26.47 – 31.96 元</text>
+<rect x="195" y="253" width="24" height="132" fill="#d4eae5"/>
+<rect x="261" y="253" width="25" height="132" fill="#d4eae5"/>
+<path d="M33 254v130M151 254v130M258 254v130M366 254v130M453 254v130M560 254v130M28 319h624" stroke="#d5e0e8" stroke-dasharray="5 5" fill="none"/>
+<path d="M28 385H652" stroke="#c6d1db" stroke-width="1.5"/>
+<polyline points="28,378 33,374 38,368 43,366 48,363 54,358 59,349 64,350 69,344 74,336 79,333 84,330 89,340 94,345 100,324 105,329 110,322 115,325 120,326 125,338 130,322 135,325 141,313 146,322 151,323 156,339 161,350 166,350 171,350 176,344 181,338 187,345 192,340 197,343 202,346 207,343 212,336 217,342 222,346 227,342 233,341 238,340 243,343 248,344 253,343 258,337 263,330 268,336 274,336 279,348 284,348 289,344 294,343 299,335 304,332 309,334 314,335 320,335 325,339 330,343 335,345 340,343 345,337 350,333 355,337 360,334 366,326 371,324 376,315 381,320 386,314 391,311 396,315 401,312 406,309 412,311 417,306 422,314 427,305 432,306 437,315 442,302 447,308 453,313 458,305 463,309 468,318 473,304 478,306 483,309 488,313 493,311 499,304 504,292 509,289 514,288 519,283 524,267 529,273 534,267 539,260 545,263 550,276 555,280 560,275 565,282 570,281 575,277 580,277 586,291 591,294 596,296 601,288 606,289 611,289 616,288 621,294 626,293 632,301 637,291 642,287 647,282 652,283" stroke="#b45025" fill="none" stroke-linejoin="round" stroke-linecap="round" stroke-width="3.6"/>
+<circle cx="141" cy="313" r="6.1" fill="#fff" stroke="#b45025" stroke-width="3.6"/>
+<circle cx="212" cy="336" r="7.7" fill="#b45025" stroke="#fff" stroke-width="2.2"/>
+<circle cx="263" cy="330" r="7.7" fill="#b45025" stroke="#fff" stroke-width="2.2"/>
+<circle cx="304" cy="332" r="6.1" fill="#fff" stroke="#b45025" stroke-width="3.6"/>
+<circle cx="442" cy="302" r="6.1" fill="#fff" stroke="#b45025" stroke-width="3.6"/>
+<circle cx="539" cy="260" r="6.1" fill="#fff" stroke="#b45025" stroke-width="3.6"/>
+<text x="33" y="419" text-anchor="middle" font-size="23" fill="#445972">7月</text>
+<text x="151" y="419" text-anchor="middle" font-size="23" fill="#445972">8月</text>
+<text x="258" y="419" text-anchor="middle" font-size="23" fill="#445972">9月</text>
+<text x="366" y="419" text-anchor="middle" font-size="23" fill="#445972">10月</text>
+<text x="453" y="419" text-anchor="middle" font-size="23" fill="#445972">11月</text>
+<text x="560" y="419" text-anchor="middle" font-size="23" fill="#445972">12月</text>
+</g></svg>

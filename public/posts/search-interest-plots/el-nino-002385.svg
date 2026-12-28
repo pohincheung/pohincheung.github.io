@@ -1,0 +1,44 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="680" height="434" viewBox="0 0 680 434" role="img" aria-labelledby="title desc">
+<title id="title">厄尔尼诺与大北农的局部高点</title>
+<desc id="desc">2026 年 6 月 30 日至 12 月 25 日，123 个交易日。上方蓝线为搜索指数，下方棕线为收盘价。5 次重合，实心点为匹配峰，空心点为未匹配峰。</desc>
+<rect width="680" height="434" rx="11" fill="#fafbfc"/>
+<g font-family="system-ui, PingFang SC, Microsoft YaHei, sans-serif" font-variant-numeric="tabular-nums">
+<text x="26" y="37" fill="#155eaa" font-size="25" font-weight="650">厄尔尼诺 · 搜索指数</text>
+<text x="654" y="37" text-anchor="end" font-size="22" fill="#4a5d71">15,422 – 1,722,898</text>
+<rect x="67" y="53" width="24" height="132" fill="#d4eae5"/>
+<rect x="149" y="53" width="24" height="132" fill="#d4eae5"/>
+<rect x="195" y="53" width="24" height="132" fill="#d4eae5"/>
+<rect x="261" y="53" width="25" height="132" fill="#d4eae5"/>
+<rect x="451" y="53" width="24" height="132" fill="#d4eae5"/>
+<path d="M33 54v130M151 54v130M258 54v130M366 54v130M453 54v130M560 54v130M28 119h624" stroke="#d5e0e8" stroke-dasharray="5 5" fill="none"/>
+<path d="M28 185H652" stroke="#c6d1db" stroke-width="1.5"/>
+<polyline points="28,177 33,177 38,176 43,171 48,175 54,163 59,174 64,175 69,176 74,165 79,104 84,131 89,168 94,172 100,172 105,174 110,176 115,177 120,178 125,172 130,175 135,176 141,177 146,178 151,167 156,168 161,161 166,171 171,176 176,176 181,177 187,177 192,175 197,177 202,171 207,91 212,110 217,154 222,166 227,167 233,172 238,176 243,174 248,174 253,171 258,172 263,168 268,101 274,60 279,110 284,64 289,111 294,138 299,149 304,160 309,167 314,170 320,169 325,174 330,171 335,173 340,175 345,178 350,176 355,175 360,169 366,166 371,95 376,99 381,161 386,170 391,174 396,175 401,174 406,176 412,174 417,173 422,176 427,176 432,177 437,177 442,176 447,175 453,173 458,172 463,163 468,171 473,173 478,173 483,172 488,173 493,176 499,176 504,177 509,178 514,178 519,178 524,178 529,176 534,174 539,175 545,175 550,176 555,150 560,161 565,170 570,164 575,157 580,161 586,171 591,174 596,174 601,168 606,172 611,174 616,175 621,175 626,176 632,176 637,177 642,177 647,177 652,178" stroke="#155eaa" fill="none" stroke-linejoin="round" stroke-linecap="round" stroke-width="3.6"/>
+<circle cx="79" cy="104" r="7.7" fill="#155eaa" stroke="#fff" stroke-width="2.2"/>
+<circle cx="161" cy="161" r="7.7" fill="#155eaa" stroke="#fff" stroke-width="2.2"/>
+<circle cx="207" cy="91" r="7.7" fill="#155eaa" stroke="#fff" stroke-width="2.2"/>
+<circle cx="274" cy="60" r="7.7" fill="#155eaa" stroke="#fff" stroke-width="2.2"/>
+<circle cx="371" cy="95" r="6.1" fill="#fff" stroke="#155eaa" stroke-width="3.6"/>
+<circle cx="463" cy="163" r="7.7" fill="#155eaa" stroke="#fff" stroke-width="2.2"/>
+<text x="26" y="237" fill="#b45025" font-size="25" font-weight="650">大北农 · 收盘价</text>
+<text x="654" y="237" text-anchor="end" font-size="22" fill="#4a5d71">2.76 – 3.61 元</text>
+<rect x="67" y="253" width="24" height="132" fill="#d4eae5"/>
+<rect x="149" y="253" width="24" height="132" fill="#d4eae5"/>
+<rect x="195" y="253" width="24" height="132" fill="#d4eae5"/>
+<rect x="261" y="253" width="25" height="132" fill="#d4eae5"/>
+<rect x="451" y="253" width="24" height="132" fill="#d4eae5"/>
+<path d="M33 254v130M151 254v130M258 254v130M366 254v130M453 254v130M560 254v130M28 319h624" stroke="#d5e0e8" stroke-dasharray="5 5" fill="none"/>
+<path d="M28 385H652" stroke="#c6d1db" stroke-width="1.5"/>
+<polyline points="28,378 33,350 38,356 43,359 48,349 54,356 59,357 64,354 69,345 74,346 79,346 84,339 89,331 94,342 100,341 105,346 110,345 115,341 120,354 125,347 130,347 135,345 141,342 146,338 151,329 156,336 161,339 166,341 171,346 176,332 181,339 187,339 192,341 197,346 202,335 207,292 212,313 217,288 222,320 227,317 233,309 238,307 243,299 248,291 253,306 258,271 263,299 268,307 274,281 279,275 284,260 289,261 294,285 299,293 304,311 309,321 314,321 320,317 325,318 330,309 335,317 340,325 345,332 350,336 355,335 360,331 366,332 371,321 376,329 381,331 386,339 391,346 396,342 401,342 406,342 412,335 417,343 422,342 427,342 432,346 437,349 442,359 447,366 453,354 458,349 463,346 468,343 473,345 478,343 483,343 488,349 493,350 499,347 504,345 509,352 514,357 519,364 524,364 529,350 534,350 539,357 545,359 550,353 555,353 560,356 565,357 570,359 575,364 580,361 586,353 591,361 596,356 601,353 606,347 611,354 616,359 621,359 626,356 632,353 637,354 642,366 647,368 652,374" stroke="#b45025" fill="none" stroke-linejoin="round" stroke-linecap="round" stroke-width="3.6"/>
+<circle cx="89" cy="331" r="7.7" fill="#b45025" stroke="#fff" stroke-width="2.2"/>
+<circle cx="151" cy="329" r="7.7" fill="#b45025" stroke="#fff" stroke-width="2.2"/>
+<circle cx="217" cy="288" r="7.7" fill="#b45025" stroke="#fff" stroke-width="2.2"/>
+<circle cx="284" cy="260" r="7.7" fill="#b45025" stroke="#fff" stroke-width="2.2"/>
+<circle cx="468" cy="343" r="7.7" fill="#b45025" stroke="#fff" stroke-width="2.2"/>
+<circle cx="606" cy="347" r="6.1" fill="#fff" stroke="#b45025" stroke-width="3.6"/>
+<text x="33" y="419" text-anchor="middle" font-size="23" fill="#445972">7月</text>
+<text x="151" y="419" text-anchor="middle" font-size="23" fill="#445972">8月</text>
+<text x="258" y="419" text-anchor="middle" font-size="23" fill="#445972">9月</text>
+<text x="366" y="419" text-anchor="middle" font-size="23" fill="#445972">10月</text>
+<text x="453" y="419" text-anchor="middle" font-size="23" fill="#445972">11月</text>
+<text x="560" y="419" text-anchor="middle" font-size="23" fill="#445972">12月</text>
+</g></svg>

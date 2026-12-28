@@ -1,0 +1,59 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="680" height="496" viewBox="0 0 680 496" role="img" aria-labelledby="title desc">
+<title id="title">创新药、研发服务与面板的同行价格联动</title>
+<desc id="desc">恒瑞医药前半段0.47，后半段0.23。百济神州前半段0.59，后半段0.49。药明康德前半段0.74，后半段0.65。昭衍新药前半段0.75，后半段0.65。京东方A前半段0.61，后半段0.58。TCL科技前半段0.64，后半段0.11</desc>
+<rect width="680" height="496" rx="11" fill="#fafbfc"/>
+<g font-family="system-ui,PingFang SC,Microsoft YaHei,sans-serif" font-variant-numeric="tabular-nums">
+<text x="23" y="39" text-anchor="start" fill="#21364d" font-size="29" font-weight="630">创新药、研发服务与面板</text>
+<text x="23" y="75" text-anchor="start" fill="#4d6074" font-size="21" font-weight="450">药企、研发服务商和面板厂商各自分组</text>
+<path d="M184.0 136V470" stroke="#dae1e7" stroke-width="1.8" stroke-dasharray="5 4"/>
+<text x="184.0" y="119" text-anchor="middle" fill="#526678" font-size="22" font-weight="450">−0.2</text>
+<path d="M231.5 136V470" stroke="#8093a5" stroke-width="1.8" stroke-dasharray="5 4"/>
+<text x="231.5" y="119" text-anchor="middle" fill="#526678" font-size="22" font-weight="450">0</text>
+<path d="M350.25 136V470" stroke="#dae1e7" stroke-width="1.8" stroke-dasharray="5 4"/>
+<text x="350.25" y="119" text-anchor="middle" fill="#526678" font-size="22" font-weight="450">0.5</text>
+<path d="M469.0 136V470" stroke="#dae1e7" stroke-width="1.8" stroke-dasharray="5 4"/>
+<text x="469.0" y="119" text-anchor="middle" fill="#526678" font-size="22" font-weight="450">1</text>
+<text x="547" y="119" text-anchor="middle" fill="#215e9d" font-size="21" font-weight="600">前半段</text>
+<text x="633" y="119" text-anchor="middle" fill="#a84820" font-size="21" font-weight="600">后半段</text>
+<text x="23" y="170" text-anchor="start" fill="#21364d" font-size="23" font-weight="450">恒瑞医药</text>
+<text x="547" y="170" text-anchor="middle" fill="#215e9d" font-size="23" font-weight="600">0.47</text>
+<text x="633" y="170" text-anchor="middle" fill="#a84820" font-size="23" font-weight="600">0.23</text>
+<line x1="343.17" x2="287.24" y1="157" y2="167" stroke="#8ba0af" stroke-width="3.5"/>
+<circle cx="343.17" cy="157" r="7" fill="#215e9d" stroke="white" stroke-width="1.5"/>
+<rect x="280.74" y="160.5" width="13" height="13" rx="1.5" fill="#a84820" stroke="white" stroke-width="1.5"/>
+<path d="M21 190H659" stroke="#e6eaee" stroke-width="1"/>
+<text x="23" y="226" text-anchor="start" fill="#21364d" font-size="23" font-weight="450">百济神州</text>
+<text x="547" y="226" text-anchor="middle" fill="#215e9d" font-size="23" font-weight="600">0.59</text>
+<text x="633" y="226" text-anchor="middle" fill="#a84820" font-size="23" font-weight="600">0.49</text>
+<line x1="370.71" x2="347.11" y1="213" y2="223" stroke="#8ba0af" stroke-width="3.5"/>
+<circle cx="370.71" cy="213" r="7" fill="#215e9d" stroke="white" stroke-width="1.5"/>
+<rect x="340.61" y="216.5" width="13" height="13" rx="1.5" fill="#a84820" stroke="white" stroke-width="1.5"/>
+<path d="M21 246H659" stroke="#e6eaee" stroke-width="1"/>
+<text x="23" y="282" text-anchor="start" fill="#21364d" font-size="23" font-weight="450">药明康德</text>
+<text x="547" y="282" text-anchor="middle" fill="#215e9d" font-size="23" font-weight="600">0.74</text>
+<text x="633" y="282" text-anchor="middle" fill="#a84820" font-size="23" font-weight="600">0.65</text>
+<line x1="407.26" x2="386.15" y1="269" y2="279" stroke="#8ba0af" stroke-width="3.5"/>
+<circle cx="407.26" cy="269" r="7" fill="#215e9d" stroke="white" stroke-width="1.5"/>
+<rect x="379.65" y="272.5" width="13" height="13" rx="1.5" fill="#a84820" stroke="white" stroke-width="1.5"/>
+<path d="M21 302H659" stroke="#e6eaee" stroke-width="1"/>
+<text x="23" y="338" text-anchor="start" fill="#21364d" font-size="23" font-weight="450">昭衍新药</text>
+<text x="547" y="338" text-anchor="middle" fill="#215e9d" font-size="23" font-weight="600">0.75</text>
+<text x="633" y="338" text-anchor="middle" fill="#a84820" font-size="23" font-weight="600">0.65</text>
+<line x1="410.07" x2="384.83" y1="325" y2="335" stroke="#8ba0af" stroke-width="3.5"/>
+<circle cx="410.07" cy="325" r="7" fill="#215e9d" stroke="white" stroke-width="1.5"/>
+<rect x="378.33" y="328.5" width="13" height="13" rx="1.5" fill="#a84820" stroke="white" stroke-width="1.5"/>
+<path d="M21 358H659" stroke="#e6eaee" stroke-width="1"/>
+<text x="23" y="394" text-anchor="start" fill="#21364d" font-size="23" font-weight="450">京东方A</text>
+<text x="547" y="394" text-anchor="middle" fill="#215e9d" font-size="23" font-weight="600">0.61</text>
+<text x="633" y="394" text-anchor="middle" fill="#a84820" font-size="23" font-weight="600">0.58</text>
+<line x1="377.25" x2="369.98" y1="381" y2="391" stroke="#8ba0af" stroke-width="3.5"/>
+<circle cx="377.25" cy="381" r="7" fill="#215e9d" stroke="white" stroke-width="1.5"/>
+<rect x="363.48" y="384.5" width="13" height="13" rx="1.5" fill="#a84820" stroke="white" stroke-width="1.5"/>
+<path d="M21 414H659" stroke="#e6eaee" stroke-width="1"/>
+<text x="23" y="450" text-anchor="start" fill="#21364d" font-size="23" font-weight="450">TCL科技</text>
+<text x="547" y="450" text-anchor="middle" fill="#215e9d" font-size="23" font-weight="600">0.64</text>
+<text x="633" y="450" text-anchor="middle" fill="#a84820" font-size="23" font-weight="600">0.11</text>
+<line x1="383.44" x2="258.49" y1="437" y2="447" stroke="#8ba0af" stroke-width="3.5"/>
+<circle cx="383.44" cy="437" r="7" fill="#215e9d" stroke="white" stroke-width="1.5"/>
+<rect x="251.99" y="440.5" width="13" height="13" rx="1.5" fill="#a84820" stroke="white" stroke-width="1.5"/>
+</g></svg>

@@ -1,0 +1,59 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="680" height="496" viewBox="0 0 680 496" role="img" aria-labelledby="title desc">
+<title id="title">电力、电网与储能的同行价格联动</title>
+<desc id="desc">长江电力前半段0.85，后半段0.89。华电国际前半段0.69，后半段0.76。国电南瑞前半段0.22，后半段-0.12。中国西电前半段0.62，后半段0.65。宁德时代前半段0.47，后半段0.58。亿纬锂能前半段0.58，后半段0.50</desc>
+<rect width="680" height="496" rx="11" fill="#fafbfc"/>
+<g font-family="system-ui,PingFang SC,Microsoft YaHei,sans-serif" font-variant-numeric="tabular-nums">
+<text x="23" y="39" text-anchor="start" fill="#21364d" font-size="29" font-weight="630">电力、电网与储能</text>
+<text x="23" y="75" text-anchor="start" fill="#4d6074" font-size="21" font-weight="450">水电与火电各自分组，设备按产业细分</text>
+<path d="M184.0 136V470" stroke="#dae1e7" stroke-width="1.8" stroke-dasharray="5 4"/>
+<text x="184.0" y="119" text-anchor="middle" fill="#526678" font-size="22" font-weight="450">−0.2</text>
+<path d="M231.5 136V470" stroke="#8093a5" stroke-width="1.8" stroke-dasharray="5 4"/>
+<text x="231.5" y="119" text-anchor="middle" fill="#526678" font-size="22" font-weight="450">0</text>
+<path d="M350.25 136V470" stroke="#dae1e7" stroke-width="1.8" stroke-dasharray="5 4"/>
+<text x="350.25" y="119" text-anchor="middle" fill="#526678" font-size="22" font-weight="450">0.5</text>
+<path d="M469.0 136V470" stroke="#dae1e7" stroke-width="1.8" stroke-dasharray="5 4"/>
+<text x="469.0" y="119" text-anchor="middle" fill="#526678" font-size="22" font-weight="450">1</text>
+<text x="547" y="119" text-anchor="middle" fill="#215e9d" font-size="21" font-weight="600">前半段</text>
+<text x="633" y="119" text-anchor="middle" fill="#a84820" font-size="21" font-weight="600">后半段</text>
+<text x="23" y="170" text-anchor="start" fill="#21364d" font-size="23" font-weight="450">长江电力</text>
+<text x="547" y="170" text-anchor="middle" fill="#215e9d" font-size="23" font-weight="600">0.85</text>
+<text x="633" y="170" text-anchor="middle" fill="#a84820" font-size="23" font-weight="600">0.89</text>
+<line x1="434.5" x2="444.01" y1="157" y2="167" stroke="#8ba0af" stroke-width="3.5"/>
+<circle cx="434.5" cy="157" r="7" fill="#215e9d" stroke="white" stroke-width="1.5"/>
+<rect x="437.51" y="160.5" width="13" height="13" rx="1.5" fill="#a84820" stroke="white" stroke-width="1.5"/>
+<path d="M21 190H659" stroke="#e6eaee" stroke-width="1"/>
+<text x="23" y="226" text-anchor="start" fill="#21364d" font-size="23" font-weight="450">华电国际</text>
+<text x="547" y="226" text-anchor="middle" fill="#215e9d" font-size="23" font-weight="600">0.69</text>
+<text x="633" y="226" text-anchor="middle" fill="#a84820" font-size="23" font-weight="600">0.76</text>
+<line x1="395.67" x2="412.87" y1="213" y2="223" stroke="#8ba0af" stroke-width="3.5"/>
+<circle cx="395.67" cy="213" r="7" fill="#215e9d" stroke="white" stroke-width="1.5"/>
+<rect x="406.37" y="216.5" width="13" height="13" rx="1.5" fill="#a84820" stroke="white" stroke-width="1.5"/>
+<path d="M21 246H659" stroke="#e6eaee" stroke-width="1"/>
+<text x="23" y="282" text-anchor="start" fill="#21364d" font-size="23" font-weight="450">国电南瑞</text>
+<text x="547" y="282" text-anchor="middle" fill="#215e9d" font-size="23" font-weight="600">0.22</text>
+<text x="633" y="282" text-anchor="middle" fill="#a84820" font-size="23" font-weight="600">−0.12</text>
+<line x1="283.46" x2="203.64" y1="269" y2="279" stroke="#8ba0af" stroke-width="3.5"/>
+<circle cx="283.46" cy="269" r="7" fill="#215e9d" stroke="white" stroke-width="1.5"/>
+<rect x="197.14" y="272.5" width="13" height="13" rx="1.5" fill="#a84820" stroke="white" stroke-width="1.5"/>
+<path d="M21 302H659" stroke="#e6eaee" stroke-width="1"/>
+<text x="23" y="338" text-anchor="start" fill="#21364d" font-size="23" font-weight="450">中国西电</text>
+<text x="547" y="338" text-anchor="middle" fill="#215e9d" font-size="23" font-weight="600">0.62</text>
+<text x="633" y="338" text-anchor="middle" fill="#a84820" font-size="23" font-weight="600">0.65</text>
+<line x1="378.27" x2="384.95" y1="325" y2="335" stroke="#8ba0af" stroke-width="3.5"/>
+<circle cx="378.27" cy="325" r="7" fill="#215e9d" stroke="white" stroke-width="1.5"/>
+<rect x="378.45" y="328.5" width="13" height="13" rx="1.5" fill="#a84820" stroke="white" stroke-width="1.5"/>
+<path d="M21 358H659" stroke="#e6eaee" stroke-width="1"/>
+<text x="23" y="394" text-anchor="start" fill="#21364d" font-size="23" font-weight="450">宁德时代</text>
+<text x="547" y="394" text-anchor="middle" fill="#215e9d" font-size="23" font-weight="600">0.47</text>
+<text x="633" y="394" text-anchor="middle" fill="#a84820" font-size="23" font-weight="600">0.58</text>
+<line x1="342.27" x2="369.18" y1="381" y2="391" stroke="#8ba0af" stroke-width="3.5"/>
+<circle cx="342.27" cy="381" r="7" fill="#215e9d" stroke="white" stroke-width="1.5"/>
+<rect x="362.68" y="384.5" width="13" height="13" rx="1.5" fill="#a84820" stroke="white" stroke-width="1.5"/>
+<path d="M21 414H659" stroke="#e6eaee" stroke-width="1"/>
+<text x="23" y="450" text-anchor="start" fill="#21364d" font-size="23" font-weight="450">亿纬锂能</text>
+<text x="547" y="450" text-anchor="middle" fill="#215e9d" font-size="23" font-weight="600">0.58</text>
+<text x="633" y="450" text-anchor="middle" fill="#a84820" font-size="23" font-weight="600">0.50</text>
+<line x1="369.83" x2="350.25" y1="437" y2="447" stroke="#8ba0af" stroke-width="3.5"/>
+<circle cx="369.83" cy="437" r="7" fill="#215e9d" stroke="white" stroke-width="1.5"/>
+<rect x="343.75" y="440.5" width="13" height="13" rx="1.5" fill="#a84820" stroke="white" stroke-width="1.5"/>
+</g></svg>

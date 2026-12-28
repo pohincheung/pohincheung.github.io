@@ -1,0 +1,40 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="680" height="434" viewBox="0 0 680 434" role="img" aria-labelledby="title desc">
+<title id="title">中芯国际与中科飞测的局部高点</title>
+<desc id="desc">2026 年 6 月 30 日至 12 月 25 日，123 个交易日。上方蓝线为搜索指数，下方棕线为收盘价。3 次重合，实心点为匹配峰，空心点为未匹配峰。</desc>
+<rect width="680" height="434" rx="11" fill="#fafbfc"/>
+<g font-family="system-ui, PingFang SC, Microsoft YaHei, sans-serif" font-variant-numeric="tabular-nums">
+<text x="26" y="37" fill="#155eaa" font-size="25" font-weight="650">中芯国际 · 搜索指数</text>
+<text x="654" y="37" text-anchor="end" font-size="22" fill="#4a5d71">7,481 – 108,588</text>
+<rect x="52" y="53" width="24" height="132" fill="#d4eae5"/>
+<rect x="108" y="53" width="24" height="132" fill="#d4eae5"/>
+<rect x="604" y="53" width="24" height="132" fill="#d4eae5"/>
+<path d="M33 54v130M151 54v130M258 54v130M366 54v130M453 54v130M560 54v130M28 119h624" stroke="#d5e0e8" stroke-dasharray="5 5" fill="none"/>
+<path d="M28 185H652" stroke="#c6d1db" stroke-width="1.5"/>
+<polyline points="28,161 33,159 38,168 43,169 48,171 54,171 59,171 64,130 69,147 74,159 79,165 84,163 89,161 94,158 100,155 105,163 110,158 115,137 120,60 125,144 130,161 135,170 141,170 146,169 151,173 156,174 161,174 166,174 171,175 176,174 181,176 187,174 192,107 197,164 202,175 207,175 212,176 217,175 222,166 227,169 233,172 238,168 243,172 248,175 253,177 258,177 263,176 268,175 274,177 279,173 284,169 289,174 294,176 299,175 304,174 309,175 314,174 320,176 325,175 330,177 335,173 340,175 345,170 350,177 355,178 360,177 366,174 371,177 376,177 381,170 386,161 391,136 396,171 401,172 406,174 412,173 417,170 422,174 427,172 432,174 437,172 442,174 447,173 453,176 458,173 463,173 468,173 473,172 478,176 483,176 488,176 493,163 499,168 504,171 509,168 514,163 519,163 524,166 529,167 534,168 539,167 545,169 550,169 555,170 560,172 565,170 570,167 575,170 580,173 586,171 591,162 596,164 601,171 606,171 611,168 616,122 621,154 626,169 632,174 637,172 642,161 647,165 652,166" stroke="#155eaa" fill="none" stroke-linejoin="round" stroke-linecap="round" stroke-width="3.6"/>
+<circle cx="64" cy="130" r="7.7" fill="#155eaa" stroke="#fff" stroke-width="2.2"/>
+<circle cx="120" cy="60" r="7.7" fill="#155eaa" stroke="#fff" stroke-width="2.2"/>
+<circle cx="192" cy="107" r="6.1" fill="#fff" stroke="#155eaa" stroke-width="3.6"/>
+<circle cx="284" cy="169" r="6.1" fill="#fff" stroke="#155eaa" stroke-width="3.6"/>
+<circle cx="391" cy="136" r="6.1" fill="#fff" stroke="#155eaa" stroke-width="3.6"/>
+<circle cx="616" cy="122" r="7.7" fill="#155eaa" stroke="#fff" stroke-width="2.2"/>
+<text x="26" y="237" fill="#b45025" font-size="25" font-weight="650">中科飞测 · 收盘价</text>
+<text x="654" y="237" text-anchor="end" font-size="22" fill="#4a5d71">205.62 – 446.50 元</text>
+<rect x="52" y="253" width="24" height="132" fill="#d4eae5"/>
+<rect x="108" y="253" width="24" height="132" fill="#d4eae5"/>
+<rect x="604" y="253" width="24" height="132" fill="#d4eae5"/>
+<path d="M33 254v130M151 254v130M258 254v130M366 254v130M453 254v130M560 254v130M28 319h624" stroke="#d5e0e8" stroke-dasharray="5 5" fill="none"/>
+<path d="M28 385H652" stroke="#c6d1db" stroke-width="1.5"/>
+<polyline points="28,268 33,272 38,304 43,311 48,311 54,304 59,279 64,260 69,272 74,288 79,287 84,292 89,307 94,326 100,329 105,299 110,304 115,315 120,304 125,288 130,298 135,302 141,320 146,309 151,330 156,323 161,311 166,310 171,307 176,301 181,308 187,308 192,314 197,320 202,298 207,297 212,311 217,305 222,308 227,308 233,313 238,301 243,296 248,301 253,299 258,308 263,313 268,322 274,332 279,325 284,324 289,327 294,327 299,329 304,330 309,327 314,313 320,303 325,289 330,289 335,293 340,292 345,297 350,302 355,305 360,308 366,316 371,311 376,309 381,299 386,309 391,311 396,314 401,331 406,341 412,342 417,352 422,352 427,358 432,366 437,359 442,367 447,374 453,369 458,378 463,358 468,347 473,350 478,353 483,352 488,348 493,348 499,353 504,367 509,362 514,359 519,354 524,360 529,367 534,362 539,372 545,372 550,351 555,337 560,342 565,335 570,337 575,338 580,335 586,330 591,320 596,318 601,323 606,322 611,318 616,316 621,324 626,324 632,326 637,338 642,343 647,342 652,350" stroke="#b45025" fill="none" stroke-linejoin="round" stroke-linecap="round" stroke-width="3.6"/>
+<circle cx="64" cy="260" r="7.7" fill="#b45025" stroke="#fff" stroke-width="2.2"/>
+<circle cx="125" cy="288" r="7.7" fill="#b45025" stroke="#fff" stroke-width="2.2"/>
+<circle cx="243" cy="296" r="6.1" fill="#fff" stroke="#b45025" stroke-width="3.6"/>
+<circle cx="330" cy="289" r="6.1" fill="#fff" stroke="#b45025" stroke-width="3.6"/>
+<circle cx="468" cy="347" r="6.1" fill="#fff" stroke="#b45025" stroke-width="3.6"/>
+<circle cx="616" cy="316" r="7.7" fill="#b45025" stroke="#fff" stroke-width="2.2"/>
+<text x="33" y="419" text-anchor="middle" font-size="23" fill="#445972">7月</text>
+<text x="151" y="419" text-anchor="middle" font-size="23" fill="#445972">8月</text>
+<text x="258" y="419" text-anchor="middle" font-size="23" fill="#445972">9月</text>
+<text x="366" y="419" text-anchor="middle" font-size="23" fill="#445972">10月</text>
+<text x="453" y="419" text-anchor="middle" font-size="23" fill="#445972">11月</text>
+<text x="560" y="419" text-anchor="middle" font-size="23" fill="#445972">12月</text>
+</g></svg>

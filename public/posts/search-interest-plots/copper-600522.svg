@@ -1,0 +1,38 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="680" height="434" viewBox="0 0 680 434" role="img" aria-labelledby="title desc">
+<title id="title">铜价与中天科技的局部高点</title>
+<desc id="desc">2026 年 6 月 30 日至 12 月 25 日，123 个交易日。上方蓝线为搜索指数，下方棕线为收盘价。2 次重合，实心点为匹配峰，空心点为未匹配峰。</desc>
+<rect width="680" height="434" rx="11" fill="#fafbfc"/>
+<g font-family="system-ui, PingFang SC, Microsoft YaHei, sans-serif" font-variant-numeric="tabular-nums">
+<text x="26" y="37" fill="#155eaa" font-size="25" font-weight="650">铜价 · 搜索指数</text>
+<text x="654" y="37" text-anchor="end" font-size="22" fill="#4a5d71">58,408 – 434,615</text>
+<rect x="190" y="53" width="24" height="132" fill="#d4eae5"/>
+<rect x="466" y="53" width="24" height="132" fill="#d4eae5"/>
+<path d="M33 54v130M151 54v130M258 54v130M366 54v130M453 54v130M560 54v130M28 119h624" stroke="#d5e0e8" stroke-dasharray="5 5" fill="none"/>
+<path d="M28 185H652" stroke="#c6d1db" stroke-width="1.5"/>
+<polyline points="28,160 33,160 38,164 43,167 48,168 54,172 59,173 64,171 69,166 74,173 79,171 84,168 89,133 94,165 100,173 105,171 110,147 115,168 120,170 125,174 130,172 135,175 141,176 146,177 151,176 156,173 161,166 166,159 171,162 176,164 181,164 187,168 192,171 197,175 202,156 207,162 212,168 217,171 222,171 227,173 233,174 238,166 243,171 248,176 253,165 258,164 263,170 268,173 274,172 279,173 284,157 289,148 294,138 299,84 304,152 309,147 314,159 320,162 325,166 330,167 335,165 340,165 345,173 350,170 355,166 360,171 366,169 371,173 376,170 381,171 386,174 391,169 396,169 401,177 406,177 412,178 417,176 422,171 427,175 432,177 437,162 442,174 447,171 453,170 458,169 463,166 468,161 473,150 478,146 483,169 488,171 493,171 499,170 504,156 509,157 514,135 519,78 524,79 529,88 534,94 539,60 545,74 550,84 555,121 560,134 565,129 570,132 575,131 580,122 586,142 591,156 596,151 601,154 606,144 611,143 616,136 621,145 626,150 632,152 637,155 642,162 647,164 652,162" stroke="#155eaa" fill="none" stroke-linejoin="round" stroke-linecap="round" stroke-width="3.6"/>
+<circle cx="89" cy="133" r="6.1" fill="#fff" stroke="#155eaa" stroke-width="3.6"/>
+<circle cx="166" cy="159" r="6.1" fill="#fff" stroke="#155eaa" stroke-width="3.6"/>
+<circle cx="202" cy="156" r="7.7" fill="#155eaa" stroke="#fff" stroke-width="2.2"/>
+<circle cx="299" cy="84" r="6.1" fill="#fff" stroke="#155eaa" stroke-width="3.6"/>
+<circle cx="478" cy="146" r="7.7" fill="#155eaa" stroke="#fff" stroke-width="2.2"/>
+<circle cx="539" cy="60" r="6.1" fill="#fff" stroke="#155eaa" stroke-width="3.6"/>
+<text x="26" y="237" fill="#b45025" font-size="25" font-weight="650">中天科技 · 收盘价</text>
+<text x="654" y="237" text-anchor="end" font-size="22" fill="#4a5d71">20.16 – 60.68 元</text>
+<rect x="190" y="253" width="24" height="132" fill="#d4eae5"/>
+<rect x="466" y="253" width="24" height="132" fill="#d4eae5"/>
+<path d="M33 254v130M151 254v130M258 254v130M366 254v130M453 254v130M560 254v130M28 319h624" stroke="#d5e0e8" stroke-dasharray="5 5" fill="none"/>
+<path d="M28 385H652" stroke="#c6d1db" stroke-width="1.5"/>
+<polyline points="28,260 33,275 38,287 43,290 48,297 54,299 59,306 64,299 69,303 74,316 79,312 84,318 89,328 94,339 100,343 105,336 110,342 115,341 120,345 125,342 130,349 135,351 141,356 146,354 151,354 156,350 161,344 166,343 171,339 176,341 181,343 187,339 192,341 197,333 202,332 207,334 212,343 217,341 222,339 227,342 233,338 238,339 243,332 248,335 253,334 258,338 263,339 268,341 274,344 279,341 284,342 289,337 294,340 299,336 304,338 309,336 314,334 320,331 325,332 330,329 335,329 340,333 345,335 350,346 355,345 360,346 366,348 371,349 376,354 381,353 386,356 391,360 396,359 401,355 406,354 412,354 417,356 422,355 427,359 432,361 437,359 442,363 447,369 453,368 458,371 463,367 468,366 473,369 478,368 483,368 488,365 493,367 499,369 504,373 509,373 514,372 519,372 524,375 529,373 534,373 539,376 545,376 550,370 555,365 560,367 565,365 570,366 575,370 580,372 586,370 591,371 596,370 601,371 606,371 611,371 616,370 621,370 626,372 632,371 637,373 642,376 647,376 652,378" stroke="#b45025" fill="none" stroke-linejoin="round" stroke-linecap="round" stroke-width="3.6"/>
+<circle cx="202" cy="332" r="7.7" fill="#b45025" stroke="#fff" stroke-width="2.2"/>
+<circle cx="243" cy="332" r="6.1" fill="#fff" stroke="#b45025" stroke-width="3.6"/>
+<circle cx="330" cy="329" r="6.1" fill="#fff" stroke="#b45025" stroke-width="3.6"/>
+<circle cx="412" cy="354" r="6.1" fill="#fff" stroke="#b45025" stroke-width="3.6"/>
+<circle cx="488" cy="365" r="7.7" fill="#b45025" stroke="#fff" stroke-width="2.2"/>
+<circle cx="565" cy="365" r="6.1" fill="#fff" stroke="#b45025" stroke-width="3.6"/>
+<text x="33" y="419" text-anchor="middle" font-size="23" fill="#445972">7月</text>
+<text x="151" y="419" text-anchor="middle" font-size="23" fill="#445972">8月</text>
+<text x="258" y="419" text-anchor="middle" font-size="23" fill="#445972">9月</text>
+<text x="366" y="419" text-anchor="middle" font-size="23" fill="#445972">10月</text>
+<text x="453" y="419" text-anchor="middle" font-size="23" fill="#445972">11月</text>
+<text x="560" y="419" text-anchor="middle" font-size="23" fill="#445972">12月</text>
+</g></svg>
