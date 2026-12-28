@@ -1,5 +1,5 @@
 // 仅用于股价与搜索指数一文。若脚本不可用，文章里的原图链接仍能打开。
-import observations from './dates.js?v=sector-212';
+import observations from './dates.js?v=peaks-269';
 
 const charts = Array.from(document.querySelectorAll('.peak-grid a'));
 const entries = new Map();

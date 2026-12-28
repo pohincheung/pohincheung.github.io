@@ -59,13 +59,9 @@ html[data-theme="dark"] #peak-inspector{color:#e7f0fa;background:#1c2532}
 #peak-inspector h2{font-size:16px}
 #peak-inspector p,#peak-inspector table{font-size:12px}
 }
-
-.study-jump{border-block:1px solid #95a4b449;padding:.76rem 0;font-size:.9em;line-height:2.1}
-.study-jump a{display:inline-block}
-:where(#sector-update,#sector-peers,#signal-check){display:block;height:1px;scroll-margin-top:6rem}
+:where(#sector-update,#sector-peers,#signal-check,#retail-check,#pair-atlas,#agriculture-peaks,#peak-window){display:block;height:1px;scroll-margin-top:6rem}
 #board .peer-grid a{align-items:flex-start}
 #board .markdown-body:has(.search-plates) details.peak-group summary{line-height:1.75;cursor:pointer}
-@media(max-width:480px){.study-jump strong{display:block}.study-jump a{margin-right:.4rem}.study-jump{font-size:.84em}}
 </style>
 
 <div class="search-plates">
@@ -83,25 +79,23 @@ html[data-theme="dark"] #peak-inspector{color:#e7f0fa;background:#1c2532}
 </figure>
 </div>
 
-<p class="study-jump"><strong>扩展研究</strong>　<a href="#sector-update">新增 217 只股票的结果</a>　<a href="#sector-peers">电力、创新药与京东方</a>　<a href="#signal-check">每日提醒的覆盖率</a>　<a href="#retail-check">个人投资者的买卖</a></p>
-
 ## 一、问题的发现
 
-我最初把这三组图放在一起时，按高点重合的程度给它们排了个顺序。厄尔尼诺与中粮糖业、海南橡胶的关系看起来最紧，猴子与昭衍新药次之，招商银行与自己的搜索指数最弱。最直接的公司名称，反而排在了最后。
+把这三组图放在一起时，按高点重合的程度给它们排了个顺序。厄尔尼诺与中粮糖业、海南橡胶的关系看起来最紧，猴子与昭衍新药次之，招商银行与自己的搜索指数最弱。最直接的公司名称，反而排在了最后。
 
-重新核对第一张图时，我发现了一个会改变结果的细节。图上的光标停在 9 月 8 日，厄尔尼诺的搜索指数是 1,665,589。**这轮搜索的最高值其实出现在 9 月 4 日，达到 1,722,898。** 两家公司的最高收盘价都出现在 9 月 9 日。如果只容许相差两个交易日，选 8 日就能配上，选 4 日就配不上。
+重新核对第一张图时，我发现了一个会改变结果的细节。图上的光标停在 9 月 8 日，厄尔尼诺的搜索指数是 1,665,589。**这段时间里，搜索指数的最高值其实出现在 9 月 4 日，达到 1,722,898。** 两家公司的最高收盘价都出现在 9 月 9 日。如果只容许相差两个交易日，选 8 日就能配上，选 4 日就配不上。
 
 这让我把最初的问题拆成两层。一次消息引发的高关注期内，相关股票是否集中见顶？隔一段时间再出现一波搜索，仍然是这些股票在附近见顶吗？
 
 前一个问题可以从一张图开始。后一个问题需要把每一次没有对上的日期也列出来。
 
-第一轮我查了 52 个标的。后来又添了 217 只日线完整的股票，沿用相同的搜索词和筛选条件。**在新增样本里，同主题配对有 32.6% 通过初筛，背景组有 16.9%。** 两组之间有差距，不过要判断某一对究竟有多特别，还得看看那些没有明显业务联系的股票。半导体与泸州老窖就重合了 5 次，和第一轮最显眼的两只种业股一样多。
+我把 12 个搜索词分别与 269 个标的配对，在这半年里一共比较了 **3,228 对**。按高点重合次数、去掉最大峰后的表现和低点重合次数筛选，**同主题组有 33.2% 通过初筛，背景组为 16.7%**。最有意思的反例是半导体与泸州老窖。六个搜索峰竟有五个挨着这家白酒公司的股价高点，和厄尔尼诺与登海种业一样多。
 
 ## 二、研究假设
 
 投资者每天能分配给信息的时间有限。气候新闻可能先把注意力引向白糖、天然橡胶等商品，随后才有人去查相关的上市公司。个股名称还会出现在另一条路径上，股价先有显著变化，投资者再去搜索这家公司。两种路径都能让曲线看起来很像。
 
-我先写下三条可以用数据检验的假设，再对全部标的做同一轮筛选。
+我用三个假设来区分这些可能。
 
 1. **主题关联。** 如果搜索内容与某个产业有关，同主题股票的局部高点应当比其他股票更常出现在搜索峰附近。按最初的直觉，两组农业股配对应当强于招商银行与同名搜索。
 2. **重复性。** 如果关系能够重复，拿掉最大的那次搜索峰，余下的高点仍应多次重合。若搜索峰与股价低点也同样频繁地重合，搜索热度可能只和波动有关。
@@ -111,7 +105,7 @@ html[data-theme="dark"] #peak-inspector{color:#e7f0fa;background:#1c2532}
 
 ## 三、样本与日期对齐
 
-2026 年 12 月 28 日，我从[抖音指数](https://trendinsight.oceanengine.com/arithmetic-index)取得全国范围的关键词日表。首轮查询的 20 个词中，12 个有完整的 180 天记录，覆盖 6 月 30 日至 12 月 26 日，共 2,160 个观测值。其余 8 个词当次未收录，全部保留为缺失。这里使用平台的**搜索指数**，单位为指数点。综合指数、热榜排名和实际搜索人数各有不同的含义。
+2026 年 12 月 28 日，我从[抖音指数](https://trendinsight.oceanengine.com/arithmetic-index)取得全国范围的关键词日表。查询的 20 个词中，12 个有完整的 180 天记录，覆盖 6 月 30 日至 12 月 26 日，共 2,160 个观测值。其余 8 个词当次未收录，全部保留为缺失。这里使用平台的**搜索指数**，单位为指数点。综合指数、热榜排名和实际搜索人数各有不同的含义。
 
 | 主题 | 具备完整日表的搜索词 |
 |---|---|
@@ -120,23 +114,36 @@ html[data-theme="dark"] #peak-inspector{color:#e7f0fa;background:#1c2532}
 | 半导体 | 半导体、芯片股、中芯国际 |
 | 有色金属 | 有色、有色金属、铜价、紫金矿业 |
 
-首轮行情样本事先选定了 48 只 A 股和 4 只行业 ETF，合计 52 个标的。每个词都与全部标的配对，共得到 **624 对**，其中 128 对归入同主题，496 对用作跨主题对照。猴子只有截图，单独复核，不计入这 624 对。
+我从两条线索挑选股票。一条来自图中的公司、同行和行业 ETF，另一条来自[中证全指行业指数的分类](https://oss-ch.csindex.com.cn/static/html/csindex/public/uploads/indices/detail/files/zh_CN/20260817141755-932077_cn.pdf)和部分主题指数。94 份指数名单按代码去重后选出 241 家公司。与按业务关系挑选的标的、京东方 A 等观察对象合并去重后，共有 267 只 A 股和 4 只行业 ETF。
+
+[拉卡拉](https://static.cninfo.com.cn/finalpage/2026-10-17/1225609620.PDF)和[拓荆科技](https://www.sse.com.cn/disclosure/fund/announcement/c/new/2026-08-31/588170_20260831_ADJ2.pdf#page=36)在样本期内有停牌记录。我保留了两家公司在名单里的位置，未用前一天的价格补齐空缺。其余 **265 只股票和 4 只行业 ETF** 都有完整行情。每个搜索词对应 269 个标的。猴子只有截图，单独估读日期，未计入 3,228 对。
+
+每一对只归入一组。搜索词与标的属于同一产业主题的有 **217 对**。另有 **35 对**来自三个具体猜想，分别是厄尔尼诺与发电及空调企业、铜价与电网设备企业、芯片相关词与面板厂商。其余 **2,976 对**作为背景组，用来衡量同一段行情里其他组合的重合频率。背景组里仍可能存在产业联系。
+
+<details class="peak-group">
+<summary>四个主题的股票和行业 ETF</summary>
+
+- **银行（13 个）**　平安银行、宁波银行、浦发银行、招商银行、江苏银行、兴业银行、北京银行、农业银行、交通银行、工商银行、建设银行、中国银行、银行 ETF 华宝（512800）。
+- **厄尔尼诺与农业（23 个）**　藏格矿业、盐湖股份、新希望、亚钾国际、\*ST广糖、隆平高科、登海种业、正邦科技、海大集团、大北农、辉隆股份、牧原股份、温氏股份、生物股份、新农开发、华鲁恒升、扬农化工、新赛股份、北大荒、中粮糖业、梅花生物、海南橡胶、农业 ETF（159825）。
+- **半导体（18 个）**　通富微电、华天科技、北方华创、长川科技、长电科技、豪威集团、兆易创新、澜起科技、中微公司、安集科技、海光信息、盛美上海、华海清科、华峰测控、寒武纪、中科飞测、中芯国际、半导体 ETF（512480）。
+- **有色金属（17 个）**　铜陵有色、云铝股份、云南铜业、神火股份、山金国际、赣锋锂业、北方稀土、江西铜业、中金黄金、山东黄金、赤峰黄金、西部矿业、中国铝业、紫金矿业、华友钴业、洛阳钼业、有色金属 ETF（512400）。
+
+农业组同时包括种业、糖业、养殖、饲料和化肥公司。同主题只是分类依据，具体业务联系还要回到每次事件核实。
+
+</details>
 
 搜索数据每天都有，A 股在周末和节假日休市。我按[交易所休市安排](https://www.sse.com.cn/disclosure/announcement/general/c/c_20260915_10832273.shtml)整理出 123 个交易日，将休市期间的搜索归到下一个交易日。同一交易日对应多个自然日时，保留最大的搜索值以及它原本的日期。12 月 26 日是周六，下一交易日已经超出样本，价格比较截至 12 月 25 日。
 
-首轮使用 Yahoo Finance 的收盘价字段（Close）。扩大样本时，我发现其中两条价格序列包含拆分或转增调整，核对过程见第八节。四只 ETF 在 12 月 18 日和 21 日出现数据缺口，按相同代码核对并用腾讯行情补齐开、高、低、收，成交量仍留空。另抽取 12 只股票，逐日核对两处来源的 1,476 个收盘价，差异都在 0.0006 元以内。股价会受除权除息影响，行业 ETF 也只能近似反映公司的业务暴露。
+<details class="peak-group">
+<summary>选股依据、停牌记录与价格核对</summary>
 
-<details>
-<summary>展开查看 52 个标的及其分组</summary>
+每份名单只取沪深股票。先取 2026 年 12 月 25 日成分与 11 月 30 日权重表的交集，再按 11 月权重排序。一般取前三名。电力、电网设备、银行、农业、半导体、有色各取前 12 名，创新药产业取前 15 名。权重同分时按证券代码排序。这里的排名说明股票在相应指数中的位置。用年末名单回看此前的行情会有幸存者偏差。
 
-- 银行组有招商银行、工商银行、农业银行、建设银行、中国银行、江苏银行、兴业银行、平安银行和银行 ETF 华宝（512800）。
-- 农业相关组有中粮糖业、海南橡胶、\*ST广糖、新赛股份、新农开发、北大荒、隆平高科、登海种业、辉隆股份、华鲁恒升和农业 ETF（159825）。
-- 半导体组有中芯国际、北方华创、中微公司、兆易创新、长电科技、通富微电、华天科技、澜起科技、海光信息、豪威集团和半导体 ETF（512480）。
-- 有色金属组有紫金矿业、洛阳钼业、江西铜业、云南铜业、铜陵有色、西部矿业、神火股份、中国铝业、山东黄金、北方稀土和有色金属 ETF（512400）。
-- 医药组有昭衍新药、药明康德、康龙化成、泰格医药和美迪西。
-- 其他对照股为贵州茅台、宁德时代、比亚迪、长江电力和中远海控。
+按行业和业务联系选定的 48 只股票及 4 只 ETF，使用 Yahoo Finance 的收盘价字段（Close）。四只 ETF 在 12 月 18 日和 21 日出现数据缺口，我用腾讯行情核对相同代码，补齐开、高、低、收，成交量仍留空。另抽取 12 只股票，逐日核对两处来源的 1,476 个收盘价，差异都在 0.0006 元以内。
 
-分组依据是研究前设想的产业关联。医药组和其他对照股参与了 12 词的跨主题计算。这些标的按研究问题选取，样本对全市场的代表性有限。
+其余个股用腾讯未复权日线。抽取 13 只股票用 Yahoo Finance 日线逐日核对，包括两只停牌股。共同交易日的开、高、低、收差异都小于 0.0006 元。拉卡拉缺 7 个交易日，拓荆科技缺 9 个，两处来源一致。
+
+华鲁恒升在 7 月 10 日前的 8 个交易日，两处报价相差 1.3 倍，与[每股转增 0.30 股](https://static.cninfo.com.cn/finalpage/2026-07-04/1225408734.PDF)的比例一致。半导体 ETF 在 7 月 3 日前的两天相差 2 倍，对应[基金份额拆分](https://www.kysec.cn/uploadfile/2026/0701/1782885319259946.pdf)。我保留了上述价格序列，同时用腾讯行情统一复算。按个股收盘价统计的重合次数和初筛名单均相同，按相对行业价格计算时有两对的次数发生变化。 除权除息也会影响收盘价，行业 ETF 只能近似反映公司的业务。
 
 </details>
 
@@ -169,17 +176,19 @@ $$
 
 ### 4.3 预先设定的筛选条件
 
-同主题配对中，两条曲线各至少有 4 个峰，至少重合 3 次，去掉最大搜索峰且不补选后仍重合至少 2 次，同时与股价高点重合的次数多于低点，才进入观察名单。我还把允许的间隔改成 1 天、3 天，分别尝试选取 4 个和 8 个峰，检查结果对参数的依赖。
+三组使用相同的初筛条件。两条曲线各至少有 4 个峰，至少重合 3 次，去掉最大搜索峰且不补选后仍重合至少 2 次，同时与股价高点重合的次数多于低点，才计为通过初筛。我还把允许的间隔改成 1 天、3 天，分别尝试选取 4 个和 8 个峰，检查结果对参数的依赖。
 
 三张图在研究前就已经看过。预先固定规则可以减少逐只股票调整参数的空间，原始发现仍需要新日期来验证。
 
 ## 五、对三组原始观察的复核
 
+<span id="agriculture-peaks"></span>
+
 ### 5.1 厄尔尼诺与农业股
 
 将图 1 的光标移开，逐日数下去，可以看到两个相隔很近的搜索高点。9 月 8 日海南橡胶收于 7.87 元，次日升至 8.15 元。中粮糖业在 9 月 9 日收于 19.80 元。两只股票都在这天创下样本最高收盘价。
 
-从 9 月 4 日星期五开始算，7 日、8 日、9 日分别是第一、第二、第三个交易日。按原先的规则，**图里最醒目的那次重合，两只股票都没有配上**。整段样本内，中粮糖业重合 3 次，海南橡胶 1 次。把窗口放宽一天，两者分别变成 5 次和 2 次。
+从 9 月 4 日星期五开始算，7 日、8 日、9 日分别是第一、第二、第三个交易日。按前后两个交易日的规则，**图里最醒目的那次重合，两只股票都没有配上**。整段样本内，中粮糖业重合 3 次，海南橡胶 1 次。把窗口放宽一天，两者分别变成 5 次和 2 次。
 
 两张图都用同一条厄尔尼诺日线。上方蓝线是搜索指数，下方棕线是收盘价。实心圆标出配对成功的峰，空心圆标出未配上的峰。浅绿色区域是已重合的搜索峰前后各两个交易日。点击图表可以放大，逐次查看日期，也可用左右方向键切换配对。
 
@@ -188,7 +197,7 @@ $$
 <a href="/posts/search-interest-plots/el-nino-601118.svg" target="_blank" rel="noopener"><img src="/posts/search-interest-plots/el-nino-601118.svg" width="680" height="434" loading="lazy" alt=""/><span>厄尔尼诺 × 海南橡胶</span><b>1/6</b></a>
 </div>
 
-这也暴露了单日选峰的代价。一条消息持续发酵几天，最高的那一天会挤掉附近的另一个高点。我在初筛之后补做了一项按高热时段计算的检查。
+单日选峰容易漏掉持续几天的高热期。9 月 4 日的搜索值更高，9 月 8 日却更靠近收盘峰。为了看看这个差别有多大，我还按整段高热期做了一次对照。
 
 我把每个词对齐后的 123 个值从低到高排列，选取达到或超过第 95 百分位的日期。相邻入选日间隔不超过 3 个交易日时合成一波。只用真正入选的高热日和收盘峰配对，仍限前后 2 个交易日，每波和每个价格峰都只能用一次。
 
@@ -201,7 +210,7 @@ $$
 
 按交易日对齐后的 4 波高热期中，中粮糖业重合 **4 波**，海南橡胶重合 **2 波**。其中 7 月那次，中粮糖业先见顶。10 月 12 日对应的搜索实际发生在 10 月 10 日星期六。按整波计算时，可选择的日期更多，4/4 和单日法的 3/6 不能直接比较。
 
-还有一个细节改变了我对这张图的理解。只看 9 月 8 日与 9 日，农业相关组的 10 只股票里有 **8 只**在这两天达到样本最高收盘价。其余 38 只股票只有 1 只，ETF 均未计入。这两个日期来自最初的图片，比例只描述这次事件。
+再把视线从两家公司移到整个农业组。9 月 8 日和 9 日这两天，农业组 22 只股票中有 **12 只**达到半年最高收盘价。其余 243 只股票里有 **6 只**。这里排除了四只 ETF。这两个日期来自图 1，比例只描述这次事件。
 
 [9 月 8 日的市场报道](https://finance.sina.cn/2026-09-08/detail-inirauhw9280806.d.html?wm=3049_0015)已经把厄尔尼诺、白糖和农业股行情放在一起讨论。[中粮糖业 9 月 15 日的公告](https://static.cninfo.com.cn/finalpage/2026-09-15/1225562729.PDF)记录了随后三个交易日的异常波动。这一周的行情很可能带有行业共同因素。只选糖和橡胶两张图，容易高估这两家公司的特殊性。
 
@@ -229,7 +238,7 @@ $$
 | 康龙化成 | 0/3 | 1/3 |
 | 药明康德 | 0/3 | 0/3 |
 
-泰格医药在第一种口径下还多对上了一次。现有三波观察无法把猴子的搜索热度特别归到昭衍新药，也不足以计算完整日线的相关系数。下一轮需要分别保留猴子、实验猴、食蟹猴、实验猴价格的日表，以及平台未收录的记录。
+泰格医药在第一种口径下还多对上了一次。现有三波观察无法把猴子的搜索热度特别归到昭衍新药，也不足以计算完整日线的相关系数。进一步核实需要分别取得猴子、实验猴、食蟹猴、实验猴价格的日表，以及平台未收录的记录。
 
 ### 5.3 招商银行与同名搜索
 
@@ -239,11 +248,59 @@ $$
 
 图中还有两个容易误读的位置。10 月 7 日的搜索峰处在国庆休市期间。12 月 25 日的最高收盘恰好落在样本末端，后面缺少确认局部峰所需要的交易日。12 月 26 日又是周六，不能把当天的搜索值拿来和前一天收盘价直接配对。
 
-## 六、扩大到 624 组配对
+<span id="sector-update"></span>
 
-### 6.1 重合次数与先后顺序
+## 六、同主题配对与背景组的比较
 
-128 个同主题组合中有 **43 对**通过初筛，其中 12 对至少重合 4 次。下面选取 11 组，包括原图中有完整日表的组合。表中“先后顺序”的三个数字依次为**搜索先见峰、同日、股价先见峰**的次数。最后一列是对齐后的搜索指数与收盘价的皮尔逊相关系数。
+### 6.1 不同行业的重合频率
+
+如果产业联系有助于解释重合，同主题组的表现应该优于背景组。为此，我对每一对都统计了高点重合次数。一次都没有重合的配对也计入平均数。
+
+| 分组 | 通过初筛 / 总数 | 通过率 | 平均重合次数 |
+|---|---:|---:|---:|
+| 同主题 | 72 / 217 | 33.2% | 2.06 |
+| 跨行业假设 | 3 / 35 | 8.6% | 1.66 |
+| 背景组 | 498 / 2,976 | 16.7% | 1.64 |
+
+同主题组平均比背景组多重合 **0.42 次**。这个差异主要来自农业和有色金属。半导体却恰好相反，搜索峰与本行业标的的高点重合得更少。下表按搜索词所属行业分组，35 对跨行业假设留到第九节单独检验。
+
+| 搜索词主题 | 同主题过筛 | 同主题 | 背景组 | 次数差 |
+|---|---:|---:|---:|---:|
+| 厄尔尼诺与农业 | 32 / 69 | 2.48 | 1.74 | +0.74 |
+| 有色金属 | 27 / 68 | 2.40 | 1.65 | +0.75 |
+| 银行 | 6 / 26 | 1.69 | 1.29 | +0.40 |
+| 半导体 | 7 / 54 | 1.28 | 1.76 | −0.48 |
+| 合计 | 72 / 217 | 2.06 | 1.64 | +0.42 |
+
+后三列是每对平均重合的次数及两组之差。合计按各组的实际配对数加权，差值在四舍五入前计算。把收盘高点换成低点，同主题组平均重合 1.26 次，背景组为 1.48 次。
+
+同一个行业，换个说法，结果也会变。把两个词分别与有色板块的 17 个标的配对，“有色”平均重合 **3.18 次**，“有色金属”只有 **2.06 次**。这两个词的含义接近，合并它们的日线却会丢掉这种差别。
+
+选股也会影响结果。看过开头三组图以后，我自然会想到糖业、橡胶和银行股。把按业务联系选取的 48 只股票和 4 只 ETF 全部剔除后，同主题组的通过率为 32.6%（29/89），背景组为 16.9%（419/2,481）。两组的差距仍在。这项检查只能检验选股的影响，两组共用同一段行情。
+
+### 6.2 九月行情对结果的影响
+
+农业股在 9 月集中见顶，很可能让一条新闻在统计中被算了许多次。我依次剔除 7 月至 12 月中某一个月的重合。只要原始搜索日或收盘峰有一端落在该月，就从计数中扣除。峰的位置和配对总数都保持不变。
+
+**剔除 9 月，农业组与背景组的差值从 0.74 次缩小到 0.36 次。** 同样的处理对有色金属影响很小，差值从 0.75 次变为 0.70 次。两组在全期的平均差距很接近，对单月行情的依赖却大不相同。
+
+把四个主题放在一起，剔除 9 月后，同主题和背景组分别平均重合 1.69 次和 1.36 次，未舍入的均值相差约 0.32 次。逐月剔除的六次检查里，总体差值介于 0.26 与 0.49 次之间，半导体组的差值始终为负。
+
+### 6.3 多重比较与证据强度
+
+12 个词各有 6 个搜索峰，合起来只覆盖 49 个不同的交易日。通过初筛的 72 对同主题配对共有 240 次重合，这些重合对应的搜索峰只落在 43 个对齐交易日上。多只股票对上同一天的搜索峰，只能提供有限的独立信息。
+
+我把全部搜索峰一起平移，保留各词之间的时间关系，股票的日期保持不动。每次平移后，都重算同主题组与背景组的平均重合次数差。123 个位置中，有 **2 个**位置的差值达到或超过实际值，其中一个就是原位置。剔除同名配对、行业 ETF 和风险警示股票后，实际差值仍约为 0.40 次。
+
+具体到一家公司，问题就变成了从 3,228 对里挑出一对。每一对都按第四节的距离加权分数做平移检验，再对全部结果做 Benjamini–Hochberg 多重比较校正。最小的调整后 $p$ 值为 **0.838**，没有一对达到 0.05 的阈值。
+
+平移检验假设不同时间位置大致可以互换，季节性和市场状态变化会削弱这一假设。123 个位置也限制了能分辨的最小概率。现有数据支持继续研究主题差异，单个配对的稳定性仍待验证。
+
+## 七、高点的先后顺序与行业影响
+
+### 7.1 搜索峰与收盘峰的时间差
+
+同样重合五次，搜索早两天和股价早两天，含义完全不同。我从四个主题中选出 17 对作比较，包括图 1 和图 3 的三组观察。表中“先后顺序”的三个数字依次表示**搜索先见峰、同日、股价先见峰**的次数。最后一列是对齐后的搜索指数与收盘价的皮尔逊相关系数。
 
 <div class="search-results">
 
@@ -251,15 +308,21 @@ $$
 |---|---|---:|:---:|---:|
 | 厄尔尼诺 | 登海种业 <small>002041</small> | 5/6 | 4 / 1 / 0 | 0.49 |
 | 厄尔尼诺 | 隆平高科 <small>000998</small> | 5/6 | 2 / 2 / 1 | 0.56 |
-| 有色 | 西部矿业 <small>601168</small> | 4/6 | 1 / 2 / 1 | 0.64 |
-| 有色 | 中国铝业 <small>601600</small> | 5/6 | 2 / 2 / 1 | 0.65 |
-| 有色 | 神火股份 <small>000933</small> | 4/6 | 2 / 1 / 1 | 0.41 |
-| 半导体 | 中微公司 <small>688012</small> | 4/6 | 1 / 2 / 1 | 0.67 |
-| 中粮糖业 | 辉隆股份 <small>002556</small> | 4/6 | 2 / 0 / 2 | 0.54 |
-| 铜价 | 江西铜业 <small>600362</small> | 4/6 | 1 / 0 / 3 | −0.48 |
+| 厄尔尼诺 | 大北农 <small>002385</small> | 5/6 | 4 / 0 / 1 | 0.57 |
 | 厄尔尼诺 | 中粮糖业 <small>600737</small> | 3/6 | 2 / 0 / 1 | 0.55 |
 | 厄尔尼诺 | 海南橡胶 <small>601118</small> | 1/6 | 1 / 0 / 0 | 0.48 |
+| 中粮糖业 | 新希望 <small>000876</small> | 4/6 | 2 / 1 / 1 | 0.66 |
+| 中粮糖业 | 辉隆股份 <small>002556</small> | 4/6 | 2 / 0 / 2 | 0.54 |
+| 海南橡胶 | 牧原股份 <small>002714</small> | 4/6 | 0 / 2 / 2 | 0.09 |
+| 有色 | 云铝股份 <small>000807</small> | 5/6 | 2 / 2 / 1 | 0.50 |
+| 有色 | 中国铝业 <small>601600</small> | 5/6 | 2 / 2 / 1 | 0.65 |
+| 有色 | 西部矿业 <small>601168</small> | 4/6 | 1 / 2 / 1 | 0.64 |
+| 有色 | 神火股份 <small>000933</small> | 4/6 | 2 / 1 / 1 | 0.41 |
+| 有色 | 中金黄金 <small>600489</small> | 4/6 | 1 / 2 / 1 | 0.58 |
+| 铜价 | 江西铜业 <small>600362</small> | 4/6 | 1 / 0 / 3 | −0.48 |
+| 银行股 | 宁波银行 <small>002142</small> | 4/6 | 1 / 1 / 2 | −0.25 |
 | 招商银行 | 招商银行 <small>600036</small> | 3/6 | 0 / 1 / 2 | 0.24 |
+| 半导体 | 中微公司 <small>688012</small> | 4/6 | 1 / 2 / 1 | 0.67 |
 
 </div>
 
@@ -276,7 +339,7 @@ $$
 
 隆平高科同样重合了 5 次，却有 1 次股价先见顶、2 次同日。两家种业公司共同对上了 8 月 5 日、9 月 4 日、10 月 9 日和 11 月 4 日这四个搜索峰。观察两只股票有助于看清行业的共同反应，独立发生的气候事件并没有因此翻倍。
 
-### 6.2 最大搜索峰、价格低点与行业对照
+### 7.2 最大搜索峰、价格低点与行业对照
 
 沿用上表中的搜索词，依次做三次检查。第一个检验拿掉最大的搜索峰，不补选新的峰。第二个检验统计搜索高峰附近出现了几次股价低点。最后一列在股价与行业 ETF 的比值上重新找高点，因此可能配到不同的日期。
 
@@ -284,212 +347,31 @@ $$
 |---|---:|---:|---:|
 | 登海种业 | 4/5 | 1 | 4 |
 | 隆平高科 | 4/5 | 0 | 3 |
-| 西部矿业 | 3/5 | 0 | 3 |
-| 中国铝业 | 4/5 | 1 | 0 |
-| 神火股份 | 3/5 | 0 | 1 |
-| 中微公司 | 3/5 | 2 | 2 |
-| 辉隆股份 | 3/5 | 2 | 3 |
-| 江西铜业 | 4/5 | 3 | 3 |
+| 大北农 | 4/5 | 2 | 3 |
 | 中粮糖业 | 3/5 | 0 | 3 |
 | 海南橡胶 | 1/5 | 0 | 1 |
+| 新希望 | 3/5 | 1 | 3 |
+| 辉隆股份 | 3/5 | 2 | 3 |
+| 牧原股份 | 3/5 | 1 | 1 |
+| 云铝股份 | 4/5 | 0 | 2 |
+| 中国铝业 | 4/5 | 1 | 0 |
+| 西部矿业 | 3/5 | 0 | 3 |
+| 神火股份 | 3/5 | 0 | 1 |
+| 中金黄金 | 3/5 | 0 | 1 |
+| 江西铜业 | 4/5 | 3 | 3 |
+| 宁波银行 | 4/5 | 1 | 1 |
 | 招商银行 | 3/5 | 2 | 0 |
+| 中微公司 | 3/5 | 2 | 2 |
 
-**有色与中国铝业、西部矿业。** 两组水平相关系数分别为 0.65 和 0.64。中国铝业按原价重合 5 次，改用相对行业价格后降到 0 次。西部矿业按原价重合 4 次，相对行业仍有 3 次。再看搜索指数与股价各自对数变化的斯皮尔曼秩相关，两者分别只有 −0.07 和 −0.11。半年走势相似、每天同向变化、在相近日期见顶，是三种不同的观察。
+**有色与中国铝业、西部矿业。** 两组水平相关系数分别为 0.65 和 0.64。中国铝业按收盘价重合 5 次，改用相对行业价格后降到 0 次。西部矿业按收盘价重合 4 次，相对行业仍有 3 次。再看搜索指数与股价各自对数变化的斯皮尔曼秩相关，两者分别只有 −0.07 和 −0.11。半年走势相似、每天同向变化、在相近日期见顶，是三种不同的观察。
 
 **铜价与江西铜业。** 整体相关系数为 −0.48，局部高点仍重合 4 次。这个例子最能说明为什么值得单独研究高点。它也提醒我补上另一半比较，搜索峰还对上了 3 次股价低点。四次高点中有三次股价更早见顶。仅凭重合次数，很容易把市场波动吸引来的关注误读成方向明确的关系。
 
-### 6.3 选峰规则的影响
+**同一家公司的两种搜索词。** 云铝股份与有色重合 5 次，与紫金矿业重合 4 次。用云铝股份相对有色金属 ETF 的价格找峰后，前者只剩 2 次，后者还有 3 次。搜索行业名称和搜索同行公司，可能对应着不同的关注路径。
 
-把窗口从前后 2 个交易日收紧到 1 个，登海种业的重合次数从 5 降到 3，中粮糖业从 3 降到 0，西部矿业仍为 4。另一次检查直接去掉所有休市日的搜索值，登海种业仍有 5 次。不同配对对时间误差的敏感程度差别很大。
+<span id="peak-window"></span>
 
-<details>
-<summary>展开比较 11 组配对在不同规则下的重合次数</summary>
-
-前三列均选至多 6 个峰，分别改变允许的日期差。后两列维持前后 2 个交易日，同时调整两条曲线可选的峰数上限。表内均为次数。
-
-| 股票 | ±1 日 | ±2 日 | ±3 日 | 取 4 峰 | 取 8 峰 |
-|---|---:|---:|---:|---:|---:|
-| 登海种业 | 3 | 5 | 5 | 2 | 5 |
-| 隆平高科 | 2 | 5 | 5 | 3 | 6 |
-| 西部矿业 | 4 | 4 | 4 | 2 | 5 |
-| 中国铝业 | 5 | 5 | 5 | 2 | 6 |
-| 神火股份 | 4 | 4 | 4 | 2 | 4 |
-| 中微公司 | 3 | 4 | 4 | 2 | 5 |
-| 辉隆股份 | 4 | 4 | 5 | 1 | 5 |
-| 江西铜业 | 2 | 4 | 4 | 3 | 4 |
-| 中粮糖业 | 0 | 3 | 5 | 2 | 4 |
-| 海南橡胶 | 1 | 1 | 2 | 1 | 3 |
-| 招商银行 | 2 | 3 | 4 | 1 | 5 |
-
-</details>
-
-### 6.4 局部高点对照图
-
-下面列出首轮通过初筛的全部 43 组配对，共有 144 次峰值重合。同一个搜索峰可以在多只股票上出现，因此这里的次数包含同一事件在不同股票上的重复观察。每张图使用相同的 123 个交易日，两个纵轴分别按各自的最小值和最大值线性缩放，取值范围列在右上角。横向可以对照日期，纵向高度只在同一条曲线内有意义。
-
-**重合 4 次或 5 次的 12 组。** 可以先看两只种业股，再把有色对应的几家公司放在一起比较。实心圆代表重合，空心圆保留未重合的高点。点击任一图可查看六次搜索峰的逐次记录。
-
-<div class="peak-grid">
-<a href="/posts/search-interest-plots/el-nino-002041.svg" target="_blank" rel="noopener"><img src="/posts/search-interest-plots/el-nino-002041.svg" width="680" height="434" loading="lazy" alt=""/><span>厄尔尼诺 × 登海种业</span><b>5/6</b></a>
-<a href="/posts/search-interest-plots/el-nino-000998.svg" target="_blank" rel="noopener"><img src="/posts/search-interest-plots/el-nino-000998.svg" width="680" height="434" loading="lazy" alt=""/><span>厄尔尼诺 × 隆平高科</span><b>5/6</b></a>
-<a href="/posts/search-interest-plots/metals-601600.svg" target="_blank" rel="noopener"><img src="/posts/search-interest-plots/metals-601600.svg" width="680" height="434" loading="lazy" alt=""/><span>有色 × 中国铝业</span><b>5/6</b></a>
-<a href="/posts/search-interest-plots/rubber-159825.svg" target="_blank" rel="noopener"><img src="/posts/search-interest-plots/rubber-159825.svg" width="680" height="434" loading="lazy" alt=""/><span>海南橡胶 × 农业ETF</span><b>4/6</b></a>
-<a href="/posts/search-interest-plots/sugar-002556.svg" target="_blank" rel="noopener"><img src="/posts/search-interest-plots/sugar-002556.svg" width="680" height="434" loading="lazy" alt=""/><span>中粮糖业 × 辉隆股份</span><b>4/6</b></a>
-<a href="/posts/search-interest-plots/metals-601168.svg" target="_blank" rel="noopener"><img src="/posts/search-interest-plots/metals-601168.svg" width="680" height="434" loading="lazy" alt=""/><span>有色 × 西部矿业</span><b>4/6</b></a>
-<a href="/posts/search-interest-plots/metals-000933.svg" target="_blank" rel="noopener"><img src="/posts/search-interest-plots/metals-000933.svg" width="680" height="434" loading="lazy" alt=""/><span>有色 × 神火股份</span><b>4/6</b></a>
-<a href="/posts/search-interest-plots/metals-601899.svg" target="_blank" rel="noopener"><img src="/posts/search-interest-plots/metals-601899.svg" width="680" height="434" loading="lazy" alt=""/><span>有色 × 紫金矿业</span><b>4/6</b></a>
-<a href="/posts/search-interest-plots/copper-600362.svg" target="_blank" rel="noopener"><img src="/posts/search-interest-plots/copper-600362.svg" width="680" height="434" loading="lazy" alt=""/><span>铜价 × 江西铜业</span><b>4/6</b></a>
-<a href="/posts/search-interest-plots/copper-000878.svg" target="_blank" rel="noopener"><img src="/posts/search-interest-plots/copper-000878.svg" width="680" height="434" loading="lazy" alt=""/><span>铜价 × 云南铜业</span><b>4/6</b></a>
-<a href="/posts/search-interest-plots/copper-000933.svg" target="_blank" rel="noopener"><img src="/posts/search-interest-plots/copper-000933.svg" width="680" height="434" loading="lazy" alt=""/><span>铜价 × 神火股份</span><b>4/6</b></a>
-<a href="/posts/search-interest-plots/chips-688012.svg" target="_blank" rel="noopener"><img src="/posts/search-interest-plots/chips-688012.svg" width="680" height="434" loading="lazy" alt=""/><span>半导体 × 中微公司</span><b>4/6</b></a>
-</div>
-
-**重合 3 次的 31 组。** 展开下方行业即可查看。部分搜索词本身是公司名称，上方始终是这个名称的搜索指数，下方才是与它配对的证券价格。
-
-<details class="peak-group">
-<summary>厄尔尼诺与农业 · 12 组</summary>
-<div class="peak-grid">
-<a href="/posts/search-interest-plots/el-nino-002556.svg" target="_blank" rel="noopener"><img src="/posts/search-interest-plots/el-nino-002556.svg" width="680" height="434" loading="lazy" alt=""/><span>厄尔尼诺 × 辉隆股份</span><b>3/6</b></a>
-<a href="/posts/search-interest-plots/el-nino-600598.svg" target="_blank" rel="noopener"><img src="/posts/search-interest-plots/el-nino-600598.svg" width="680" height="434" loading="lazy" alt=""/><span>厄尔尼诺 × 北大荒</span><b>3/6</b></a>
-<a href="/posts/search-interest-plots/el-nino-600737.svg" target="_blank" rel="noopener"><img src="/posts/search-interest-plots/el-nino-600737.svg" width="680" height="434" loading="lazy" alt=""/><span>厄尔尼诺 × 中粮糖业</span><b>3/6</b></a>
-<a href="/posts/search-interest-plots/rubber-002041.svg" target="_blank" rel="noopener"><img src="/posts/search-interest-plots/rubber-002041.svg" width="680" height="434" loading="lazy" alt=""/><span>海南橡胶 × 登海种业</span><b>3/6</b></a>
-<a href="/posts/search-interest-plots/rubber-002556.svg" target="_blank" rel="noopener"><img src="/posts/search-interest-plots/rubber-002556.svg" width="680" height="434" loading="lazy" alt=""/><span>海南橡胶 × 辉隆股份</span><b>3/6</b></a>
-<a href="/posts/search-interest-plots/rubber-000998.svg" target="_blank" rel="noopener"><img src="/posts/search-interest-plots/rubber-000998.svg" width="680" height="434" loading="lazy" alt=""/><span>海南橡胶 × 隆平高科</span><b>3/6</b></a>
-<a href="/posts/search-interest-plots/rubber-000911.svg" target="_blank" rel="noopener"><img src="/posts/search-interest-plots/rubber-000911.svg" width="680" height="434" loading="lazy" alt=""/><span>海南橡胶 × *ST广糖</span><b>3/6</b></a>
-<a href="/posts/search-interest-plots/rubber-601118.svg" target="_blank" rel="noopener"><img src="/posts/search-interest-plots/rubber-601118.svg" width="680" height="434" loading="lazy" alt=""/><span>海南橡胶 × 海南橡胶</span><b>3/6</b></a>
-<a href="/posts/search-interest-plots/rubber-600737.svg" target="_blank" rel="noopener"><img src="/posts/search-interest-plots/rubber-600737.svg" width="680" height="434" loading="lazy" alt=""/><span>海南橡胶 × 中粮糖业</span><b>3/6</b></a>
-<a href="/posts/search-interest-plots/sugar-000998.svg" target="_blank" rel="noopener"><img src="/posts/search-interest-plots/sugar-000998.svg" width="680" height="434" loading="lazy" alt=""/><span>中粮糖业 × 隆平高科</span><b>3/6</b></a>
-<a href="/posts/search-interest-plots/sugar-600540.svg" target="_blank" rel="noopener"><img src="/posts/search-interest-plots/sugar-600540.svg" width="680" height="434" loading="lazy" alt=""/><span>中粮糖业 × 新赛股份</span><b>3/6</b></a>
-<a href="/posts/search-interest-plots/sugar-600598.svg" target="_blank" rel="noopener"><img src="/posts/search-interest-plots/sugar-600598.svg" width="680" height="434" loading="lazy" alt=""/><span>中粮糖业 × 北大荒</span><b>3/6</b></a>
-</div>
-</details>
-
-<details class="peak-group">
-<summary>有色金属 · 11 组</summary>
-<div class="peak-grid">
-<a href="/posts/search-interest-plots/metals-603993.svg" target="_blank" rel="noopener"><img src="/posts/search-interest-plots/metals-603993.svg" width="680" height="434" loading="lazy" alt=""/><span>有色 × 洛阳钼业</span><b>3/6</b></a>
-<a href="/posts/search-interest-plots/metals-000878.svg" target="_blank" rel="noopener"><img src="/posts/search-interest-plots/metals-000878.svg" width="680" height="434" loading="lazy" alt=""/><span>有色 × 云南铜业</span><b>3/6</b></a>
-<a href="/posts/search-interest-plots/metals-600362.svg" target="_blank" rel="noopener"><img src="/posts/search-interest-plots/metals-600362.svg" width="680" height="434" loading="lazy" alt=""/><span>有色 × 江西铜业</span><b>3/6</b></a>
-<a href="/posts/search-interest-plots/metals-600111.svg" target="_blank" rel="noopener"><img src="/posts/search-interest-plots/metals-600111.svg" width="680" height="434" loading="lazy" alt=""/><span>有色 × 北方稀土</span><b>3/6</b></a>
-<a href="/posts/search-interest-plots/metals-600547.svg" target="_blank" rel="noopener"><img src="/posts/search-interest-plots/metals-600547.svg" width="680" height="434" loading="lazy" alt=""/><span>有色 × 山东黄金</span><b>3/6</b></a>
-<a href="/posts/search-interest-plots/nonferrous-512400.svg" target="_blank" rel="noopener"><img src="/posts/search-interest-plots/nonferrous-512400.svg" width="680" height="434" loading="lazy" alt=""/><span>有色金属 × 有色金属ETF</span><b>3/6</b></a>
-<a href="/posts/search-interest-plots/nonferrous-600111.svg" target="_blank" rel="noopener"><img src="/posts/search-interest-plots/nonferrous-600111.svg" width="680" height="434" loading="lazy" alt=""/><span>有色金属 × 北方稀土</span><b>3/6</b></a>
-<a href="/posts/search-interest-plots/copper-603993.svg" target="_blank" rel="noopener"><img src="/posts/search-interest-plots/copper-603993.svg" width="680" height="434" loading="lazy" alt=""/><span>铜价 × 洛阳钼业</span><b>3/6</b></a>
-<a href="/posts/search-interest-plots/copper-601899.svg" target="_blank" rel="noopener"><img src="/posts/search-interest-plots/copper-601899.svg" width="680" height="434" loading="lazy" alt=""/><span>铜价 × 紫金矿业</span><b>3/6</b></a>
-<a href="/posts/search-interest-plots/zijin-601168.svg" target="_blank" rel="noopener"><img src="/posts/search-interest-plots/zijin-601168.svg" width="680" height="434" loading="lazy" alt=""/><span>紫金矿业 × 西部矿业</span><b>3/6</b></a>
-<a href="/posts/search-interest-plots/zijin-601600.svg" target="_blank" rel="noopener"><img src="/posts/search-interest-plots/zijin-601600.svg" width="680" height="434" loading="lazy" alt=""/><span>紫金矿业 × 中国铝业</span><b>3/6</b></a>
-</div>
-</details>
-
-<details class="peak-group">
-<summary>银行 · 4 组</summary>
-<div class="peak-grid">
-<a href="/posts/search-interest-plots/cmb-000001.svg" target="_blank" rel="noopener"><img src="/posts/search-interest-plots/cmb-000001.svg" width="680" height="434" loading="lazy" alt=""/><span>招商银行 × 平安银行</span><b>3/6</b></a>
-<a href="/posts/search-interest-plots/cmb-512800.svg" target="_blank" rel="noopener"><img src="/posts/search-interest-plots/cmb-512800.svg" width="680" height="434" loading="lazy" alt=""/><span>招商银行 × 银行ETF华宝</span><b>3/6</b></a>
-<a href="/posts/search-interest-plots/cmb-600036.svg" target="_blank" rel="noopener"><img src="/posts/search-interest-plots/cmb-600036.svg" width="680" height="434" loading="lazy" alt=""/><span>招商银行 × 招商银行</span><b>3/6</b></a>
-<a href="/posts/search-interest-plots/banks-000001.svg" target="_blank" rel="noopener"><img src="/posts/search-interest-plots/banks-000001.svg" width="680" height="434" loading="lazy" alt=""/><span>银行股 × 平安银行</span><b>3/6</b></a>
-</div>
-</details>
-
-<details class="peak-group">
-<summary>半导体 · 4 组</summary>
-<div class="peak-grid">
-<a href="/posts/search-interest-plots/chips-600584.svg" target="_blank" rel="noopener"><img src="/posts/search-interest-plots/chips-600584.svg" width="680" height="434" loading="lazy" alt=""/><span>半导体 × 长电科技</span><b>3/6</b></a>
-<a href="/posts/search-interest-plots/smic-688008.svg" target="_blank" rel="noopener"><img src="/posts/search-interest-plots/smic-688008.svg" width="680" height="434" loading="lazy" alt=""/><span>中芯国际 × 澜起科技</span><b>3/6</b></a>
-<a href="/posts/search-interest-plots/smic-512480.svg" target="_blank" rel="noopener"><img src="/posts/search-interest-plots/smic-512480.svg" width="680" height="434" loading="lazy" alt=""/><span>中芯国际 × 半导体ETF</span><b>3/6</b></a>
-<a href="/posts/search-interest-plots/smic-600584.svg" target="_blank" rel="noopener"><img src="/posts/search-interest-plots/smic-600584.svg" width="680" height="434" loading="lazy" alt=""/><span>中芯国际 × 长电科技</span><b>3/6</b></a>
-</div>
-</details>
-
-## 七、同主题与跨主题的比较
-
-跨行业也能找到看起来很漂亮的例子。海南橡胶的搜索峰与中国铝业的收盘峰就对上了 5 次。496 个跨主题组合中，有 11 对至少重合 4 次。若只展示得分最高的几对，读者很难判断这样的巧合有多常见。
-
-<details class="peak-group">
-<summary>跨主题对照 · 也重合了 4 次或 5 次 · 11 组</summary>
-<div class="peak-grid">
-<a href="/posts/search-interest-plots/rubber-601600.svg" target="_blank" rel="noopener"><img src="/posts/search-interest-plots/rubber-601600.svg" width="680" height="434" loading="lazy" alt=""/><span>海南橡胶 × 中国铝业</span><b>5/6</b></a>
-<a href="/posts/search-interest-plots/rubber-000933.svg" target="_blank" rel="noopener"><img src="/posts/search-interest-plots/rubber-000933.svg" width="680" height="434" loading="lazy" alt=""/><span>海南橡胶 × 神火股份</span><b>4/6</b></a>
-<a href="/posts/search-interest-plots/rubber-601168.svg" target="_blank" rel="noopener"><img src="/posts/search-interest-plots/rubber-601168.svg" width="680" height="434" loading="lazy" alt=""/><span>海南橡胶 × 西部矿业</span><b>4/6</b></a>
-<a href="/posts/search-interest-plots/rubber-601899.svg" target="_blank" rel="noopener"><img src="/posts/search-interest-plots/rubber-601899.svg" width="680" height="434" loading="lazy" alt=""/><span>海南橡胶 × 紫金矿业</span><b>4/6</b></a>
-<a href="/posts/search-interest-plots/nonferrous-600584.svg" target="_blank" rel="noopener"><img src="/posts/search-interest-plots/nonferrous-600584.svg" width="680" height="434" loading="lazy" alt=""/><span>有色金属 × 长电科技</span><b>4/6</b></a>
-<a href="/posts/search-interest-plots/copper-600359.svg" target="_blank" rel="noopener"><img src="/posts/search-interest-plots/copper-600359.svg" width="680" height="434" loading="lazy" alt=""/><span>铜价 × 新农开发</span><b>4/6</b></a>
-<a href="/posts/search-interest-plots/copper-600540.svg" target="_blank" rel="noopener"><img src="/posts/search-interest-plots/copper-600540.svg" width="680" height="434" loading="lazy" alt=""/><span>铜价 × 新赛股份</span><b>4/6</b></a>
-<a href="/posts/search-interest-plots/zijin-601118.svg" target="_blank" rel="noopener"><img src="/posts/search-interest-plots/zijin-601118.svg" width="680" height="434" loading="lazy" alt=""/><span>紫金矿业 × 海南橡胶</span><b>4/6</b></a>
-<a href="/posts/search-interest-plots/chip-stocks-000998.svg" target="_blank" rel="noopener"><img src="/posts/search-interest-plots/chip-stocks-000998.svg" width="680" height="434" loading="lazy" alt=""/><span>芯片股 × 隆平高科</span><b>4/6</b></a>
-<a href="/posts/search-interest-plots/chip-stocks-002594.svg" target="_blank" rel="noopener"><img src="/posts/search-interest-plots/chip-stocks-002594.svg" width="680" height="434" loading="lazy" alt=""/><span>芯片股 × 比亚迪</span><b>4/6</b></a>
-<a href="/posts/search-interest-plots/chip-stocks-601899.svg" target="_blank" rel="noopener"><img src="/posts/search-interest-plots/chip-stocks-601899.svg" width="680" height="434" loading="lazy" alt=""/><span>芯片股 × 紫金矿业</span><b>4/6</b></a>
-</div>
-</details>
-
-我把每个搜索词与本组所有标的的重合次数取平均，再与它在其他组的平均次数比较。农业和有色金属的差异最大，半导体则呈现相反的结果。
-
-| 搜索词所属组 | 同主题 | 跨主题 | 平均次数差 |
-|---|---:|---:|---:|
-| 厄尔尼诺与农业 | 2.58 | 1.73 | +0.84 |
-| 有色金属 | 2.48 | 1.64 | +0.84 |
-| 银行 | 1.67 | 1.24 | +0.42 |
-| 半导体 | 1.18 | 1.73 | −0.55 |
-| 全部配对 | 2.05 | 1.62 | +0.44 |
-
-全部配对一行按两组各自的配对数加权，差值由未舍入的数计算。换成股价低点，同主题平均重合 1.26 次，跨主题为 1.60 次。
-
-半导体和中微公司单独看重合了 4 次，整个半导体组却落后于跨主题对照。即便指向同一行业，搜索词的措辞也会改变结果。有色在本组平均重合 3.27 次，有色金属只有 2.09 次。后续应当分别保存这两个词的历史。
-
-### 7.1 九月行情对结果的影响
-
-在整理这篇文章时，我又做了一次补充检查。保留原来选出的峰，依次去掉 7 月至 12 月中某一个月涉及的全部重合记录。只要搜索峰或价格峰有一端落在该月，就从计数中扣除，不重新选峰。每组仍按原有配对数求平均，包括扣除后重合次数变成零的组合。
-
-**去掉 9 月后，农业组相对跨主题的平均优势从 0.84 次缩小到 0.41 次。** 全部组合的差值从 0.44 次降至 0.31 次。逐月去掉任何一个月，整体差值都为正，介于 0.23 与 0.49 次之间。半导体组在六次检查中都为负。
-
-9 月那一轮行情确实贡献了农业组约一半的差值。其余月份也有重合，但这些计算仍然共用同一批历史数据。
-
-### 7.2 多重比较与证据强度
-
-同一则新闻可以推动很多词和很多只股票。12 个搜索词选出的峰合起来只覆盖 49 个不同的交易日。624 个配对之间有大量重复信息。
-
-我把所有搜索词一起平移，保持不同词彼此之间的时间关系，也让全部股票保留在原来的日期。比较每一次平移下同主题与跨主题的平均重合次数差。真实日期上的差值在 123 个位置里排第一。去掉同名配对、行业 ETF 和风险警示股票后，差值仍约为 0.40 次。这是初筛后补做的行业层面检查。
-
-单个配对要面对更严格的问题。首轮一次检查 624 对，即使毫无关系也会出现几个高分。对每一对的距离加权分数做平移检验，再把 624 个结果一起做 Benjamini–Hochberg 多重比较校正，最小的调整后 $p$ 值为 **0.534**，没有一对达到 0.05 的阈值。
-
-平移检验假设不同时间位置大致可以互换，季节性和市场状态变化会削弱这一假设。123 个位置也限制了能分辨的最小概率。现有数据支持继续研究主题差异，单个配对的稳定性仍待验证。
-
-<span id="sector-update"></span>
-
-## 八、扩大行业样本后的检验
-
-### 8.1 新增股票与对照组
-
-第一轮有一个明显的局限。我因为想到白糖和橡胶，才去找中粮糖业和海南橡胶。选股时已经带着预期。换一批选股理由与搜索曲线无关的公司，还能看到相同的差别吗？
-
-这一次，我先按照[中证全指行业指数的分类](https://oss-ch.csindex.com.cn/static/html/csindex/public/uploads/indices/detail/files/zh_CN/20260817141755-932077_cn.pdf)和部分主题指数挑选公司，再计算重合。94 份名单里有不少公司重复出现，按代码去重得到 241 家。加上首轮标的、京东方 A 等指定观察对象，共有 267 只股票和 4 只行业 ETF。
-
-[拉卡拉](https://static.cninfo.com.cn/finalpage/2026-10-17/1225609620.PDF)和[拓荆科技](https://www.sse.com.cn/disclosure/fund/announcement/c/new/2026-08-31/588170_20260831_ADJ2.pdf#page=36)在样本期内有停牌记录。我保留了两家公司在名单里的位置，未用前一天的价格补齐空缺。最终进入比较的是 **269 个标的，12 个搜索词，共 3,228 对**。下表单看新增的 217 只股票，避免让第一轮已经见过的结果影响判断。
-
-<details class="peak-group">
-<summary>选股依据、停牌记录与价格核对</summary>
-
-每份名单只取沪深股票。先取 2026 年 12 月 25 日成分与 11 月 30 日权重表的交集，再按 11 月权重排序。一般取前三名。电力、电网设备、银行、农业、半导体、有色各取前 12 名，创新药产业取前 15 名。权重同分时按证券代码排序。这里的排名说明股票在相应指数中的位置。用年末名单回看上半年会有幸存者偏差。
-
-我在计算前把银行、农业、半导体和有色各自选出的公司配给原来的四组词。另外单列了三项跨行业检验，分别看厄尔尼诺与发电及空调企业、铜价与电网设备企业、半导体和芯片股与显示面板企业。其他组合用作背景。背景组也可能包含实际的产业联系。
-
-新增个股用腾讯未复权日线。抽取 13 只股票用 Yahoo Finance 日线逐日核对，包括两只停牌股。共同交易日的开、高、低、收差异都小于 0.0006 元。拉卡拉缺 7 个交易日，拓荆科技缺 9 个，两处来源一致。
-
-重新核对首轮收盘价时，华鲁恒升在 7 月 10 日前的 8 个交易日，两处报价相差 1.3 倍，与[每股转增 0.30 股](https://static.cninfo.com.cn/finalpage/2026-07-04/1225408734.PDF)的比例一致。半导体 ETF 在 7 月 3 日前的两天相差 2 倍，对应[基金份额拆分](https://www.kysec.cn/uploadfile/2026/0701/1782885319259946.pdf)。我保留首轮原序列，又统一用腾讯价格复算一次。按个股收盘价统计的重合次数和初筛名单均相同，按相对行业价格计算时有两对的次数发生变化。
-
-</details>
-
-| 新增股票的配对 | 过筛数 / 总数 | 过筛比例 | 平均重合次数 |
-|---|---:|---:|---:|
-| 同主题 | 29 / 89 | 32.6% | 2.07 |
-| 事先列出的跨行业组合 | 3 / 34 | 8.8% | 1.65 |
-| 背景组 | 419 / 2,481 | 16.9% | 1.64 |
-
-我又剔除了原搜索日或收盘峰落在 9 月的重合，保留原配对数作为分母。同主题平均重合 1.72 次，背景组 1.37 次。把所有搜索峰一起平移，123 个位置中有 3 个位置的组间差值达到或超过原值，其中包括原位置。
-
-同主题组的 29 对合计有 96 次重合，涉及 39 个不同的对齐交易日。同一天的新闻能让好几家公司一起波动。把两轮共 3,228 对放在一起做多重比较校正，最小的调整后 $p$ 值为 **0.838**。两轮共用这半年的日期，只增加了股票数量。能否在另一段时间重复，仍然没有答案。
-
-### 8.2 同样重合五次，日期差别有多大
+### 7.3 选峰规则的影响
 
 <div class="peak-grid">
 <a href="/posts/search-interest-plots/metals-000807.svg" target="_blank" rel="noopener"><img src="/posts/search-interest-plots/metals-000807.svg" width="680" height="434" loading="lazy" alt=""/><span>有色 × 云铝股份</span><b>5/6</b></a>
@@ -500,85 +382,173 @@ $$
 
 换一个问题，两者的顺序又变了。以各自行业 ETF 为参照，云铝股份的相对价格只对上两次，大北农对上三次。**日期贴得近，和一家公司的表现能否区别于同行，是两项不同的检验。**
 
-| 搜索词与股票 | ±2 日 | ±1 日 | 配到低点 | 相对行业 |
-|---|---:|---:|---:|---:|
-| 有色 × 云铝股份 | 5 | 5 | 0 | 2 |
-| 厄尔尼诺 × 大北农 | 5 | 1 | 2 | 3 |
-| 有色 × 中金黄金 | 4 | 4 | 0 | 1 |
-| 中粮糖业 × 新希望 | 4 | 3 | 1 | 3 |
-| 海南橡胶 × 牧原股份 | 4 | 2 | 1 | 1 |
-| 银行股 × 宁波银行 | 4 | 2 | 1 | 1 |
-| 紫金矿业 × 云铝股份 | 4 | 2 | 0 | 3 |
+把窗口从前后 2 个交易日收紧到 1 个，登海种业的重合次数从 5 降到 3，中粮糖业从 3 降到 0，西部矿业仍为 4。另一次检查直接去掉所有休市日的搜索值，登海种业仍有 5 次。不同配对对时间误差的敏感程度差别很大。
 
-新增同主题配对中，农业组通过 16/36，有色组 9/24，银行组 2/8，半导体组 2/21。农业组包括养殖、饲料和化肥公司。把它们归在一起便于比较，也会让中粮糖业与新希望这样的组合进入同主题组。两家公司真正共同面对的事件还要逐次核实。
+<details>
+<summary>17 组配对在不同选峰规则下的重合次数</summary>
 
-**其余 27 组同主题配对**按搜索词所属行业列在下方。点开任一图可以核对每个峰的日期和先后顺序。
+前三列均选至多 6 个峰，分别改变允许的日期差。后两列维持前后 2 个交易日，同时调整两条曲线可选的峰数上限。表内均为次数。
+
+| 股票 | ±1 日 | ±2 日 | ±3 日 | 取 4 峰 | 取 8 峰 |
+|---|---:|---:|---:|---:|---:|
+| 登海种业 | 3 | 5 | 5 | 2 | 5 |
+| 隆平高科 | 2 | 5 | 5 | 3 | 6 |
+| 大北农 | 1 | 5 | 5 | 3 | 6 |
+| 中粮糖业 | 0 | 3 | 5 | 2 | 4 |
+| 海南橡胶 | 1 | 1 | 2 | 1 | 3 |
+| 新希望 | 3 | 4 | 4 | 2 | 6 |
+| 辉隆股份 | 4 | 4 | 5 | 1 | 5 |
+| 牧原股份 | 2 | 4 | 4 | 1 | 5 |
+| 云铝股份 | 5 | 5 | 5 | 2 | 7 |
+| 中国铝业 | 5 | 5 | 5 | 2 | 6 |
+| 西部矿业 | 4 | 4 | 4 | 2 | 5 |
+| 神火股份 | 4 | 4 | 4 | 2 | 4 |
+| 中金黄金 | 4 | 4 | 4 | 1 | 6 |
+| 江西铜业 | 2 | 4 | 4 | 3 | 4 |
+| 宁波银行 | 2 | 4 | 4 | 2 | 5 |
+| 招商银行 | 2 | 3 | 4 | 1 | 5 |
+| 中微公司 | 3 | 4 | 4 | 2 | 5 |
+
+</details>
+
+<span id="pair-atlas"></span>
+
+## 八、局部高点对照图
+
+### 8.1 同主题配对
+
+72 对通过初筛的同主题配对中，5 对重合五次，14 对重合四次，其余 53 对重合三次。厄尔尼诺与中粮糖业的图在[第五节](#agriculture-peaks)，有色与云铝股份、厄尔尼诺与大北农的图在[第七节](#peak-window)。其余 69 对按行业排列。
+
+每张图横跨相同的 123 个交易日。上方蓝线是搜索指数，下方棕线是收盘价，纵轴各按自身的取值范围缩放。实心圆标出重合的高点，空心圆标出未重合的高点。点击图表可以逐次核对日期和先后顺序。
+
+**厄尔尼诺与农业**
+
+<div class="peak-grid">
+<a href="/posts/search-interest-plots/el-nino-002041.svg" target="_blank" rel="noopener"><img src="/posts/search-interest-plots/el-nino-002041.svg" width="680" height="434" loading="lazy" alt=""/><span>厄尔尼诺 × 登海种业</span><b>5/6</b></a>
+<a href="/posts/search-interest-plots/el-nino-000998.svg" target="_blank" rel="noopener"><img src="/posts/search-interest-plots/el-nino-000998.svg" width="680" height="434" loading="lazy" alt=""/><span>厄尔尼诺 × 隆平高科</span><b>5/6</b></a>
+</div>
 
 <details class="peak-group">
-<summary>新增厄尔尼诺与农业 · 15 组</summary>
+<summary>厄尔尼诺与农业的其他配对 · 28 组</summary>
 <div class="peak-grid">
+<a href="/posts/search-interest-plots/rubber-159825.svg" target="_blank" rel="noopener"><img src="/posts/search-interest-plots/rubber-159825.svg" width="680" height="434" loading="lazy" alt=""/><span>海南橡胶 × 农业ETF</span><b>4/6</b></a>
 <a href="/posts/search-interest-plots/sugar-000876.svg" target="_blank" rel="noopener"><img src="/posts/search-interest-plots/sugar-000876.svg" width="680" height="434" loading="lazy" alt=""/><span>中粮糖业 × 新希望</span><b>4/6</b></a>
+<a href="/posts/search-interest-plots/sugar-002556.svg" target="_blank" rel="noopener"><img src="/posts/search-interest-plots/sugar-002556.svg" width="680" height="434" loading="lazy" alt=""/><span>中粮糖业 × 辉隆股份</span><b>4/6</b></a>
 <a href="/posts/search-interest-plots/rubber-002714.svg" target="_blank" rel="noopener"><img src="/posts/search-interest-plots/rubber-002714.svg" width="680" height="434" loading="lazy" alt=""/><span>海南橡胶 × 牧原股份</span><b>4/6</b></a>
 <a href="/posts/search-interest-plots/rubber-600486.svg" target="_blank" rel="noopener"><img src="/posts/search-interest-plots/rubber-600486.svg" width="680" height="434" loading="lazy" alt=""/><span>海南橡胶 × 扬农化工</span><b>3/6</b></a>
 <a href="/posts/search-interest-plots/rubber-000408.svg" target="_blank" rel="noopener"><img src="/posts/search-interest-plots/rubber-000408.svg" width="680" height="434" loading="lazy" alt=""/><span>海南橡胶 × 藏格矿业</span><b>3/6</b></a>
+<a href="/posts/search-interest-plots/rubber-002041.svg" target="_blank" rel="noopener"><img src="/posts/search-interest-plots/rubber-002041.svg" width="680" height="434" loading="lazy" alt=""/><span>海南橡胶 × 登海种业</span><b>3/6</b></a>
+<a href="/posts/search-interest-plots/rubber-002556.svg" target="_blank" rel="noopener"><img src="/posts/search-interest-plots/rubber-002556.svg" width="680" height="434" loading="lazy" alt=""/><span>海南橡胶 × 辉隆股份</span><b>3/6</b></a>
 <a href="/posts/search-interest-plots/rubber-000792.svg" target="_blank" rel="noopener"><img src="/posts/search-interest-plots/rubber-000792.svg" width="680" height="434" loading="lazy" alt=""/><span>海南橡胶 × 盐湖股份</span><b>3/6</b></a>
+<a href="/posts/search-interest-plots/sugar-000998.svg" target="_blank" rel="noopener"><img src="/posts/search-interest-plots/sugar-000998.svg" width="680" height="434" loading="lazy" alt=""/><span>中粮糖业 × 隆平高科</span><b>3/6</b></a>
+<a href="/posts/search-interest-plots/rubber-000998.svg" target="_blank" rel="noopener"><img src="/posts/search-interest-plots/rubber-000998.svg" width="680" height="434" loading="lazy" alt=""/><span>海南橡胶 × 隆平高科</span><b>3/6</b></a>
+<a href="/posts/search-interest-plots/el-nino-002556.svg" target="_blank" rel="noopener"><img src="/posts/search-interest-plots/el-nino-002556.svg" width="680" height="434" loading="lazy" alt=""/><span>厄尔尼诺 × 辉隆股份</span><b>3/6</b></a>
+<a href="/posts/search-interest-plots/sugar-600540.svg" target="_blank" rel="noopener"><img src="/posts/search-interest-plots/sugar-600540.svg" width="680" height="434" loading="lazy" alt=""/><span>中粮糖业 × 新赛股份</span><b>3/6</b></a>
 <a href="/posts/search-interest-plots/el-nino-000876.svg" target="_blank" rel="noopener"><img src="/posts/search-interest-plots/el-nino-000876.svg" width="680" height="434" loading="lazy" alt=""/><span>厄尔尼诺 × 新希望</span><b>3/6</b></a>
+<a href="/posts/search-interest-plots/rubber-000911.svg" target="_blank" rel="noopener"><img src="/posts/search-interest-plots/rubber-000911.svg" width="680" height="434" loading="lazy" alt=""/><span>海南橡胶 × *ST广糖</span><b>3/6</b></a>
 <a href="/posts/search-interest-plots/sugar-002157.svg" target="_blank" rel="noopener"><img src="/posts/search-interest-plots/sugar-002157.svg" width="680" height="434" loading="lazy" alt=""/><span>中粮糖业 × 正邦科技</span><b>3/6</b></a>
 <a href="/posts/search-interest-plots/rubber-002157.svg" target="_blank" rel="noopener"><img src="/posts/search-interest-plots/rubber-002157.svg" width="680" height="434" loading="lazy" alt=""/><span>海南橡胶 × 正邦科技</span><b>3/6</b></a>
 <a href="/posts/search-interest-plots/sugar-002311.svg" target="_blank" rel="noopener"><img src="/posts/search-interest-plots/sugar-002311.svg" width="680" height="434" loading="lazy" alt=""/><span>中粮糖业 × 海大集团</span><b>3/6</b></a>
 <a href="/posts/search-interest-plots/rubber-300498.svg" target="_blank" rel="noopener"><img src="/posts/search-interest-plots/rubber-300498.svg" width="680" height="434" loading="lazy" alt=""/><span>海南橡胶 × 温氏股份</span><b>3/6</b></a>
 <a href="/posts/search-interest-plots/el-nino-600486.svg" target="_blank" rel="noopener"><img src="/posts/search-interest-plots/el-nino-600486.svg" width="680" height="434" loading="lazy" alt=""/><span>厄尔尼诺 × 扬农化工</span><b>3/6</b></a>
+<a href="/posts/search-interest-plots/el-nino-600598.svg" target="_blank" rel="noopener"><img src="/posts/search-interest-plots/el-nino-600598.svg" width="680" height="434" loading="lazy" alt=""/><span>厄尔尼诺 × 北大荒</span><b>3/6</b></a>
 <a href="/posts/search-interest-plots/el-nino-600873.svg" target="_blank" rel="noopener"><img src="/posts/search-interest-plots/el-nino-600873.svg" width="680" height="434" loading="lazy" alt=""/><span>厄尔尼诺 × 梅花生物</span><b>3/6</b></a>
+<a href="/posts/search-interest-plots/rubber-601118.svg" target="_blank" rel="noopener"><img src="/posts/search-interest-plots/rubber-601118.svg" width="680" height="434" loading="lazy" alt=""/><span>海南橡胶 × 海南橡胶</span><b>3/6</b></a>
 <a href="/posts/search-interest-plots/rubber-000876.svg" target="_blank" rel="noopener"><img src="/posts/search-interest-plots/rubber-000876.svg" width="680" height="434" loading="lazy" alt=""/><span>海南橡胶 × 新希望</span><b>3/6</b></a>
 <a href="/posts/search-interest-plots/el-nino-002714.svg" target="_blank" rel="noopener"><img src="/posts/search-interest-plots/el-nino-002714.svg" width="680" height="434" loading="lazy" alt=""/><span>厄尔尼诺 × 牧原股份</span><b>3/6</b></a>
+<a href="/posts/search-interest-plots/sugar-600598.svg" target="_blank" rel="noopener"><img src="/posts/search-interest-plots/sugar-600598.svg" width="680" height="434" loading="lazy" alt=""/><span>中粮糖业 × 北大荒</span><b>3/6</b></a>
+<a href="/posts/search-interest-plots/rubber-600737.svg" target="_blank" rel="noopener"><img src="/posts/search-interest-plots/rubber-600737.svg" width="680" height="434" loading="lazy" alt=""/><span>海南橡胶 × 中粮糖业</span><b>3/6</b></a>
 <a href="/posts/search-interest-plots/sugar-002714.svg" target="_blank" rel="noopener"><img src="/posts/search-interest-plots/sugar-002714.svg" width="680" height="434" loading="lazy" alt=""/><span>中粮糖业 × 牧原股份</span><b>3/6</b></a>
 </div>
 </details>
 
+**有色金属**
+
+<div class="peak-grid">
+<a href="/posts/search-interest-plots/metals-601600.svg" target="_blank" rel="noopener"><img src="/posts/search-interest-plots/metals-601600.svg" width="680" height="434" loading="lazy" alt=""/><span>有色 × 中国铝业</span><b>5/6</b></a>
+<a href="/posts/search-interest-plots/metals-601168.svg" target="_blank" rel="noopener"><img src="/posts/search-interest-plots/metals-601168.svg" width="680" height="434" loading="lazy" alt=""/><span>有色 × 西部矿业</span><b>4/6</b></a>
+</div>
+
 <details class="peak-group">
-<summary>新增有色金属 · 8 组</summary>
+<summary>有色金属的其他配对 · 24 组</summary>
 <div class="peak-grid">
 <a href="/posts/search-interest-plots/metals-600489.svg" target="_blank" rel="noopener"><img src="/posts/search-interest-plots/metals-600489.svg" width="680" height="434" loading="lazy" alt=""/><span>有色 × 中金黄金</span><b>4/6</b></a>
+<a href="/posts/search-interest-plots/metals-000933.svg" target="_blank" rel="noopener"><img src="/posts/search-interest-plots/metals-000933.svg" width="680" height="434" loading="lazy" alt=""/><span>有色 × 神火股份</span><b>4/6</b></a>
+<a href="/posts/search-interest-plots/metals-601899.svg" target="_blank" rel="noopener"><img src="/posts/search-interest-plots/metals-601899.svg" width="680" height="434" loading="lazy" alt=""/><span>有色 × 紫金矿业</span><b>4/6</b></a>
 <a href="/posts/search-interest-plots/zijin-000807.svg" target="_blank" rel="noopener"><img src="/posts/search-interest-plots/zijin-000807.svg" width="680" height="434" loading="lazy" alt=""/><span>紫金矿业 × 云铝股份</span><b>4/6</b></a>
+<a href="/posts/search-interest-plots/copper-000878.svg" target="_blank" rel="noopener"><img src="/posts/search-interest-plots/copper-000878.svg" width="680" height="434" loading="lazy" alt=""/><span>铜价 × 云南铜业</span><b>4/6</b></a>
+<a href="/posts/search-interest-plots/copper-600362.svg" target="_blank" rel="noopener"><img src="/posts/search-interest-plots/copper-600362.svg" width="680" height="434" loading="lazy" alt=""/><span>铜价 × 江西铜业</span><b>4/6</b></a>
+<a href="/posts/search-interest-plots/copper-000933.svg" target="_blank" rel="noopener"><img src="/posts/search-interest-plots/copper-000933.svg" width="680" height="434" loading="lazy" alt=""/><span>铜价 × 神火股份</span><b>4/6</b></a>
 <a href="/posts/search-interest-plots/metals-000975.svg" target="_blank" rel="noopener"><img src="/posts/search-interest-plots/metals-000975.svg" width="680" height="434" loading="lazy" alt=""/><span>有色 × 山金国际</span><b>3/6</b></a>
+<a href="/posts/search-interest-plots/metals-603993.svg" target="_blank" rel="noopener"><img src="/posts/search-interest-plots/metals-603993.svg" width="680" height="434" loading="lazy" alt=""/><span>有色 × 洛阳钼业</span><b>3/6</b></a>
+<a href="/posts/search-interest-plots/metals-000878.svg" target="_blank" rel="noopener"><img src="/posts/search-interest-plots/metals-000878.svg" width="680" height="434" loading="lazy" alt=""/><span>有色 × 云南铜业</span><b>3/6</b></a>
+<a href="/posts/search-interest-plots/metals-600362.svg" target="_blank" rel="noopener"><img src="/posts/search-interest-plots/metals-600362.svg" width="680" height="434" loading="lazy" alt=""/><span>有色 × 江西铜业</span><b>3/6</b></a>
 <a href="/posts/search-interest-plots/metals-603799.svg" target="_blank" rel="noopener"><img src="/posts/search-interest-plots/metals-603799.svg" width="680" height="434" loading="lazy" alt=""/><span>有色 × 华友钴业</span><b>3/6</b></a>
 <a href="/posts/search-interest-plots/nonferrous-000807.svg" target="_blank" rel="noopener"><img src="/posts/search-interest-plots/nonferrous-000807.svg" width="680" height="434" loading="lazy" alt=""/><span>有色金属 × 云铝股份</span><b>3/6</b></a>
+<a href="/posts/search-interest-plots/nonferrous-512400.svg" target="_blank" rel="noopener"><img src="/posts/search-interest-plots/nonferrous-512400.svg" width="680" height="434" loading="lazy" alt=""/><span>有色金属 × 有色金属ETF</span><b>3/6</b></a>
+<a href="/posts/search-interest-plots/metals-600111.svg" target="_blank" rel="noopener"><img src="/posts/search-interest-plots/metals-600111.svg" width="680" height="434" loading="lazy" alt=""/><span>有色 × 北方稀土</span><b>3/6</b></a>
 <a href="/posts/search-interest-plots/nonferrous-000975.svg" target="_blank" rel="noopener"><img src="/posts/search-interest-plots/nonferrous-000975.svg" width="680" height="434" loading="lazy" alt=""/><span>有色金属 × 山金国际</span><b>3/6</b></a>
+<a href="/posts/search-interest-plots/metals-600547.svg" target="_blank" rel="noopener"><img src="/posts/search-interest-plots/metals-600547.svg" width="680" height="434" loading="lazy" alt=""/><span>有色 × 山东黄金</span><b>3/6</b></a>
+<a href="/posts/search-interest-plots/zijin-601168.svg" target="_blank" rel="noopener"><img src="/posts/search-interest-plots/zijin-601168.svg" width="680" height="434" loading="lazy" alt=""/><span>紫金矿业 × 西部矿业</span><b>3/6</b></a>
+<a href="/posts/search-interest-plots/zijin-601600.svg" target="_blank" rel="noopener"><img src="/posts/search-interest-plots/zijin-601600.svg" width="680" height="434" loading="lazy" alt=""/><span>紫金矿业 × 中国铝业</span><b>3/6</b></a>
+<a href="/posts/search-interest-plots/nonferrous-600111.svg" target="_blank" rel="noopener"><img src="/posts/search-interest-plots/nonferrous-600111.svg" width="680" height="434" loading="lazy" alt=""/><span>有色金属 × 北方稀土</span><b>3/6</b></a>
+<a href="/posts/search-interest-plots/copper-603993.svg" target="_blank" rel="noopener"><img src="/posts/search-interest-plots/copper-603993.svg" width="680" height="434" loading="lazy" alt=""/><span>铜价 × 洛阳钼业</span><b>3/6</b></a>
 <a href="/posts/search-interest-plots/copper-000807.svg" target="_blank" rel="noopener"><img src="/posts/search-interest-plots/copper-000807.svg" width="680" height="434" loading="lazy" alt=""/><span>铜价 × 云铝股份</span><b>3/6</b></a>
 <a href="/posts/search-interest-plots/copper-600988.svg" target="_blank" rel="noopener"><img src="/posts/search-interest-plots/copper-600988.svg" width="680" height="434" loading="lazy" alt=""/><span>铜价 × 赤峰黄金</span><b>3/6</b></a>
+<a href="/posts/search-interest-plots/copper-601899.svg" target="_blank" rel="noopener"><img src="/posts/search-interest-plots/copper-601899.svg" width="680" height="434" loading="lazy" alt=""/><span>铜价 × 紫金矿业</span><b>3/6</b></a>
 </div>
 </details>
 
-<details class="peak-group">
-<summary>新增银行 · 2 组</summary>
+**银行**
+
 <div class="peak-grid">
 <a href="/posts/search-interest-plots/banks-002142.svg" target="_blank" rel="noopener"><img src="/posts/search-interest-plots/banks-002142.svg" width="680" height="434" loading="lazy" alt=""/><span>银行股 × 宁波银行</span><b>4/6</b></a>
+<a href="/posts/search-interest-plots/cmb-600036.svg" target="_blank" rel="noopener"><img src="/posts/search-interest-plots/cmb-600036.svg" width="680" height="434" loading="lazy" alt=""/><span>招商银行 × 招商银行</span><b>3/6</b></a>
+</div>
+
+<details class="peak-group">
+<summary>银行的其他配对 · 4 组</summary>
+<div class="peak-grid">
+<a href="/posts/search-interest-plots/cmb-000001.svg" target="_blank" rel="noopener"><img src="/posts/search-interest-plots/cmb-000001.svg" width="680" height="434" loading="lazy" alt=""/><span>招商银行 × 平安银行</span><b>3/6</b></a>
+<a href="/posts/search-interest-plots/banks-000001.svg" target="_blank" rel="noopener"><img src="/posts/search-interest-plots/banks-000001.svg" width="680" height="434" loading="lazy" alt=""/><span>银行股 × 平安银行</span><b>3/6</b></a>
+<a href="/posts/search-interest-plots/cmb-512800.svg" target="_blank" rel="noopener"><img src="/posts/search-interest-plots/cmb-512800.svg" width="680" height="434" loading="lazy" alt=""/><span>招商银行 × 银行ETF华宝</span><b>3/6</b></a>
 <a href="/posts/search-interest-plots/cmb-601328.svg" target="_blank" rel="noopener"><img src="/posts/search-interest-plots/cmb-601328.svg" width="680" height="434" loading="lazy" alt=""/><span>招商银行 × 交通银行</span><b>3/6</b></a>
 </div>
 </details>
 
-<details class="peak-group">
-<summary>新增半导体 · 2 组</summary>
+**半导体**
+
 <div class="peak-grid">
+<a href="/posts/search-interest-plots/chips-688012.svg" target="_blank" rel="noopener"><img src="/posts/search-interest-plots/chips-688012.svg" width="680" height="434" loading="lazy" alt=""/><span>半导体 × 中微公司</span><b>4/6</b></a>
 <a href="/posts/search-interest-plots/chips-688120.svg" target="_blank" rel="noopener"><img src="/posts/search-interest-plots/chips-688120.svg" width="680" height="434" loading="lazy" alt=""/><span>半导体 × 华海清科</span><b>3/6</b></a>
+</div>
+
+<details class="peak-group">
+<summary>半导体的其他配对 · 5 组</summary>
+<div class="peak-grid">
 <a href="/posts/search-interest-plots/smic-688361.svg" target="_blank" rel="noopener"><img src="/posts/search-interest-plots/smic-688361.svg" width="680" height="434" loading="lazy" alt=""/><span>中芯国际 × 中科飞测</span><b>3/6</b></a>
+<a href="/posts/search-interest-plots/smic-688008.svg" target="_blank" rel="noopener"><img src="/posts/search-interest-plots/smic-688008.svg" width="680" height="434" loading="lazy" alt=""/><span>中芯国际 × 澜起科技</span><b>3/6</b></a>
+<a href="/posts/search-interest-plots/smic-512480.svg" target="_blank" rel="noopener"><img src="/posts/search-interest-plots/smic-512480.svg" width="680" height="434" loading="lazy" alt=""/><span>中芯国际 × 半导体ETF</span><b>3/6</b></a>
+<a href="/posts/search-interest-plots/smic-600584.svg" target="_blank" rel="noopener"><img src="/posts/search-interest-plots/smic-600584.svg" width="680" height="434" loading="lazy" alt=""/><span>中芯国际 × 长电科技</span><b>3/6</b></a>
+<a href="/posts/search-interest-plots/chips-600584.svg" target="_blank" rel="noopener"><img src="/posts/search-interest-plots/chips-600584.svg" width="680" height="434" loading="lazy" alt=""/><span>半导体 × 长电科技</span><b>3/6</b></a>
 </div>
 </details>
 
-### 8.3 没有明显业务联系的高分配对
+### 8.2 背景组中的高分配对
 
 <div class="peak-grid">
 <a href="/posts/search-interest-plots/chips-000568.svg" target="_blank" rel="noopener"><img src="/posts/search-interest-plots/chips-000568.svg" width="680" height="434" loading="lazy" alt=""/><span>半导体 × 泸州老窖</span><b>5/6</b></a>
 <a href="/posts/search-interest-plots/nonferrous-688256.svg" target="_blank" rel="noopener"><img src="/posts/search-interest-plots/nonferrous-688256.svg" width="680" height="434" loading="lazy" alt=""/><span>有色金属 × 寒武纪</span><b>5/6</b></a>
 </div>
 
-半导体和泸州老窖的五次重合全都在前后一天之内，其中三次同日。单看日期，这个例子和云铝股份一样整齐。两条曲线为什么会同时见顶，单凭这些日期无从判断。
+半导体与泸州老窖的 5 次重合中，2 次同日，3 次相差一个交易日。“有色”与云铝股份的五次重合也是这个分布。右图是有色金属与寒武纪，也重合 5 次，其中 3 次是股价先见顶。单凭日期，很难判断搜索者究竟关心哪一家公司的业务。
 
-为方便对照，沿用首轮画图的标准，把新增背景组里重合至少四次的 93 对全部列出。其中 8 对重合五次，另有 85 对重合四次。这里按次数收录，即便和股价低点也常常重合，图仍保留。
+背景组有 104 对至少重合 4 次，其中 9 对重合 5 次，95 对重合 4 次。这里按重合次数收图，保留了没有通过初筛的反例。有色与锦江酒店恰好对上 4 次高点，也对上 4 次低点。若只画出高点，很容易把波动当成方向。
 
 <details class="peak-group">
-<summary>其余重合五次的背景对照 · 6 组</summary>
+<summary>其余重合五次的背景对照 · 7 组</summary>
 <div class="peak-grid">
+<a href="/posts/search-interest-plots/rubber-601600.svg" target="_blank" rel="noopener"><img src="/posts/search-interest-plots/rubber-601600.svg" width="680" height="434" loading="lazy" alt=""/><span>海南橡胶 × 中国铝业</span><b>5/6</b></a>
 <a href="/posts/search-interest-plots/rubber-600754.svg" target="_blank" rel="noopener"><img src="/posts/search-interest-plots/rubber-600754.svg" width="680" height="434" loading="lazy" alt=""/><span>海南橡胶 × 锦江酒店</span><b>5/6</b></a>
 <a href="/posts/search-interest-plots/metals-600968.svg" target="_blank" rel="noopener"><img src="/posts/search-interest-plots/metals-600968.svg" width="680" height="434" loading="lazy" alt=""/><span>有色 × 海油发展</span><b>5/6</b></a>
 <a href="/posts/search-interest-plots/metals-001979.svg" target="_blank" rel="noopener"><img src="/posts/search-interest-plots/metals-001979.svg" width="680" height="434" loading="lazy" alt=""/><span>有色 × 招商蛇口</span><b>5/6</b></a>
@@ -589,11 +559,14 @@ $$
 </details>
 
 <details class="peak-group">
-<summary>厄尔尼诺与农业相关搜索词 · 重合四次 · 28 组</summary>
+<summary>厄尔尼诺与农业相关搜索词 · 重合四次 · 31 组</summary>
 <div class="peak-grid">
+<a href="/posts/search-interest-plots/rubber-000933.svg" target="_blank" rel="noopener"><img src="/posts/search-interest-plots/rubber-000933.svg" width="680" height="434" loading="lazy" alt=""/><span>海南橡胶 × 神火股份</span><b>4/6</b></a>
 <a href="/posts/search-interest-plots/el-nino-002832.svg" target="_blank" rel="noopener"><img src="/posts/search-interest-plots/el-nino-002832.svg" width="680" height="434" loading="lazy" alt=""/><span>厄尔尼诺 × 比音勒芬</span><b>4/6</b></a>
 <a href="/posts/search-interest-plots/rubber-600489.svg" target="_blank" rel="noopener"><img src="/posts/search-interest-plots/rubber-600489.svg" width="680" height="434" loading="lazy" alt=""/><span>海南橡胶 × 中金黄金</span><b>4/6</b></a>
+<a href="/posts/search-interest-plots/rubber-601168.svg" target="_blank" rel="noopener"><img src="/posts/search-interest-plots/rubber-601168.svg" width="680" height="434" loading="lazy" alt=""/><span>海南橡胶 × 西部矿业</span><b>4/6</b></a>
 <a href="/posts/search-interest-plots/rubber-000807.svg" target="_blank" rel="noopener"><img src="/posts/search-interest-plots/rubber-000807.svg" width="680" height="434" loading="lazy" alt=""/><span>海南橡胶 × 云铝股份</span><b>4/6</b></a>
+<a href="/posts/search-interest-plots/rubber-601899.svg" target="_blank" rel="noopener"><img src="/posts/search-interest-plots/rubber-601899.svg" width="680" height="434" loading="lazy" alt=""/><span>海南橡胶 × 紫金矿业</span><b>4/6</b></a>
 <a href="/posts/search-interest-plots/rubber-000338.svg" target="_blank" rel="noopener"><img src="/posts/search-interest-plots/rubber-000338.svg" width="680" height="434" loading="lazy" alt=""/><span>海南橡胶 × 潍柴动力</span><b>4/6</b></a>
 <a href="/posts/search-interest-plots/sugar-002517.svg" target="_blank" rel="noopener"><img src="/posts/search-interest-plots/sugar-002517.svg" width="680" height="434" loading="lazy" alt=""/><span>中粮糖业 × 恺英网络</span><b>4/6</b></a>
 <a href="/posts/search-interest-plots/sugar-002602.svg" target="_blank" rel="noopener"><img src="/posts/search-interest-plots/sugar-002602.svg" width="680" height="434" loading="lazy" alt=""/><span>中粮糖业 × 世纪华通</span><b>4/6</b></a>
@@ -623,11 +596,12 @@ $$
 </details>
 
 <details class="peak-group">
-<summary>有色金属相关搜索词 · 重合四次 · 33 组</summary>
+<summary>有色金属相关搜索词 · 重合四次 · 37 组</summary>
 <div class="peak-grid">
 <a href="/posts/search-interest-plots/nonferrous-000685.svg" target="_blank" rel="noopener"><img src="/posts/search-interest-plots/nonferrous-000685.svg" width="680" height="434" loading="lazy" alt=""/><span>有色金属 × 中山公用</span><b>4/6</b></a>
 <a href="/posts/search-interest-plots/zijin-300957.svg" target="_blank" rel="noopener"><img src="/posts/search-interest-plots/zijin-300957.svg" width="680" height="434" loading="lazy" alt=""/><span>紫金矿业 × 贝泰妮</span><b>4/6</b></a>
 <a href="/posts/search-interest-plots/metals-600089.svg" target="_blank" rel="noopener"><img src="/posts/search-interest-plots/metals-600089.svg" width="680" height="434" loading="lazy" alt=""/><span>有色 × 特变电工</span><b>4/6</b></a>
+<a href="/posts/search-interest-plots/copper-600359.svg" target="_blank" rel="noopener"><img src="/posts/search-interest-plots/copper-600359.svg" width="680" height="434" loading="lazy" alt=""/><span>铜价 × 新农开发</span><b>4/6</b></a>
 <a href="/posts/search-interest-plots/nonferrous-601138.svg" target="_blank" rel="noopener"><img src="/posts/search-interest-plots/nonferrous-601138.svg" width="680" height="434" loading="lazy" alt=""/><span>有色金属 × 工业富联</span><b>4/6</b></a>
 <a href="/posts/search-interest-plots/nonferrous-688002.svg" target="_blank" rel="noopener"><img src="/posts/search-interest-plots/nonferrous-688002.svg" width="680" height="434" loading="lazy" alt=""/><span>有色金属 × 睿创微纳</span><b>4/6</b></a>
 <a href="/posts/search-interest-plots/nonferrous-688120.svg" target="_blank" rel="noopener"><img src="/posts/search-interest-plots/nonferrous-688120.svg" width="680" height="434" loading="lazy" alt=""/><span>有色金属 × 华海清科</span><b>4/6</b></a>
@@ -635,6 +609,8 @@ $$
 <a href="/posts/search-interest-plots/nonferrous-300274.svg" target="_blank" rel="noopener"><img src="/posts/search-interest-plots/nonferrous-300274.svg" width="680" height="434" loading="lazy" alt=""/><span>有色金属 × 阳光电源</span><b>4/6</b></a>
 <a href="/posts/search-interest-plots/metals-600256.svg" target="_blank" rel="noopener"><img src="/posts/search-interest-plots/metals-600256.svg" width="680" height="434" loading="lazy" alt=""/><span>有色 × 广汇能源</span><b>4/6</b></a>
 <a href="/posts/search-interest-plots/zijin-600406.svg" target="_blank" rel="noopener"><img src="/posts/search-interest-plots/zijin-600406.svg" width="680" height="434" loading="lazy" alt=""/><span>紫金矿业 × 国电南瑞</span><b>4/6</b></a>
+<a href="/posts/search-interest-plots/copper-600540.svg" target="_blank" rel="noopener"><img src="/posts/search-interest-plots/copper-600540.svg" width="680" height="434" loading="lazy" alt=""/><span>铜价 × 新赛股份</span><b>4/6</b></a>
+<a href="/posts/search-interest-plots/nonferrous-600584.svg" target="_blank" rel="noopener"><img src="/posts/search-interest-plots/nonferrous-600584.svg" width="680" height="434" loading="lazy" alt=""/><span>有色金属 × 长电科技</span><b>4/6</b></a>
 <a href="/posts/search-interest-plots/metals-600754.svg" target="_blank" rel="noopener"><img src="/posts/search-interest-plots/metals-600754.svg" width="680" height="434" loading="lazy" alt=""/><span>有色 × 锦江酒店</span><b>4/6</b></a>
 <a href="/posts/search-interest-plots/zijin-600795.svg" target="_blank" rel="noopener"><img src="/posts/search-interest-plots/zijin-600795.svg" width="680" height="434" loading="lazy" alt=""/><span>紫金矿业 × 国电电力</span><b>4/6</b></a>
 <a href="/posts/search-interest-plots/nonferrous-000100.svg" target="_blank" rel="noopener"><img src="/posts/search-interest-plots/nonferrous-000100.svg" width="680" height="434" loading="lazy" alt=""/><span>有色金属 × TCL科技</span><b>4/6</b></a>
@@ -658,6 +634,7 @@ $$
 <a href="/posts/search-interest-plots/copper-002517.svg" target="_blank" rel="noopener"><img src="/posts/search-interest-plots/copper-002517.svg" width="680" height="434" loading="lazy" alt=""/><span>铜价 × 恺英网络</span><b>4/6</b></a>
 <a href="/posts/search-interest-plots/metals-600150.svg" target="_blank" rel="noopener"><img src="/posts/search-interest-plots/metals-600150.svg" width="680" height="434" loading="lazy" alt=""/><span>有色 × 中国船舶</span><b>4/6</b></a>
 <a href="/posts/search-interest-plots/metals-688506.svg" target="_blank" rel="noopener"><img src="/posts/search-interest-plots/metals-688506.svg" width="680" height="434" loading="lazy" alt=""/><span>有色 × 百利天恒</span><b>4/6</b></a>
+<a href="/posts/search-interest-plots/zijin-601118.svg" target="_blank" rel="noopener"><img src="/posts/search-interest-plots/zijin-601118.svg" width="680" height="434" loading="lazy" alt=""/><span>紫金矿业 × 海南橡胶</span><b>4/6</b></a>
 </div>
 </details>
 
@@ -674,11 +651,12 @@ $$
 </details>
 
 <details class="peak-group">
-<summary>半导体相关搜索词 · 重合四次 · 18 组</summary>
+<summary>半导体相关搜索词 · 重合四次 · 21 组</summary>
 <div class="peak-grid">
 <a href="/posts/search-interest-plots/chip-stocks-300144.svg" target="_blank" rel="noopener"><img src="/posts/search-interest-plots/chip-stocks-300144.svg" width="680" height="434" loading="lazy" alt=""/><span>芯片股 × 宋城演艺</span><b>4/6</b></a>
 <a href="/posts/search-interest-plots/chip-stocks-300957.svg" target="_blank" rel="noopener"><img src="/posts/search-interest-plots/chip-stocks-300957.svg" width="680" height="434" loading="lazy" alt=""/><span>芯片股 × 贝泰妮</span><b>4/6</b></a>
 <a href="/posts/search-interest-plots/chips-600690.svg" target="_blank" rel="noopener"><img src="/posts/search-interest-plots/chips-600690.svg" width="680" height="434" loading="lazy" alt=""/><span>半导体 × 海尔智家</span><b>4/6</b></a>
+<a href="/posts/search-interest-plots/chip-stocks-000998.svg" target="_blank" rel="noopener"><img src="/posts/search-interest-plots/chip-stocks-000998.svg" width="680" height="434" loading="lazy" alt=""/><span>芯片股 × 隆平高科</span><b>4/6</b></a>
 <a href="/posts/search-interest-plots/smic-600048.svg" target="_blank" rel="noopener"><img src="/posts/search-interest-plots/smic-600048.svg" width="680" height="434" loading="lazy" alt=""/><span>中芯国际 × 保利发展</span><b>4/6</b></a>
 <a href="/posts/search-interest-plots/chip-stocks-600475.svg" target="_blank" rel="noopener"><img src="/posts/search-interest-plots/chip-stocks-600475.svg" width="680" height="434" loading="lazy" alt=""/><span>芯片股 × 华光环能</span><b>4/6</b></a>
 <a href="/posts/search-interest-plots/chip-stocks-601318.svg" target="_blank" rel="noopener"><img src="/posts/search-interest-plots/chip-stocks-601318.svg" width="680" height="434" loading="lazy" alt=""/><span>芯片股 × 中国平安</span><b>4/6</b></a>
@@ -690,9 +668,11 @@ $$
 <a href="/posts/search-interest-plots/chips-000400.svg" target="_blank" rel="noopener"><img src="/posts/search-interest-plots/chips-000400.svg" width="680" height="434" loading="lazy" alt=""/><span>半导体 × 许继电气</span><b>4/6</b></a>
 <a href="/posts/search-interest-plots/chips-000598.svg" target="_blank" rel="noopener"><img src="/posts/search-interest-plots/chips-000598.svg" width="680" height="434" loading="lazy" alt=""/><span>半导体 × 兴蓉环境</span><b>4/6</b></a>
 <a href="/posts/search-interest-plots/chip-stocks-002385.svg" target="_blank" rel="noopener"><img src="/posts/search-interest-plots/chip-stocks-002385.svg" width="680" height="434" loading="lazy" alt=""/><span>芯片股 × 大北农</span><b>4/6</b></a>
+<a href="/posts/search-interest-plots/chip-stocks-002594.svg" target="_blank" rel="noopener"><img src="/posts/search-interest-plots/chip-stocks-002594.svg" width="680" height="434" loading="lazy" alt=""/><span>芯片股 × 比亚迪</span><b>4/6</b></a>
 <a href="/posts/search-interest-plots/chips-600025.svg" target="_blank" rel="noopener"><img src="/posts/search-interest-plots/chips-600025.svg" width="680" height="434" loading="lazy" alt=""/><span>半导体 × 华能水电</span><b>4/6</b></a>
 <a href="/posts/search-interest-plots/chip-stocks-600031.svg" target="_blank" rel="noopener"><img src="/posts/search-interest-plots/chip-stocks-600031.svg" width="680" height="434" loading="lazy" alt=""/><span>芯片股 × 三一重工</span><b>4/6</b></a>
 <a href="/posts/search-interest-plots/chip-stocks-601601.svg" target="_blank" rel="noopener"><img src="/posts/search-interest-plots/chip-stocks-601601.svg" width="680" height="434" loading="lazy" alt=""/><span>芯片股 × 中国太保</span><b>4/6</b></a>
+<a href="/posts/search-interest-plots/chip-stocks-601899.svg" target="_blank" rel="noopener"><img src="/posts/search-interest-plots/chip-stocks-601899.svg" width="680" height="434" loading="lazy" alt=""/><span>芯片股 × 紫金矿业</span><b>4/6</b></a>
 <a href="/posts/search-interest-plots/chips-600027.svg" target="_blank" rel="noopener"><img src="/posts/search-interest-plots/chips-600027.svg" width="680" height="434" loading="lazy" alt=""/><span>半导体 × 华电国际</span><b>4/6</b></a>
 </div>
 </details>
@@ -701,7 +681,7 @@ $$
 
 ## 九、电力、创新药和显示面板的同行比较
 
-扩大股票池以后，我最想查的是长江电力、恒瑞医药和京东方 A。偏偏这三家公司需要的一些关键词还没有日表。手头的 12 个词可以拿来检验相邻行业的联想，也可以先用行情判断应该找谁作对照。
+同主题的比较留下一个问题。像长江电力、京东方 A 和恒瑞医药这样的公司，该选什么词、用哪些同行来比较？这三家公司的同名搜索还缺完整日表。现有数据能做两件事。一是看天气、铜价和芯片这些词能否跨行业对应到股价高点，二是看哪些公司的股价平时跟随同行变化。
 
 ### 9.1 从天气、电网和芯片到个股
 
@@ -710,7 +690,7 @@ $$
 <a href="/posts/search-interest-plots/el-nino-600795.svg" target="_blank" rel="noopener"><img src="/posts/search-interest-plots/el-nino-600795.svg" width="680" height="434" loading="lazy" alt=""/><span>厄尔尼诺 × 国电电力</span><b>2/6</b></a>
 </div>
 
-**电力。** 我原先设想厄尔尼诺的新闻也许会引起人们对用电、来水和发电的关注。用同一条搜索曲线去比较四家水电和四家火电企业，没有一家达到初筛条件。长江电力配到两次股价高点，配到低点反而有三次。下一轮，水电组应当单看三峡水位和长江来水，火电组则要把用电高峰和动力煤价格分开。
+**电力。** 厄尔尼诺可能引起人们对用电、来水和发电的关注。用同一条搜索曲线去比较四家水电和四家火电企业，没有一家达到初筛条件。长江电力配到两次股价高点，配到低点反而有三次。研究水电可以单看三峡水位和长江来水，火电组则要把用电高峰和动力煤价格分开。
 
 <div class="peak-grid">
 <a href="/posts/search-interest-plots/chips-000725.svg" target="_blank" rel="noopener"><img src="/posts/search-interest-plots/chips-000725.svg" width="680" height="434" loading="lazy" alt=""/><span>半导体 × 京东方A</span><b>2/6</b></a>
@@ -719,7 +699,7 @@ $$
 
 **显示面板。** 京东方 A 在电子指数两期名单的交集中按权重排第三。我用半导体和芯片股分别对照，前者命中两个高点、两个低点，后者各一个。我更想比较面板涨价、折叠屏与京东方三个词。一个对应产品价格，一个对应新品发布，还有一个直接指向公司。三个词可能在完全不同的日期受到关注。
 
-把厄尔尼诺与发电及空调企业、铜价与电网设备企业、芯片相关词与面板厂商这三项检验放在一起，有 35 对。其中长江电力已在首轮作为对照，另外 34 对来自本轮新增股票。只有芯片股与维信诺、厄尔尼诺与海尔智家、铜价与宏发股份达到初筛条件，各重合三次。宏发股份还配到了两次价格低点。
+35 对跨行业配对中，只有 **3 对**通过初筛。芯片股与维信诺、厄尔尼诺与海尔智家、铜价与宏发股份各重合 3 次。宏发股份还配到了 2 次价格低点。
 
 <div class="peak-grid">
 <a href="/posts/search-interest-plots/chip-stocks-002387.svg" target="_blank" rel="noopener"><img src="/posts/search-interest-plots/chip-stocks-002387.svg" width="680" height="434" loading="lazy" alt=""/><span>芯片股 × 维信诺</span><b>3/6</b></a>
@@ -775,7 +755,7 @@ $$
 
 ### 9.2 指数权重和同行联动
 
-**创新药。** 最初研究猴子与昭衍新药时，我把几家研发服务商放在一起比较。现在加入[中证创新药产业指数](https://oss-ch.csindex.com.cn/static/html/csindex/public/uploads/indices/detail/files/zh_CN/931152factsheet.pdf)中的代表公司，同一份名单里既有恒瑞医药、百济神州，也有药明康德、康龙化成。新药获批、海外授权和实验动物价格对应不同的业务环节。我把药企和研发服务商分开，先看组内公司平时是否一起波动。
+**创新药。** 猴子与昭衍新药的例子说明，同行的选择会影响结论。[中证创新药产业指数](https://oss-ch.csindex.com.cn/static/html/csindex/public/uploads/indices/detail/files/zh_CN/931152factsheet.pdf)的成分股里既有恒瑞医药、百济神州，也有药明康德、康龙化成。新药获批、海外授权和实验动物价格对应不同的业务环节。我把药企和研发服务商分开，先看组内公司平时是否一起波动。
 
 我为七个细分组做了同一项检查。对 265 只股票分别计算每日收盘价的对数变化，减去当天 265 只股票的中位数。然后把目标公司从同行中拿掉，计算其余同行当天变化的中位数。最后比较目标公司和这条同行序列的斯皮尔曼秩相关。122 个日变化按时间平分，前后各 61 个。
 
@@ -846,7 +826,7 @@ $$
 
 </details>
 
-### 9.3 下一批需要核验的搜索词
+### 9.3 行业词、事件词与公司名
 
 整理行业名、公司名和事件词后，共有 491 个不重复的候选词。目前取得了 12 个词的完整日表，余下 479 个还要核实平台是否收录、日期是否齐全。我先列了七组各五个词，方便用同样的地域和时间范围逐组比较。
 
@@ -870,7 +850,7 @@ $$
 
 **一次也看不到。** 在有足够历史可供判断的日期里，有色这个词没有一天严格超过此前 60 个自然日的最高值。一个搜索峰可以比附近几天高出很多，同时低于一个月前的极端值。
 
-我对 12 个词逐日复算。日期从 8 月 29 日开始，确保每一天都有完整的前 60 天记录，截止 12 月 22 日，给样本末尾留出三个交易日。原来的 72 个搜索峰中，有 46 个落在这个可比较的范围里。每个词每天最多计一次，按原始搜索日核对。
+我对 12 个词逐日复算。日期从 8 月 29 日开始，确保每一天都有完整的前 60 天记录，截止 12 月 22 日，给样本末尾留出三个交易日。12 个词共有 72 个搜索峰，其中有 46 个落在这个可比较的范围里。每个词每天最多计一次，按原始搜索日核对。
 
 | 条件 | 词次 | 命中峰数 | 覆盖率 |
 |---|---:|---:|---:|
@@ -880,7 +860,7 @@ $$
 | 连续 3 天上涨 | 109 | 20 / 46 | 43.5% |
 | 前三项任一满足 | 100 | 28 / 46 | 60.9% |
 
-把前三条合并，整段样本需要检查的异常从 28 词次增加到 100 词次，多找回 14 个搜索峰。这里统计的是**搜索峰**。提前一天发出的提醒即使落在同一波热度里，也不会算作同日命中。这正是我想同时保留逐日记录和完整事件经过的原因。
+把前三条合并，需要检查的异常从 28 词次变成了 100 词次，多找回 14 个搜索峰。这里统计的是**搜索峰**。提前一天发出的提醒即使落在同一波热度里，也不会算作同日命中。这正是我想同时保留逐日记录和完整事件经过的原因。
 
 还有一个更直接的限制。12 月 28 日我才第一次拿到这些历史日表。表中的 28 次严格新高，是拿到日表后按原日期复算出来的。要研究当时能否据此行动，必须从每次实际看见数据的时刻重新计时。
 
@@ -900,7 +880,7 @@ $$
 
 只看合计，自然人买卖几乎相抵。拆开以后，中小投资者在净买入，其他自然人在净卖出。选择哪一类人来定义散户，足以改变对同一段行情的解释。这个例子只说明分类的重要性。交易所在特定条件下才公布这类数据，异常期间的合计也无法拆成每天的买卖。
 
-对普通交易日，我会把[股吧](https://guba.eastmoney.com/list%2C600036.html)里新增的讨论者人数、[融资买入额](https://www.sse.com.cn/market/othersdata/margin/detail/index.shtml)占成交额的比例，以及随后披露的[股东户数](https://data.eastmoney.com/gdhs/?type=sza)分开记录。这三项分别描述讨论范围、杠杆交易和持股户数的变化。股东户数要以公告日期判断何时可用，不能回填到统计截止日。
+对普通交易日，我会把[股吧](https://guba.eastmoney.com/list%2C600036.html)里首次参与讨论的人数、[融资买入额](https://www.sse.com.cn/market/othersdata/margin/detail/index.shtml)占成交额的比例，以及随后披露的[股东户数](https://data.eastmoney.com/gdhs/?type=sza)分开记录。这三项分别描述讨论范围、杠杆交易和持股户数的变化。股东户数要以公告日期判断何时可用，不能回填到统计截止日。
 
 行业 ETF 也有可查的持有人结构。例如[华宝中证银行 ETF 2025 年年报第 64 页](https://www.sse.com.cn/disclosure/fund/announcement/c/new/2026-03-31/512800_20260331_88RL.pdf#page=64)显示，年末个人投资者持有 31.04% 的份额。这个比例适合做低频对照。若某天银行股搜索突然升温，单凭 ETF 当天的份额变化，仍然无法确定买方是谁。
 
@@ -910,22 +890,24 @@ $$
 
 最初的排序只得到部分支持。厄尔尼诺与农业股最引人注意的地方，是一批公司集中在同一周创下半年收盘高点。若要求每次都在最突出的搜索峰附近出现局部高点，登海种业和隆平高科比最初选中的中粮糖业、海南橡胶更常重合。招商银行虽然整体相关性较低，按单日局部高点计算却超过海南橡胶。猴子一组还缺逐日数据，暂时无法给它排位。
 
-读完第一轮结果后，我在 43 对观察对象里加了三个条件。原价至少重合 4 次，相对行业价格至少重合 3 次，股价低点至多重合 1 次。以下三对同时满足。条件是看过结果后选的，下一轮要用时间上完全不重叠的数据检验。
+在 72 对通过初筛的同主题配对中，我优先跟踪下表的 **5 对**。搜索峰与收盘高点至少重合 4 次，相对行业 ETF 的价格高点至少重合 3 次，收盘低点至多重合 1 次。这三个条件是在看过部分结果后选定的。要判断关系能否重复，需要用与本文完全不重叠的日期检验。
 
-| 优先复核的配对 | 下一轮要核实的现象 |
+| 搜索词与股票 | 值得核实的现象 |
 |---|---|
-| 厄尔尼诺与登海种业 | 搜索日期早一至两个交易日的现象能否重复 |
-| 厄尔尼诺与隆平高科 | 离开同一轮农业行情后，是否仍常见高点、少见低点 |
+| 厄尔尼诺与登海种业 | 五次重合中有四次搜索早一至两个交易日，这种顺序能否重复 |
+| 厄尔尼诺与隆平高科 | 离开九月的农业行情后，是否仍常见高点、少见低点 |
 | 有色与西部矿业 | 相对行业 ETF 的高点能否继续与搜索峰重合 |
+| 中粮糖业与新希望 | 搜索糖业公司时，哪些行业消息也影响了饲料和养殖企业 |
+| 紫金矿业与云铝股份 | 搜索同行名称与搜索有色，哪一个更常对应云铝股份相对行业的高点 |
 
-把这三个条件原样用在新增的 29 对上，还留下了两对，分别是**中粮糖业与新希望、紫金矿业与云铝股份**。两对都是一家公司的名称配上另一家公司的价格。下一步我会优先查重合当天是否有两家公司共同面对的行业消息，再核对公司名搜索究竟发生在价格变化之前还是之后。
+后两对都是一家公司的名称配上另一家公司的价格。我会先查重合当天是否有两家公司共同面对的行业消息，再核对搜索公司名的时间究竟早于还是晚于价格变化。
 
 我会保留有色与中国铝业、招商银行与同名搜索作为对照。对同一轮行业新闻，只算一次独立事件。如果去掉最大峰就看不到重合，价格低点同样常见，或者相对行业的重合消失，就降低相应配对的跟踪优先级。
 
-除了第九节的 35 个优先词，我还保留了第一轮整理的事件清单。其中厄尔尼诺已有日表，其余联想可在后续逐一复核。
+第九节按行业选择关键词，也可以反过来从具体事件出发，先列出可能受影响的公司，再按日期核实。下表列出这种选法下的候选配对。
 
 <details>
-<summary>展开查看下一批候选搜索词及关联公司</summary>
+<summary>事件词和关联公司的候选配对</summary>
 
 | 搜索词 | 待核实的关联公司 |
 |---|---|
@@ -944,4 +926,4 @@ $$
 
 回到最初那张图。9 月 4 日的搜索指数更高，9 月 8 日的第二波却离两只股票的最高收盘价更近。这两个日期我都会保留。下一次再碰到类似的事件，我想知道的是，在第二波人开始搜索时，第一波的热度有没有传到行业和公司名上，股价又已经走到了哪里。
 
-<script type="module" src="/posts/search-interest-plots/viewer.js?v=sector-212"></script>
+<script type="module" src="/posts/search-interest-plots/viewer.js?v=peaks-269"></script>
