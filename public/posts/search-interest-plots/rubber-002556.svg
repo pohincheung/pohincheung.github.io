@@ -1,0 +1,40 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="680" height="434" viewBox="0 0 680 434" role="img" aria-labelledby="title desc">
+<title id="title">海南橡胶与辉隆股份的局部高点</title>
+<desc id="desc">2026 年 6 月 30 日至 12 月 25 日，123 个交易日。上方蓝线为搜索指数，下方棕线为收盘价。3 次重合，实心点为匹配峰，空心点为未匹配峰。</desc>
+<rect width="680" height="434" rx="11" fill="#fafbfc"/>
+<g font-family="system-ui, PingFang SC, Microsoft YaHei, sans-serif" font-variant-numeric="tabular-nums">
+<text x="26" y="37" fill="#155eaa" font-size="25" font-weight="650">海南橡胶 · 搜索指数</text>
+<text x="654" y="37" text-anchor="end" font-size="22" fill="#4a5d71">846 – 91,731</text>
+<rect x="36" y="53" width="25" height="132" fill="#d4eae5"/>
+<rect x="272" y="53" width="24" height="132" fill="#d4eae5"/>
+<rect x="358" y="53" width="25" height="132" fill="#d4eae5"/>
+<path d="M33 54v130M151 54v130M258 54v130M366 54v130M453 54v130M560 54v130M28 119h624" stroke="#d5e0e8" stroke-dasharray="5 5" fill="none"/>
+<path d="M28 185H652" stroke="#c6d1db" stroke-width="1.5"/>
+<polyline points="28,177 33,177 38,177 43,177 48,171 54,177 59,178 64,178 69,177 74,178 79,177 84,177 89,177 94,177 100,178 105,178 110,178 115,176 120,157 125,167 130,177 135,177 141,178 146,178 151,172 156,169 161,174 166,174 171,167 176,167 181,176 187,176 192,177 197,177 202,177 207,175 212,174 217,170 222,157 227,160 233,161 238,169 243,171 248,170 253,160 258,163 263,164 268,164 274,154 279,138 284,60 289,80 294,109 299,159 304,165 309,171 314,173 320,171 325,174 330,175 335,174 340,172 345,175 350,172 355,174 360,160 366,170 371,129 376,144 381,161 386,161 391,160 396,166 401,172 406,174 412,175 417,174 422,175 427,174 432,174 437,174 442,174 447,174 453,175 458,176 463,176 468,176 473,175 478,177 483,177 488,176 493,176 499,176 504,177 509,177 514,177 519,177 524,177 529,177 534,177 539,177 545,177 550,175 555,177 560,177 565,177 570,177 575,177 580,176 586,174 591,177 596,169 601,170 606,175 611,176 616,177 621,175 626,174 632,176 637,177 642,177 647,178 652,178" stroke="#155eaa" fill="none" stroke-linejoin="round" stroke-linecap="round" stroke-width="3.6"/>
+<circle cx="48" cy="171" r="7.7" fill="#155eaa" stroke="#fff" stroke-width="2.2"/>
+<circle cx="120" cy="157" r="6.1" fill="#fff" stroke="#155eaa" stroke-width="3.6"/>
+<circle cx="171" cy="167" r="6.1" fill="#fff" stroke="#155eaa" stroke-width="3.6"/>
+<circle cx="284" cy="60" r="7.7" fill="#155eaa" stroke="#fff" stroke-width="2.2"/>
+<circle cx="371" cy="129" r="7.7" fill="#155eaa" stroke="#fff" stroke-width="2.2"/>
+<circle cx="596" cy="169" r="6.1" fill="#fff" stroke="#155eaa" stroke-width="3.6"/>
+<text x="26" y="237" fill="#b45025" font-size="25" font-weight="650">辉隆股份 · 收盘价</text>
+<text x="654" y="237" text-anchor="end" font-size="22" fill="#4a5d71">3.88 – 5.70 元</text>
+<rect x="36" y="253" width="25" height="132" fill="#d4eae5"/>
+<rect x="272" y="253" width="24" height="132" fill="#d4eae5"/>
+<rect x="358" y="253" width="25" height="132" fill="#d4eae5"/>
+<path d="M33 254v130M151 254v130M258 254v130M366 254v130M453 254v130M560 254v130M28 319h624" stroke="#d5e0e8" stroke-dasharray="5 5" fill="none"/>
+<path d="M28 385H652" stroke="#c6d1db" stroke-width="1.5"/>
+<polyline points="28,339 33,334 38,331 43,328 48,324 54,331 59,331 64,337 69,332 74,335 79,327 84,322 89,322 94,324 100,327 105,329 110,329 115,319 120,328 125,324 130,322 135,320 141,316 146,313 151,305 156,309 161,309 166,307 171,313 176,299 181,301 187,298 192,307 197,305 202,297 207,286 212,296 217,294 222,303 227,298 233,294 238,292 243,287 248,279 253,283 258,273 263,286 268,289 274,283 279,278 284,266 289,260 294,270 299,280 304,289 309,298 314,295 320,294 325,294 330,290 335,296 340,297 345,300 350,301 355,303 360,301 366,295 371,287 376,298 381,294 386,297 391,305 396,305 401,309 406,310 412,312 417,320 422,318 427,322 432,349 437,351 442,357 447,360 453,353 458,351 463,350 468,349 473,347 478,347 483,348 488,348 493,350 499,353 504,353 509,353 514,356 519,359 524,370 529,369 534,373 539,378 545,375 550,368 555,369 560,368 565,368 570,360 575,373 580,374 586,370 591,373 596,369 601,366 606,363 611,366 616,367 621,368 626,370 632,368 637,367 642,370 647,372 652,373" stroke="#b45025" fill="none" stroke-linejoin="round" stroke-linecap="round" stroke-width="3.6"/>
+<circle cx="48" cy="324" r="7.7" fill="#b45025" stroke="#fff" stroke-width="2.2"/>
+<circle cx="207" cy="286" r="6.1" fill="#fff" stroke="#b45025" stroke-width="3.6"/>
+<circle cx="289" cy="260" r="7.7" fill="#b45025" stroke="#fff" stroke-width="2.2"/>
+<circle cx="371" cy="287" r="7.7" fill="#b45025" stroke="#fff" stroke-width="2.2"/>
+<circle cx="473" cy="347" r="6.1" fill="#fff" stroke="#b45025" stroke-width="3.6"/>
+<circle cx="570" cy="360" r="6.1" fill="#fff" stroke="#b45025" stroke-width="3.6"/>
+<text x="33" y="419" text-anchor="middle" font-size="23" fill="#445972">7月</text>
+<text x="151" y="419" text-anchor="middle" font-size="23" fill="#445972">8月</text>
+<text x="258" y="419" text-anchor="middle" font-size="23" fill="#445972">9月</text>
+<text x="366" y="419" text-anchor="middle" font-size="23" fill="#445972">10月</text>
+<text x="453" y="419" text-anchor="middle" font-size="23" fill="#445972">11月</text>
+<text x="560" y="419" text-anchor="middle" font-size="23" fill="#445972">12月</text>
+</g></svg>

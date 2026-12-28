@@ -1,0 +1,36 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="680" height="434" viewBox="0 0 680 434" role="img" aria-labelledby="title desc">
+<title id="title">厄尔尼诺与海南橡胶的局部高点</title>
+<desc id="desc">2026 年 6 月 30 日至 12 月 25 日，123 个交易日。上方蓝线为搜索指数，下方棕线为收盘价。1 次重合，实心点为匹配峰，空心点为未匹配峰。</desc>
+<rect width="680" height="434" rx="11" fill="#fafbfc"/>
+<g font-family="system-ui, PingFang SC, Microsoft YaHei, sans-serif" font-variant-numeric="tabular-nums">
+<text x="26" y="37" fill="#155eaa" font-size="25" font-weight="650">厄尔尼诺 · 搜索指数</text>
+<text x="654" y="37" text-anchor="end" font-size="22" fill="#4a5d71">15,422 – 1,722,898</text>
+<rect x="358" y="53" width="25" height="132" fill="#d4eae5"/>
+<path d="M33 54v130M151 54v130M258 54v130M366 54v130M453 54v130M560 54v130M28 119h624" stroke="#d5e0e8" stroke-dasharray="5 5" fill="none"/>
+<path d="M28 185H652" stroke="#c6d1db" stroke-width="1.5"/>
+<polyline points="28,177 33,177 38,176 43,171 48,175 54,163 59,174 64,175 69,176 74,165 79,104 84,131 89,168 94,172 100,172 105,174 110,176 115,177 120,178 125,172 130,175 135,176 141,177 146,178 151,167 156,168 161,161 166,171 171,176 176,176 181,177 187,177 192,175 197,177 202,171 207,91 212,110 217,154 222,166 227,167 233,172 238,176 243,174 248,174 253,171 258,172 263,168 268,101 274,60 279,110 284,64 289,111 294,138 299,149 304,160 309,167 314,170 320,169 325,174 330,171 335,173 340,175 345,178 350,176 355,175 360,169 366,166 371,95 376,99 381,161 386,170 391,174 396,175 401,174 406,176 412,174 417,173 422,176 427,176 432,177 437,177 442,176 447,175 453,173 458,172 463,163 468,171 473,173 478,173 483,172 488,173 493,176 499,176 504,177 509,178 514,178 519,178 524,178 529,176 534,174 539,175 545,175 550,176 555,150 560,161 565,170 570,164 575,157 580,161 586,171 591,174 596,174 601,168 606,172 611,174 616,175 621,175 626,176 632,176 637,177 642,177 647,177 652,178" stroke="#155eaa" fill="none" stroke-linejoin="round" stroke-linecap="round" stroke-width="3.6"/>
+<circle cx="79" cy="104" r="6.1" fill="#fff" stroke="#155eaa" stroke-width="3.6"/>
+<circle cx="161" cy="161" r="6.1" fill="#fff" stroke="#155eaa" stroke-width="3.6"/>
+<circle cx="207" cy="91" r="6.1" fill="#fff" stroke="#155eaa" stroke-width="3.6"/>
+<circle cx="274" cy="60" r="6.1" fill="#fff" stroke="#155eaa" stroke-width="3.6"/>
+<circle cx="371" cy="95" r="7.7" fill="#155eaa" stroke="#fff" stroke-width="2.2"/>
+<circle cx="463" cy="163" r="6.1" fill="#fff" stroke="#155eaa" stroke-width="3.6"/>
+<text x="26" y="237" fill="#b45025" font-size="25" font-weight="650">海南橡胶 · 收盘价</text>
+<text x="654" y="237" text-anchor="end" font-size="22" fill="#4a5d71">4.62 – 8.15 元</text>
+<rect x="358" y="253" width="25" height="132" fill="#d4eae5"/>
+<path d="M33 254v130M151 254v130M258 254v130M366 254v130M453 254v130M560 254v130M28 319h624" stroke="#d5e0e8" stroke-dasharray="5 5" fill="none"/>
+<path d="M28 385H652" stroke="#c6d1db" stroke-width="1.5"/>
+<polyline points="28,368 33,364 38,369 43,368 48,366 54,369 59,370 64,371 69,367 74,376 79,370 84,367 89,372 94,378 100,376 105,376 110,374 115,365 120,376 125,373 130,374 135,370 141,369 146,366 151,359 156,357 161,355 166,354 171,349 176,348 181,353 187,349 192,352 197,356 202,351 207,342 212,344 217,325 222,327 227,323 233,328 238,313 243,315 248,309 253,315 258,313 263,315 268,305 274,297 279,292 284,269 289,260 294,287 299,306 304,326 309,332 314,329 320,324 325,327 330,319 335,314 340,310 345,316 350,332 355,339 360,320 366,315 371,293 376,283 381,288 386,302 391,325 396,307 401,317 406,317 412,319 417,328 422,327 427,336 432,350 437,346 442,362 447,363 453,360 458,359 463,357 468,356 473,358 478,357 483,352 488,344 493,352 499,350 504,356 509,361 514,362 519,366 524,369 529,366 534,356 539,362 545,360 550,355 555,346 560,348 565,342 570,348 575,354 580,346 586,341 591,347 596,340 601,338 606,338 611,336 616,339 621,336 626,337 632,339 637,341 642,346 647,346 652,352" stroke="#b45025" fill="none" stroke-linejoin="round" stroke-linecap="round" stroke-width="3.6"/>
+<circle cx="115" cy="365" r="6.1" fill="#fff" stroke="#b45025" stroke-width="3.6"/>
+<circle cx="289" cy="260" r="6.1" fill="#fff" stroke="#b45025" stroke-width="3.6"/>
+<circle cx="340" cy="310" r="6.1" fill="#fff" stroke="#b45025" stroke-width="3.6"/>
+<circle cx="376" cy="283" r="7.7" fill="#b45025" stroke="#fff" stroke-width="2.2"/>
+<circle cx="488" cy="344" r="6.1" fill="#fff" stroke="#b45025" stroke-width="3.6"/>
+<circle cx="611" cy="336" r="6.1" fill="#fff" stroke="#b45025" stroke-width="3.6"/>
+<text x="33" y="419" text-anchor="middle" font-size="23" fill="#445972">7月</text>
+<text x="151" y="419" text-anchor="middle" font-size="23" fill="#445972">8月</text>
+<text x="258" y="419" text-anchor="middle" font-size="23" fill="#445972">9月</text>
+<text x="366" y="419" text-anchor="middle" font-size="23" fill="#445972">10月</text>
+<text x="453" y="419" text-anchor="middle" font-size="23" fill="#445972">11月</text>
+<text x="560" y="419" text-anchor="middle" font-size="23" fill="#445972">12月</text>
+</g></svg>

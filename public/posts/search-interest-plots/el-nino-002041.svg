@@ -1,0 +1,44 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="680" height="434" viewBox="0 0 680 434" role="img" aria-labelledby="title desc">
+<title id="title">厄尔尼诺与登海种业的局部高点</title>
+<desc id="desc">2026 年 6 月 30 日至 12 月 25 日，123 个交易日。上方蓝线为搜索指数，下方棕线为收盘价。5 次重合，实心点为匹配峰，空心点为未匹配峰。</desc>
+<rect width="680" height="434" rx="11" fill="#fafbfc"/>
+<g font-family="system-ui, PingFang SC, Microsoft YaHei, sans-serif" font-variant-numeric="tabular-nums">
+<text x="26" y="37" fill="#155eaa" font-size="25" font-weight="650">厄尔尼诺 · 搜索指数</text>
+<text x="654" y="37" text-anchor="end" font-size="22" fill="#4a5d71">15,422 – 1,722,898</text>
+<rect x="67" y="53" width="24" height="132" fill="#d4eae5"/>
+<rect x="149" y="53" width="24" height="132" fill="#d4eae5"/>
+<rect x="261" y="53" width="25" height="132" fill="#d4eae5"/>
+<rect x="358" y="53" width="25" height="132" fill="#d4eae5"/>
+<rect x="451" y="53" width="24" height="132" fill="#d4eae5"/>
+<path d="M33 54v130M151 54v130M258 54v130M366 54v130M453 54v130M560 54v130M28 119h624" stroke="#d5e0e8" stroke-dasharray="5 5" fill="none"/>
+<path d="M28 185H652" stroke="#c6d1db" stroke-width="1.5"/>
+<polyline points="28,177 33,177 38,176 43,171 48,175 54,163 59,174 64,175 69,176 74,165 79,104 84,131 89,168 94,172 100,172 105,174 110,176 115,177 120,178 125,172 130,175 135,176 141,177 146,178 151,167 156,168 161,161 166,171 171,176 176,176 181,177 187,177 192,175 197,177 202,171 207,91 212,110 217,154 222,166 227,167 233,172 238,176 243,174 248,174 253,171 258,172 263,168 268,101 274,60 279,110 284,64 289,111 294,138 299,149 304,160 309,167 314,170 320,169 325,174 330,171 335,173 340,175 345,178 350,176 355,175 360,169 366,166 371,95 376,99 381,161 386,170 391,174 396,175 401,174 406,176 412,174 417,173 422,176 427,176 432,177 437,177 442,176 447,175 453,173 458,172 463,163 468,171 473,173 478,173 483,172 488,173 493,176 499,176 504,177 509,178 514,178 519,178 524,178 529,176 534,174 539,175 545,175 550,176 555,150 560,161 565,170 570,164 575,157 580,161 586,171 591,174 596,174 601,168 606,172 611,174 616,175 621,175 626,176 632,176 637,177 642,177 647,177 652,178" stroke="#155eaa" fill="none" stroke-linejoin="round" stroke-linecap="round" stroke-width="3.6"/>
+<circle cx="79" cy="104" r="7.7" fill="#155eaa" stroke="#fff" stroke-width="2.2"/>
+<circle cx="161" cy="161" r="7.7" fill="#155eaa" stroke="#fff" stroke-width="2.2"/>
+<circle cx="207" cy="91" r="6.1" fill="#fff" stroke="#155eaa" stroke-width="3.6"/>
+<circle cx="274" cy="60" r="7.7" fill="#155eaa" stroke="#fff" stroke-width="2.2"/>
+<circle cx="371" cy="95" r="7.7" fill="#155eaa" stroke="#fff" stroke-width="2.2"/>
+<circle cx="463" cy="163" r="7.7" fill="#155eaa" stroke="#fff" stroke-width="2.2"/>
+<text x="26" y="237" fill="#b45025" font-size="25" font-weight="650">登海种业 · 收盘价</text>
+<text x="654" y="237" text-anchor="end" font-size="22" fill="#4a5d71">7.87 – 12.02 元</text>
+<rect x="67" y="253" width="24" height="132" fill="#d4eae5"/>
+<rect x="149" y="253" width="24" height="132" fill="#d4eae5"/>
+<rect x="261" y="253" width="25" height="132" fill="#d4eae5"/>
+<rect x="358" y="253" width="25" height="132" fill="#d4eae5"/>
+<rect x="451" y="253" width="24" height="132" fill="#d4eae5"/>
+<path d="M33 254v130M151 254v130M258 254v130M366 254v130M453 254v130M560 254v130M28 319h624" stroke="#d5e0e8" stroke-dasharray="5 5" fill="none"/>
+<path d="M28 385H652" stroke="#c6d1db" stroke-width="1.5"/>
+<polyline points="28,378 33,372 38,373 43,370 48,369 54,372 59,371 64,373 69,369 74,368 79,362 84,357 89,359 94,365 100,363 105,365 110,363 115,357 120,365 125,362 130,362 135,359 141,356 146,352 151,348 156,352 161,353 166,342 171,348 176,347 181,354 187,353 192,356 197,361 202,348 207,323 212,320 217,312 222,338 227,312 233,283 238,295 243,282 248,283 253,295 258,264 263,293 268,305 274,290 279,273 284,260 289,270 294,285 299,296 304,314 309,325 314,323 320,306 325,309 330,301 335,304 340,311 345,319 350,334 355,337 360,311 366,314 371,295 376,320 381,321 386,326 391,339 396,340 401,347 406,344 412,343 417,353 422,350 427,352 432,357 437,358 442,361 447,364 453,362 458,359 463,353 468,352 473,345 478,351 483,350 488,351 493,355 499,357 504,362 509,365 514,368 519,373 524,376 529,367 534,369 539,372 545,369 550,362 555,358 560,361 565,358 570,359 575,362 580,360 586,352 591,356 596,355 601,351 606,350 611,352 616,351 621,352 626,356 632,352 637,348 642,353 647,354 652,357" stroke="#b45025" fill="none" stroke-linejoin="round" stroke-linecap="round" stroke-width="3.6"/>
+<circle cx="84" cy="357" r="7.7" fill="#b45025" stroke="#fff" stroke-width="2.2"/>
+<circle cx="166" cy="342" r="7.7" fill="#b45025" stroke="#fff" stroke-width="2.2"/>
+<circle cx="284" cy="260" r="7.7" fill="#b45025" stroke="#fff" stroke-width="2.2"/>
+<circle cx="330" cy="301" r="6.1" fill="#fff" stroke="#b45025" stroke-width="3.6"/>
+<circle cx="371" cy="295" r="7.7" fill="#b45025" stroke="#fff" stroke-width="2.2"/>
+<circle cx="473" cy="345" r="7.7" fill="#b45025" stroke="#fff" stroke-width="2.2"/>
+<text x="33" y="419" text-anchor="middle" font-size="23" fill="#445972">7月</text>
+<text x="151" y="419" text-anchor="middle" font-size="23" fill="#445972">8月</text>
+<text x="258" y="419" text-anchor="middle" font-size="23" fill="#445972">9月</text>
+<text x="366" y="419" text-anchor="middle" font-size="23" fill="#445972">10月</text>
+<text x="453" y="419" text-anchor="middle" font-size="23" fill="#445972">11月</text>
+<text x="560" y="419" text-anchor="middle" font-size="23" fill="#445972">12月</text>
+</g></svg>

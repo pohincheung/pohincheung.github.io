@@ -1,0 +1,40 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="680" height="434" viewBox="0 0 680 434" role="img" aria-labelledby="title desc">
+<title id="title">中芯国际与澜起科技的局部高点</title>
+<desc id="desc">2026 年 6 月 30 日至 12 月 25 日，123 个交易日。上方蓝线为搜索指数，下方棕线为收盘价。3 次重合，实心点为匹配峰，空心点为未匹配峰。</desc>
+<rect width="680" height="434" rx="11" fill="#fafbfc"/>
+<g font-family="system-ui, PingFang SC, Microsoft YaHei, sans-serif" font-variant-numeric="tabular-nums">
+<text x="26" y="37" fill="#155eaa" font-size="25" font-weight="650">中芯国际 · 搜索指数</text>
+<text x="654" y="37" text-anchor="end" font-size="22" fill="#4a5d71">7,481 – 108,588</text>
+<rect x="52" y="53" width="24" height="132" fill="#d4eae5"/>
+<rect x="108" y="53" width="24" height="132" fill="#d4eae5"/>
+<rect x="179" y="53" width="25" height="132" fill="#d4eae5"/>
+<path d="M33 54v130M151 54v130M258 54v130M366 54v130M453 54v130M560 54v130M28 119h624" stroke="#d5e0e8" stroke-dasharray="5 5" fill="none"/>
+<path d="M28 185H652" stroke="#c6d1db" stroke-width="1.5"/>
+<polyline points="28,161 33,159 38,168 43,169 48,171 54,171 59,171 64,130 69,147 74,159 79,165 84,163 89,161 94,158 100,155 105,163 110,158 115,137 120,60 125,144 130,161 135,170 141,170 146,169 151,173 156,174 161,174 166,174 171,175 176,174 181,176 187,174 192,107 197,164 202,175 207,175 212,176 217,175 222,166 227,169 233,172 238,168 243,172 248,175 253,177 258,177 263,176 268,175 274,177 279,173 284,169 289,174 294,176 299,175 304,174 309,175 314,174 320,176 325,175 330,177 335,173 340,175 345,170 350,177 355,178 360,177 366,174 371,177 376,177 381,170 386,161 391,136 396,171 401,172 406,174 412,173 417,170 422,174 427,172 432,174 437,172 442,174 447,173 453,176 458,173 463,173 468,173 473,172 478,176 483,176 488,176 493,163 499,168 504,171 509,168 514,163 519,163 524,166 529,167 534,168 539,167 545,169 550,169 555,170 560,172 565,170 570,167 575,170 580,173 586,171 591,162 596,164 601,171 606,171 611,168 616,122 621,154 626,169 632,174 637,172 642,161 647,165 652,166" stroke="#155eaa" fill="none" stroke-linejoin="round" stroke-linecap="round" stroke-width="3.6"/>
+<circle cx="64" cy="130" r="7.7" fill="#155eaa" stroke="#fff" stroke-width="2.2"/>
+<circle cx="120" cy="60" r="7.7" fill="#155eaa" stroke="#fff" stroke-width="2.2"/>
+<circle cx="192" cy="107" r="7.7" fill="#155eaa" stroke="#fff" stroke-width="2.2"/>
+<circle cx="284" cy="169" r="6.1" fill="#fff" stroke="#155eaa" stroke-width="3.6"/>
+<circle cx="391" cy="136" r="6.1" fill="#fff" stroke="#155eaa" stroke-width="3.6"/>
+<circle cx="616" cy="122" r="6.1" fill="#fff" stroke="#155eaa" stroke-width="3.6"/>
+<text x="26" y="237" fill="#b45025" font-size="25" font-weight="650">澜起科技 · 收盘价</text>
+<text x="654" y="237" text-anchor="end" font-size="22" fill="#4a5d71">124.90 – 315.89 元</text>
+<rect x="52" y="253" width="24" height="132" fill="#d4eae5"/>
+<rect x="108" y="253" width="24" height="132" fill="#d4eae5"/>
+<rect x="179" y="253" width="25" height="132" fill="#d4eae5"/>
+<path d="M33 254v130M151 254v130M258 254v130M366 254v130M453 254v130M560 254v130M28 319h624" stroke="#d5e0e8" stroke-dasharray="5 5" fill="none"/>
+<path d="M28 385H652" stroke="#c6d1db" stroke-width="1.5"/>
+<polyline points="28,264 33,260 38,289 43,290 48,289 54,299 59,302 64,279 69,290 74,299 79,288 84,299 89,325 94,342 100,338 105,319 110,317 115,316 120,311 125,315 130,328 135,327 141,334 146,329 151,338 156,330 161,324 166,326 171,322 176,327 181,327 187,322 192,325 197,324 202,317 207,320 212,332 217,332 222,331 227,337 233,335 238,331 243,318 248,324 253,329 258,333 263,336 268,338 274,339 279,333 284,334 289,335 294,334 299,337 304,341 309,339 314,332 320,335 325,330 330,325 335,318 340,317 345,323 350,326 355,324 360,330 366,333 371,333 376,337 381,341 386,348 391,354 396,351 401,353 406,351 412,345 417,347 422,344 427,352 432,354 437,347 442,352 447,357 453,353 458,362 463,351 468,354 473,362 478,363 483,360 488,355 493,355 499,362 504,369 509,374 514,370 519,370 524,376 529,373 534,373 539,377 545,378 550,366 555,360 560,361 565,359 570,360 575,364 580,369 586,366 591,365 596,364 601,366 606,369 611,368 616,365 621,363 626,363 632,364 637,368 642,372 647,370 652,371" stroke="#b45025" fill="none" stroke-linejoin="round" stroke-linecap="round" stroke-width="3.6"/>
+<circle cx="64" cy="279" r="7.7" fill="#b45025" stroke="#fff" stroke-width="2.2"/>
+<circle cx="120" cy="311" r="7.7" fill="#b45025" stroke="#fff" stroke-width="2.2"/>
+<circle cx="202" cy="317" r="7.7" fill="#b45025" stroke="#fff" stroke-width="2.2"/>
+<circle cx="243" cy="318" r="6.1" fill="#fff" stroke="#b45025" stroke-width="3.6"/>
+<circle cx="340" cy="317" r="6.1" fill="#fff" stroke="#b45025" stroke-width="3.6"/>
+<circle cx="463" cy="351" r="6.1" fill="#fff" stroke="#b45025" stroke-width="3.6"/>
+<text x="33" y="419" text-anchor="middle" font-size="23" fill="#445972">7月</text>
+<text x="151" y="419" text-anchor="middle" font-size="23" fill="#445972">8月</text>
+<text x="258" y="419" text-anchor="middle" font-size="23" fill="#445972">9月</text>
+<text x="366" y="419" text-anchor="middle" font-size="23" fill="#445972">10月</text>
+<text x="453" y="419" text-anchor="middle" font-size="23" fill="#445972">11月</text>
+<text x="560" y="419" text-anchor="middle" font-size="23" fill="#445972">12月</text>
+</g></svg>

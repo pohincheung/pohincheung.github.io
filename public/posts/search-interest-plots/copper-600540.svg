@@ -1,0 +1,42 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="680" height="434" viewBox="0 0 680 434" role="img" aria-labelledby="title desc">
+<title id="title">铜价与新赛股份的局部高点</title>
+<desc id="desc">2026 年 6 月 30 日至 12 月 25 日，123 个交易日。上方蓝线为搜索指数，下方棕线为收盘价。4 次重合，实心点为匹配峰，空心点为未匹配峰。</desc>
+<rect width="680" height="434" rx="11" fill="#fafbfc"/>
+<g font-family="system-ui, PingFang SC, Microsoft YaHei, sans-serif" font-variant-numeric="tabular-nums">
+<text x="26" y="37" fill="#155eaa" font-size="25" font-weight="650">铜价 · 搜索指数</text>
+<text x="654" y="37" text-anchor="end" font-size="22" fill="#4a5d71">58,408 – 434,615</text>
+<rect x="77" y="53" width="25" height="132" fill="#d4eae5"/>
+<rect x="190" y="53" width="24" height="132" fill="#d4eae5"/>
+<rect x="287" y="53" width="24" height="132" fill="#d4eae5"/>
+<rect x="466" y="53" width="24" height="132" fill="#d4eae5"/>
+<path d="M33 54v130M151 54v130M258 54v130M366 54v130M453 54v130M560 54v130M28 119h624" stroke="#d5e0e8" stroke-dasharray="5 5" fill="none"/>
+<path d="M28 185H652" stroke="#c6d1db" stroke-width="1.5"/>
+<polyline points="28,160 33,160 38,164 43,167 48,168 54,172 59,173 64,171 69,166 74,173 79,171 84,168 89,133 94,165 100,173 105,171 110,147 115,168 120,170 125,174 130,172 135,175 141,176 146,177 151,176 156,173 161,166 166,159 171,162 176,164 181,164 187,168 192,171 197,175 202,156 207,162 212,168 217,171 222,171 227,173 233,174 238,166 243,171 248,176 253,165 258,164 263,170 268,173 274,172 279,173 284,157 289,148 294,138 299,84 304,152 309,147 314,159 320,162 325,166 330,167 335,165 340,165 345,173 350,170 355,166 360,171 366,169 371,173 376,170 381,171 386,174 391,169 396,169 401,177 406,177 412,178 417,176 422,171 427,175 432,177 437,162 442,174 447,171 453,170 458,169 463,166 468,161 473,150 478,146 483,169 488,171 493,171 499,170 504,156 509,157 514,135 519,78 524,79 529,88 534,94 539,60 545,74 550,84 555,121 560,134 565,129 570,132 575,131 580,122 586,142 591,156 596,151 601,154 606,144 611,143 616,136 621,145 626,150 632,152 637,155 642,162 647,164 652,162" stroke="#155eaa" fill="none" stroke-linejoin="round" stroke-linecap="round" stroke-width="3.6"/>
+<circle cx="89" cy="133" r="7.7" fill="#155eaa" stroke="#fff" stroke-width="2.2"/>
+<circle cx="166" cy="159" r="6.1" fill="#fff" stroke="#155eaa" stroke-width="3.6"/>
+<circle cx="202" cy="156" r="7.7" fill="#155eaa" stroke="#fff" stroke-width="2.2"/>
+<circle cx="299" cy="84" r="7.7" fill="#155eaa" stroke="#fff" stroke-width="2.2"/>
+<circle cx="478" cy="146" r="7.7" fill="#155eaa" stroke="#fff" stroke-width="2.2"/>
+<circle cx="539" cy="60" r="6.1" fill="#fff" stroke="#155eaa" stroke-width="3.6"/>
+<text x="26" y="237" fill="#b45025" font-size="25" font-weight="650">新赛股份 · 收盘价</text>
+<text x="654" y="237" text-anchor="end" font-size="22" fill="#4a5d71">3.17 – 7.21 元</text>
+<rect x="77" y="253" width="25" height="132" fill="#d4eae5"/>
+<rect x="190" y="253" width="24" height="132" fill="#d4eae5"/>
+<rect x="287" y="253" width="24" height="132" fill="#d4eae5"/>
+<rect x="466" y="253" width="24" height="132" fill="#d4eae5"/>
+<path d="M33 254v130M151 254v130M258 254v130M366 254v130M453 254v130M560 254v130M28 319h624" stroke="#d5e0e8" stroke-dasharray="5 5" fill="none"/>
+<path d="M28 385H652" stroke="#c6d1db" stroke-width="1.5"/>
+<polyline points="28,374 33,370 38,371 43,370 48,370 54,374 59,374 64,376 69,372 74,375 79,373 84,372 89,370 94,374 100,377 105,378 110,378 115,372 120,377 125,372 130,372 135,370 141,371 146,369 151,359 156,358 161,357 166,356 171,357 176,353 181,355 187,352 192,354 197,358 202,353 207,345 212,354 217,352 222,355 227,352 233,351 238,349 243,337 248,323 253,308 258,292 263,274 268,294 274,292 279,274 284,279 289,260 294,279 299,298 304,306 309,319 314,317 320,311 325,311 330,306 335,294 340,301 345,312 350,306 355,305 360,309 366,312 371,302 376,318 381,314 386,321 391,330 396,330 401,337 406,338 412,333 417,341 422,341 427,345 432,349 437,349 442,349 447,355 453,353 458,353 463,351 468,349 473,337 478,326 483,330 488,334 493,337 499,343 504,348 509,353 514,355 519,359 524,358 529,355 534,356 539,360 545,356 550,354 555,349 560,352 565,349 570,351 575,354 580,356 586,350 591,355 596,352 601,349 606,348 611,352 616,352 621,353 626,354 632,353 637,353 642,357 647,358 652,362" stroke="#b45025" fill="none" stroke-linejoin="round" stroke-linecap="round" stroke-width="3.6"/>
+<circle cx="89" cy="370" r="7.7" fill="#b45025" stroke="#fff" stroke-width="2.2"/>
+<circle cx="207" cy="345" r="7.7" fill="#b45025" stroke="#fff" stroke-width="2.2"/>
+<circle cx="289" cy="260" r="7.7" fill="#b45025" stroke="#fff" stroke-width="2.2"/>
+<circle cx="335" cy="294" r="6.1" fill="#fff" stroke="#b45025" stroke-width="3.6"/>
+<circle cx="478" cy="326" r="7.7" fill="#b45025" stroke="#fff" stroke-width="2.2"/>
+<circle cx="606" cy="348" r="6.1" fill="#fff" stroke="#b45025" stroke-width="3.6"/>
+<text x="33" y="419" text-anchor="middle" font-size="23" fill="#445972">7月</text>
+<text x="151" y="419" text-anchor="middle" font-size="23" fill="#445972">8月</text>
+<text x="258" y="419" text-anchor="middle" font-size="23" fill="#445972">9月</text>
+<text x="366" y="419" text-anchor="middle" font-size="23" fill="#445972">10月</text>
+<text x="453" y="419" text-anchor="middle" font-size="23" fill="#445972">11月</text>
+<text x="560" y="419" text-anchor="middle" font-size="23" fill="#445972">12月</text>
+</g></svg>

@@ -1,0 +1,40 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="680" height="434" viewBox="0 0 680 434" role="img" aria-labelledby="title desc">
+<title id="title">中粮糖业与北大荒的局部高点</title>
+<desc id="desc">2026 年 6 月 30 日至 12 月 25 日，123 个交易日。上方蓝线为搜索指数，下方棕线为收盘价。3 次重合，实心点为匹配峰，空心点为未匹配峰。</desc>
+<rect width="680" height="434" rx="11" fill="#fafbfc"/>
+<g font-family="system-ui, PingFang SC, Microsoft YaHei, sans-serif" font-variant-numeric="tabular-nums">
+<text x="26" y="37" fill="#155eaa" font-size="25" font-weight="650">中粮糖业 · 搜索指数</text>
+<text x="654" y="37" text-anchor="end" font-size="22" fill="#4a5d71">537 – 101,794</text>
+<rect x="41" y="53" width="25" height="132" fill="#d4eae5"/>
+<rect x="190" y="53" width="24" height="132" fill="#d4eae5"/>
+<rect x="272" y="53" width="24" height="132" fill="#d4eae5"/>
+<path d="M33 54v130M151 54v130M258 54v130M366 54v130M453 54v130M560 54v130M28 119h624" stroke="#d5e0e8" stroke-dasharray="5 5" fill="none"/>
+<path d="M28 185H652" stroke="#c6d1db" stroke-width="1.5"/>
+<polyline points="28,176 33,176 38,177 43,175 48,175 54,169 59,176 64,177 69,177 74,177 79,177 84,177 89,177 94,177 100,176 105,176 110,176 115,175 120,170 125,174 130,176 135,175 141,173 146,175 151,172 156,171 161,175 166,169 171,172 176,169 181,172 187,174 192,175 197,176 202,153 207,154 212,164 217,168 222,167 227,164 233,168 238,172 243,172 248,155 253,166 258,147 263,160 268,158 274,158 279,123 284,60 289,77 294,121 299,148 304,161 309,154 314,167 320,171 325,173 330,172 335,174 340,175 345,175 350,175 355,175 360,174 366,173 371,172 376,170 381,172 386,170 391,173 396,175 401,167 406,173 412,175 417,175 422,175 427,176 432,176 437,176 442,176 447,176 453,177 458,177 463,177 468,176 473,175 478,170 483,177 488,177 493,176 499,177 504,177 509,177 514,178 519,178 524,177 529,177 534,177 539,173 545,177 550,177 555,177 560,175 565,176 570,177 575,176 580,177 586,171 591,177 596,177 601,176 606,177 611,178 616,178 621,178 626,178 632,178 637,178 642,178 647,178 652,178" stroke="#155eaa" fill="none" stroke-linejoin="round" stroke-linecap="round" stroke-width="3.6"/>
+<circle cx="54" cy="169" r="7.7" fill="#155eaa" stroke="#fff" stroke-width="2.2"/>
+<circle cx="202" cy="153" r="7.7" fill="#155eaa" stroke="#fff" stroke-width="2.2"/>
+<circle cx="284" cy="60" r="7.7" fill="#155eaa" stroke="#fff" stroke-width="2.2"/>
+<circle cx="478" cy="170" r="6.1" fill="#fff" stroke="#155eaa" stroke-width="3.6"/>
+<circle cx="539" cy="173" r="6.1" fill="#fff" stroke="#155eaa" stroke-width="3.6"/>
+<circle cx="586" cy="171" r="6.1" fill="#fff" stroke="#155eaa" stroke-width="3.6"/>
+<text x="26" y="237" fill="#b45025" font-size="25" font-weight="650">北大荒 · 收盘价</text>
+<text x="654" y="237" text-anchor="end" font-size="22" fill="#4a5d71">10.84 – 14.06 元</text>
+<rect x="41" y="253" width="25" height="132" fill="#d4eae5"/>
+<rect x="190" y="253" width="24" height="132" fill="#d4eae5"/>
+<rect x="272" y="253" width="24" height="132" fill="#d4eae5"/>
+<path d="M33 254v130M151 254v130M258 254v130M366 254v130M453 254v130M560 254v130M28 319h624" stroke="#d5e0e8" stroke-dasharray="5 5" fill="none"/>
+<path d="M28 385H652" stroke="#c6d1db" stroke-width="1.5"/>
+<polyline points="28,378 33,371 38,363 43,359 48,352 54,361 59,345 64,338 69,338 74,343 79,356 84,352 89,356 94,359 100,348 105,352 110,336 115,333 120,339 125,334 130,337 135,328 141,320 146,323 151,320 156,325 161,329 166,328 171,333 176,328 181,334 187,334 192,334 197,341 202,327 207,282 212,267 217,287 222,316 227,307 233,292 238,297 243,278 248,283 253,303 258,267 263,311 268,311 274,295 279,287 284,260 289,265 294,282 299,297 304,311 309,323 314,319 320,315 325,312 330,305 335,295 340,308 345,318 350,322 355,320 360,312 366,312 371,293 376,309 381,294 386,294 391,294 396,290 401,287 406,276 412,275 417,271 422,267 427,268 432,286 437,282 442,284 447,291 453,274 458,267 463,266 468,277 473,272 478,281 483,284 488,289 493,292 499,286 504,281 509,292 514,294 519,302 524,309 529,300 534,303 539,289 545,301 550,293 555,292 560,298 565,299 570,301 575,303 580,295 586,287 591,298 596,303 601,288 606,288 611,278 616,285 621,289 626,289 632,286 637,287 642,292 647,294 652,283" stroke="#b45025" fill="none" stroke-linejoin="round" stroke-linecap="round" stroke-width="3.6"/>
+<circle cx="64" cy="338" r="7.7" fill="#b45025" stroke="#fff" stroke-width="2.2"/>
+<circle cx="212" cy="267" r="7.7" fill="#b45025" stroke="#fff" stroke-width="2.2"/>
+<circle cx="284" cy="260" r="7.7" fill="#b45025" stroke="#fff" stroke-width="2.2"/>
+<circle cx="335" cy="295" r="6.1" fill="#fff" stroke="#b45025" stroke-width="3.6"/>
+<circle cx="422" cy="267" r="6.1" fill="#fff" stroke="#b45025" stroke-width="3.6"/>
+<circle cx="463" cy="266" r="6.1" fill="#fff" stroke="#b45025" stroke-width="3.6"/>
+<text x="33" y="419" text-anchor="middle" font-size="23" fill="#445972">7月</text>
+<text x="151" y="419" text-anchor="middle" font-size="23" fill="#445972">8月</text>
+<text x="258" y="419" text-anchor="middle" font-size="23" fill="#445972">9月</text>
+<text x="366" y="419" text-anchor="middle" font-size="23" fill="#445972">10月</text>
+<text x="453" y="419" text-anchor="middle" font-size="23" fill="#445972">11月</text>
+<text x="560" y="419" text-anchor="middle" font-size="23" fill="#445972">12月</text>
+</g></svg>

@@ -1,0 +1,40 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="680" height="434" viewBox="0 0 680 434" role="img" aria-labelledby="title desc">
+<title id="title">有色与北方稀土的局部高点</title>
+<desc id="desc">2026 年 6 月 30 日至 12 月 25 日，123 个交易日。上方蓝线为搜索指数，下方棕线为收盘价。3 次重合，实心点为匹配峰，空心点为未匹配峰。</desc>
+<rect width="680" height="434" rx="11" fill="#fafbfc"/>
+<g font-family="system-ui, PingFang SC, Microsoft YaHei, sans-serif" font-variant-numeric="tabular-nums">
+<text x="26" y="37" fill="#155eaa" font-size="25" font-weight="650">有色 · 搜索指数</text>
+<text x="654" y="37" text-anchor="end" font-size="22" fill="#4a5d71">49,591 – 181,647</text>
+<rect x="159" y="53" width="24" height="132" fill="#d4eae5"/>
+<rect x="364" y="53" width="24" height="132" fill="#d4eae5"/>
+<rect x="420" y="53" width="24" height="132" fill="#d4eae5"/>
+<path d="M33 54v130M151 54v130M258 54v130M366 54v130M453 54v130M560 54v130M28 119h624" stroke="#d5e0e8" stroke-dasharray="5 5" fill="none"/>
+<path d="M28 185H652" stroke="#c6d1db" stroke-width="1.5"/>
+<polyline points="28,116 33,127 38,123 43,131 48,83 54,137 59,141 64,120 69,149 74,134 79,139 84,145 89,151 94,145 100,142 105,147 110,91 115,81 120,130 125,143 130,134 135,132 141,110 146,133 151,131 156,141 161,111 166,81 171,60 176,87 181,70 187,98 192,95 197,117 202,125 207,129 212,136 217,124 222,125 227,119 233,130 238,108 243,116 248,131 253,119 258,131 263,146 268,138 274,145 279,143 284,90 289,129 294,149 299,143 304,156 309,160 314,159 320,150 325,157 330,156 335,157 340,165 345,152 350,158 355,163 360,171 366,158 371,160 376,144 381,147 386,163 391,146 396,160 401,164 406,152 412,165 417,161 422,160 427,158 432,146 437,160 442,157 447,153 453,159 458,163 463,164 468,155 473,164 478,167 483,166 488,163 493,165 499,162 504,166 509,166 514,162 519,164 524,161 529,165 534,165 539,164 545,165 550,168 555,156 560,161 565,164 570,170 575,171 580,174 586,175 591,178 596,175 601,174 606,177 611,170 616,162 621,159 626,167 632,163 637,173 642,172 647,173 652,172" stroke="#155eaa" fill="none" stroke-linejoin="round" stroke-linecap="round" stroke-width="3.6"/>
+<circle cx="48" cy="83" r="6.1" fill="#fff" stroke="#155eaa" stroke-width="3.6"/>
+<circle cx="115" cy="81" r="6.1" fill="#fff" stroke="#155eaa" stroke-width="3.6"/>
+<circle cx="171" cy="60" r="7.7" fill="#155eaa" stroke="#fff" stroke-width="2.2"/>
+<circle cx="284" cy="90" r="6.1" fill="#fff" stroke="#155eaa" stroke-width="3.6"/>
+<circle cx="376" cy="144" r="7.7" fill="#155eaa" stroke="#fff" stroke-width="2.2"/>
+<circle cx="432" cy="146" r="7.7" fill="#155eaa" stroke="#fff" stroke-width="2.2"/>
+<text x="26" y="237" fill="#b45025" font-size="25" font-weight="650">北方稀土 · 收盘价</text>
+<text x="654" y="237" text-anchor="end" font-size="22" fill="#4a5d71">30.89 – 48.57 元</text>
+<rect x="159" y="253" width="24" height="132" fill="#d4eae5"/>
+<rect x="364" y="253" width="24" height="132" fill="#d4eae5"/>
+<rect x="420" y="253" width="24" height="132" fill="#d4eae5"/>
+<path d="M33 254v130M151 254v130M258 254v130M366 254v130M453 254v130M560 254v130M28 319h624" stroke="#d5e0e8" stroke-dasharray="5 5" fill="none"/>
+<path d="M28 385H652" stroke="#c6d1db" stroke-width="1.5"/>
+<polyline points="28,263 33,267 38,262 43,260 48,268 54,267 59,277 64,297 69,300 74,324 79,318 84,320 89,325 94,334 100,333 105,321 110,323 115,315 120,324 125,321 130,324 135,322 141,323 146,319 151,317 156,314 161,305 166,304 171,290 176,293 181,305 187,304 192,310 197,299 202,299 207,303 212,310 217,319 222,316 227,314 233,318 238,317 243,311 248,313 253,313 258,316 263,323 268,324 274,326 279,325 284,324 289,325 294,329 299,334 304,336 309,335 314,334 320,339 325,338 330,331 335,331 340,334 345,337 350,347 355,348 360,349 366,354 371,351 376,352 381,343 386,352 391,350 396,348 401,349 406,347 412,345 417,345 422,340 427,342 432,348 437,347 442,349 447,356 453,348 458,346 463,341 468,338 473,342 478,342 483,341 488,338 493,340 499,342 504,353 509,370 514,372 519,366 524,371 529,368 534,374 539,374 545,378 550,368 555,367 560,345 565,346 570,352 575,359 580,362 586,358 591,357 596,354 601,359 606,358 611,359 616,361 621,363 626,365 632,362 637,351 642,350 647,352 652,344" stroke="#b45025" fill="none" stroke-linejoin="round" stroke-linecap="round" stroke-width="3.6"/>
+<circle cx="171" cy="290" r="7.7" fill="#b45025" stroke="#fff" stroke-width="2.2"/>
+<circle cx="381" cy="343" r="7.7" fill="#b45025" stroke="#fff" stroke-width="2.2"/>
+<circle cx="422" cy="340" r="7.7" fill="#b45025" stroke="#fff" stroke-width="2.2"/>
+<circle cx="468" cy="338" r="6.1" fill="#fff" stroke="#b45025" stroke-width="3.6"/>
+<circle cx="560" cy="345" r="6.1" fill="#fff" stroke="#b45025" stroke-width="3.6"/>
+<circle cx="596" cy="354" r="6.1" fill="#fff" stroke="#b45025" stroke-width="3.6"/>
+<text x="33" y="419" text-anchor="middle" font-size="23" fill="#445972">7月</text>
+<text x="151" y="419" text-anchor="middle" font-size="23" fill="#445972">8月</text>
+<text x="258" y="419" text-anchor="middle" font-size="23" fill="#445972">9月</text>
+<text x="366" y="419" text-anchor="middle" font-size="23" fill="#445972">10月</text>
+<text x="453" y="419" text-anchor="middle" font-size="23" fill="#445972">11月</text>
+<text x="560" y="419" text-anchor="middle" font-size="23" fill="#445972">12月</text>
+</g></svg>
